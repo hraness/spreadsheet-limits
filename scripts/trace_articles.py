@@ -4,7 +4,7 @@ from pathlib import Path
 import re
 import xml.etree.ElementTree as ET
 from urllib.parse import unquote, urlsplit
-from common import boundary_sheets, decisions, LOSS, PROV, save
+from common import boundary_sheets, decisions, PROV, save
 
 HREF = "{http://www.w3.org/1999/xlink}href"
 

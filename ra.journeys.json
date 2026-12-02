@@ -7,7 +7,7 @@
       "steps": [
         {
           "action": "Read the scope of the audit on the home page and open the inventory.",
-          "expect": "The sample size, measured-article denominator and 92 first-reader cases are visible.",
+          "expect": "The sample size, measured-article denominator and 89 verified-boundary cases are visible.",
           "image": "01-overview.png"
         },
         {

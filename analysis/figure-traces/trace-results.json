@@ -5,6 +5,7 @@
     "matched_prefix_values_across_24_lines": 393192,
     "max_source_abs_error": 4.999890279577812e-09,
     "unique_profiles_reproduced": 500,
+    "exact_gene_labels_at_profile_match": 452,
     "max_profile_abs_error": 1.7819465717569733e-08,
     "minimum_nonzero_lines_sensitivity": {
       "0": {

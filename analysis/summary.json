@@ -1,5 +1,5 @@
 {
-  "after2022": 35,
+  "after2022": 34,
   "any_reader": 106,
   "article_check_classes": {
     "continued elsewhere": 11,
@@ -7,16 +7,20 @@
     "probable silent loss": 93,
     "undetermined": 84
   },
-  "both": 80,
-  "first": 92,
+  "both": 79,
+  "boundary_tables": 113,
+  "first": 89,
   "first_or_second": 104,
   "hashed_files": 122,
   "independent_agree": 12,
   "judgments": 248,
+  "nearby_tables": 130,
+  "original_first": 92,
+  "retained_leads": 103,
   "reviewed_articles": 244,
   "roles": {
     "ancillary": 1,
-    "core": 38,
+    "core": 35,
     "resource": 8,
     "result": 45
   },
@@ -24,6 +28,6 @@
     "Broader analysis evidenced": 8,
     "Broader source available": 1,
     "Restricted analysis supported": 1,
-    "Unresolved": 82
+    "Unresolved": 79
   }
 }

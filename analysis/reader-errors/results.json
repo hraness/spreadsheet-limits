@@ -1,0 +1,113 @@
+{
+  "PMC10187272": {
+    "filename": "media-3.xlsx",
+    "sha256": "705ec640f9267960fd4e14bd6aa386082282419a11a92f655d5f3e67055a4948",
+    "sheets": [
+      {
+        "sheet": "neuronal",
+        "declared_dimension": "A1:L65536",
+        "last_cell_xml_row": 246980,
+        "last_populated_row": 246980,
+        "populated_rows_total": 246980,
+        "populated_rows_beyond": 181444,
+        "rows_beyond_with_two_or_more_nonblank_cells": 181444,
+        "tail_semantic_rows": 181444,
+        "distinct_tail_markers_or_intervals": 181444,
+        "distinct_numeric_tail_p_values": 181444
+      }
+    ]
+  },
+  "PMC4807923": {
+    "filename": "pone.0151722.s018.xlsx",
+    "sha256": "f4a2ff8fad7d79b635deefdc86864336d3c3f7b297dd3cb552fd2de1a502c300",
+    "sheets": [
+      {
+        "sheet": "Sheet3",
+        "declared_dimension": "A1:P65536",
+        "last_cell_xml_row": 79268,
+        "last_populated_row": 79268,
+        "populated_rows_total": 79268,
+        "populated_rows_beyond": 13732,
+        "rows_beyond_with_two_or_more_nonblank_cells": 13732,
+        "tail_semantic_rows": 13732,
+        "gene_labels_whole_sheet": {
+          "distinct_gene_labels": 39634,
+          "exactly_one_bs_and_one_ms": 39634,
+          "bs_only": 0,
+          "ms_only": 0,
+          "other_multiplicities": 0
+        },
+        "gene_labels_first_65536": {
+          "distinct_gene_labels": 38379,
+          "exactly_one_bs_and_one_ms": 27157,
+          "bs_only": 5561,
+          "ms_only": 5661,
+          "other_multiplicities": 0
+        },
+        "gene_labels_beyond": {
+          "distinct_gene_labels": 12477,
+          "exactly_one_bs_and_one_ms": 1255,
+          "bs_only": 5661,
+          "ms_only": 5561,
+          "other_multiplicities": 0
+        },
+        "tail_semantic_rows_with_nonzero_measurement": 11245
+      },
+      {
+        "sheet": "Sheet4",
+        "declared_dimension": "A1:P65536",
+        "last_cell_xml_row": 79268,
+        "last_populated_row": 79268,
+        "populated_rows_total": 79268,
+        "populated_rows_beyond": 13732,
+        "rows_beyond_with_two_or_more_nonblank_cells": 13732,
+        "tail_semantic_rows": 13732,
+        "gene_labels_whole_sheet": {
+          "distinct_gene_labels": 39634,
+          "exactly_one_bs_and_one_ms": 39634,
+          "bs_only": 0,
+          "ms_only": 0,
+          "other_multiplicities": 0
+        },
+        "gene_labels_first_65536": {
+          "distinct_gene_labels": 38379,
+          "exactly_one_bs_and_one_ms": 27157,
+          "bs_only": 5561,
+          "ms_only": 5661,
+          "other_multiplicities": 0
+        },
+        "gene_labels_beyond": {
+          "distinct_gene_labels": 12477,
+          "exactly_one_bs_and_one_ms": 1255,
+          "bs_only": 5661,
+          "ms_only": 5561,
+          "other_multiplicities": 0
+        },
+        "tail_semantic_rows_with_nonzero_measurement": 11245
+      }
+    ],
+    "both_sheets_same_gene_labels_in_same_order": true
+  },
+  "PMC6327427": {
+    "filename": "12967_2018_1751_MOESM3_ESM.xlsx",
+    "sha256": "8ce7a255cf19c068933b5c0b160f6929dc6bb88eda517353d94ca42eec83d9d8",
+    "sheets": [
+      {
+        "sheet": "0vs5_dmCpGs",
+        "declared_dimension": "A1:R65536",
+        "last_cell_xml_row": 110727,
+        "last_populated_row": 110727,
+        "populated_rows_total": 110727,
+        "populated_rows_beyond": 45191,
+        "rows_beyond_with_two_or_more_nonblank_cells": 45191,
+        "tail_semantic_rows": 45191,
+        "distinct_tail_markers_or_intervals": 45191,
+        "distinct_numeric_tail_p_values": 45191,
+        "tail_probe_label_formats": {
+          "canonical_cg": 45183,
+          "ch_dot_prefix": 8
+        }
+      }
+    ]
+  }
+}

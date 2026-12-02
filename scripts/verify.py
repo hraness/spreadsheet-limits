@@ -1,6 +1,7 @@
 """Verify the release without live scholarly indexes or third-party source files."""
 import gzip
 import hashlib
+from collections import Counter
 from html.parser import HTMLParser
 import json
 from pathlib import Path
@@ -57,6 +58,7 @@ def evidence_coverage(articles):
     inventory = rows(ROOT / "data/inventory.tsv")
     positive = {r["pmcid"] for r in inventory if r["first_reader"] == LOSS}
     check({r["pmcid"] for r in inventory} == articles, "Inventory membership")
+    check(sum(r["endpoint_checked_first"]=="True" for r in inventory)==89 and sum(r["endpoint_checked_both"]=="True" for r in inventory)==79,"Endpoint-corrected cases")
     check(len(positive) == 92 and len(inventory) == len(articles), "Primary case count")
     check(inventory[0]["pmcid"] == "PMC9107348", "Follow-up priority")
     check(sum(r["same_limit_both"] == "True" for r in inventory) == 80, "Agreement cases")
@@ -95,6 +97,28 @@ def evidence_coverage(articles):
         for name in ("extent-agreement.tsv","extent-differences.tsv"):
             check((Path(work) / name).read_bytes() == (ROOT / "analysis" / name).read_bytes(),
                   "Mismatch in the frozen coordinate comparison: " + name)
+    differences = rows(ROOT / "analysis/extent-differences.tsv")
+    check(Counter(r["pmcid"] for r in differences)=={"PMC10187272":1,"PMC4807923":2,"PMC6327427":1},
+          "Original primary mismatches require explicit investigation")
+    window=rows(PROV / "legacy-window.tsv")
+    check(len(window)==315 and len({(r["pmcid"],r["file"]) for r in window})==211,"Legacy control coverage")
+    check(all(r["sha256"] and r["url"] and int(r["last_row"])>=0 for r in window),"Missing control receipt")
+    def location(row):
+        return row["pmcid"],row["file"],row["sheet"].strip() if row["file"].lower().endswith((".xls",".xlsx")) else ""
+    sources=[r for split in ("development","held") for r in rows(ROOT/f"data/screen/sheet-limit-{split}-true-rows.tsv")]
+    original={location(r):r["last_row_with_value"] for r in sources}
+    check(original=={location(r):r["original_end"] for r in window}, "Incorrectly joined window")
+    ends={location(r):r["last_row"] for r in window}
+    for r in remeasured:
+        if location(r) in ends:
+            check(r["last_row"]==ends[location(r)],"Two replays disagree on the row extent")
+    texts=rows(PROV / "legacy-text.tsv")
+    check({(r["pmcid"],r["file"]) for r in texts}=={(r["pmcid"],r["file"]) for r in window if not r["sheet"]},
+          "CSV record checks missing")
+    for r in texts:
+        ends[r["pmcid"],r["file"],""]=r["last_content_line"]
+    check(not {key for key, n in ends.items() if int(n)==65536 and original[key]!="65536"}, "Newly eligible boundary needs review")
+    check(sum(v=="65536" for v in ends.values())==113, "Verified legacy boundary count")
     readers = ROOT / "review"
     check(digest(readers / "independent-read.tsv") == "8d958f3173fd462ecac458f1cd2e9db895f3de22a9edad22a1d76fb506c16a52",
           "Frozen additional model verdicts")
@@ -104,7 +128,7 @@ def evidence_coverage(articles):
 
 
 def numerical_outputs():
-    targets = ["analysis/estimates.tsv", "analysis/periods.tsv", "analysis/pileup.tsv", "analysis/summary.json",
+    targets = ["analysis/estimates.tsv", "analysis/original-estimates.tsv", "analysis/periods.tsv", "analysis/pileup.tsv", "analysis/summary.json",
                "data/inventory.tsv", "data/judgments.tsv", "data/worksheets.tsv", "review/human-worksheet.tsv"]
     with tempfile.TemporaryDirectory() as work:
         build(Path(work))
@@ -112,7 +136,7 @@ def numerical_outputs():
             check((ROOT / name).read_bytes() == (Path(work) / name).read_bytes(), "Rebuild differs for " + name)
     totals = rows(ROOT / "analysis/estimates.tsv")[-1]
     check(tuple(map(int, (totals[k] for k in ("first_projection","first_low","first_high","both_projection",
-          "both_low","both_high")))) == (864,706,1048,751,604,924), "Sampling interval regression")
+          "both_low","both_high")))) == (836,680,1017,742,596,914), "Sampling interval regression")
     denominators = {r["quantity"]:int(r["count"]) for r in rows(ROOT / "data/screen/sheet-limit-denominators.tsv")}
     check(denominators["articles with a measured table"] == 51669 and
           sum(v for k,v in denominators.items() if "worksheets or text tables measured" in k) == 493421, "Denominators")

@@ -55,6 +55,15 @@ def build(output=ROOT):
     third={r["pmcid"]:r for r in rows(ROOT/"review/independent-read.tsv")}
     textcounts=rows(ROOT/"data/article-counts.tsv")
     cells=boundary_sheets()
+    legacy = rows(PROV/"legacy-window.tsv")
+    text_ends = {(r["pmcid"],r["file"]):int(r["last_content_line"]) for r in rows(PROV/"legacy-text.tsv")}
+    live_rows = {(r["pmcid"],r["file"],r["sheet"]):text_ends.get((r["pmcid"],r["file"]),int(r["last_row"])) for r in legacy}
+    def valid_endpoint(p,check):
+        if check != "65,536 rows":
+            return True
+        selected = [(pid,f,sheet) for pid,k,f,sheet in cells if pid==p and k==check]
+        return any(live_rows[key]==65536 for key in selected)
+    eligible = {(p,k) for p,k in dec if valid_endpoint(p,k)}
     file_urls={(r["pmcid"],r["file"]):r["url"] for r in rows(PROV/"files.tsv")}
     packets=defaultdict(list)
     for p,check,file,sheet in cells:
@@ -87,29 +96,39 @@ def build(output=ROOT):
         text_checks=[r["text_evidence"] for r in textcounts if r["pmcid"]==p and r["class"]==LOSS]
         rr=role.get(p,{})
         st=stage.get(p,{})
+        positive_checks = {k for k,d in checks.items() if d["first"]==LOSS}
+        supported = any((p,k) in eligible for k in positive_checks)
+        lead = any((p,k) in eligible and LOSS in d.values() for k,d in checks.items()) or third.get(p,{}).get("classification")==LOSS
+        contradicted = any((p,k) not in eligible for k in checks)
+        status = "Supported probable loss" if supported else ("Additional reader lead" if lead else ("Boundary contradicted" if contradicted else "Comparison"))
+        accepted_both = any((p,k) in eligible and d["first"]==LOSS and d.get("second")==LOSS for k,d in checks.items())
         inventory.append(dict(pmcid=p,doi=a["doi"],title=a["title"],year=year,year_from_citation=bool(fmt),
-           first_reader=c1,second_reader=c2 or "unread",same_limit_both=matched,
+           release_status=status,endpoint_checked_first=supported,endpoint_checked_both=accepted_both,first_reader=c1,second_reader=c2 or "unread",same_limit_both=matched,
            independent_16k=third.get(p,{}).get("classification",""),
            limits=" | ".join(checks),loss_limits=" | ".join(k for k,d in checks.items() if d["first"]==LOSS),
            role=rr.get("role",""),role_reason=rr.get("reason",""),
-           analysis_stage=st.get("stage","Unresolved" if p in role else ""),stage_evidence=st.get("evidence",""),
+           analysis_stage=st.get("stage","Unresolved" if lead else ""),stage_evidence=st.get("evidence",""),
            stage_source=st.get("source",""),article_scope=" | ".join(dict.fromkeys(text_checks)),
            cited_by=cites[p]["cited_by"],citation_date=cites[p]["date"],openalex=cites[p]["work"],
            crossref_updates=cross.get(p,{}).get("updates",""),pmc=f"https://pmc.ncbi.nlm.nih.gov/articles/{p}/"))
-    inventory.sort(key=lambda a:(a["first_reader"]!=LOSS, a["analysis_stage"]!="Restricted analysis supported",
+    inventory.sort(key=lambda a:(["Supported probable loss","Additional reader lead","Boundary contradicted","Comparison"].index(a["release_status"]), a["analysis_stage"]!="Restricted analysis supported",
                                  ROLES.index(a["role"]) if a["role"] in ROLES else len(ROLES),
                                  -int(a["cited_by"] or -1),a["pmcid"]))
     save(output/"data/inventory.tsv",inventory)
-    estimates=[]
-    for name, cs in {**LIMITS,"Any limit":list(CHECKS)}.items():
-        subset={p:[d for k,d in group.items() if k in cs] for p,group in byp.items() if set(cs)&group.keys()}
-        primary=sum(any(d["first"]==LOSS for d in ds) for ds in subset.values())
-        consensus=sum(any(d["first"]==LOSS and d.get("second")==LOSS for d in ds) for ds in subset.values())
-        p1,l,h=project(primary);p2,lo,hi=project(consensus)
-        estimates.append(dict(limit=name,reviewed=len(subset),first=primary,first_projection=p1,first_low=l,first_high=h,
-                              both=consensus,both_projection=p2,both_low=lo,both_high=hi))
+    def estimates_for(valid):
+        output=[]
+        for name,cs in {**LIMITS,"Any limit":list(CHECKS)}.items():
+            subset={p:[d for k,d in checks.items() if k in cs and (p,k) in valid] for p,checks in byp.items() if set(cs)&checks.keys()}
+            first=sum(any(d["first"]==LOSS for d in ds) for ds in subset.values())
+            both=sum(any(d["first"]==LOSS and d.get("second")==LOSS for d in ds) for ds in subset.values())
+            p1,l,h=project(first);p2,lo,hi=project(both)
+            output.append(dict(limit=name,reviewed=len(subset),first=first,first_projection=p1,first_low=l,first_high=h,
+                               both=both,both_projection=p2,both_low=lo,both_high=hi))
+        return output
+    estimates=estimates_for(eligible)
     save(dest/"estimates.tsv",estimates)
-    primary=[r for r in inventory if r["first_reader"]==LOSS]
+    save(dest/"original-estimates.tsv",estimates_for(set(dec)))
+    primary=[r for r in inventory if r["endpoint_checked_first"]]
     byyear={int(x["year"]):int(x["articles_with_a_measured_table"]) for x in rows(SCREEN/"sheet-limit-by-year.tsv") if x["year"].isdigit()}
     periods=[]
     for lo,hi in [(2009,2014),(2015,2018),(2019,2022),(2023,2026)]:
@@ -119,13 +138,11 @@ def build(output=ROOT):
         current=sum(byp[a["pmcid"]].get(list(CHECKS)[3],{}).get("first")==LOSS for a in group)
         periods.append(dict(period=f"{lo}–{hi}",measured=den,probable=num,older=old,current=current,per_1000=round(1000*num/den,2)))
     save(dest/"periods.tsv",periods)
-    near=Counter()
-    for tag in ("development","held"):
-        for r in rows(SCREEN/f"sheet-limit-{tag}-true-rows.tsv"):
-            v=r["last_row_with_value"]
-            if v.isdigit():near[int(v)]+=1
+    near=Counter(live_rows.values())
     save(dest/"pileup.tsv",({"last_filled_row":s,"tables":near[s]} for s in range(65436,65637)))
-    summary=dict(reviewed_articles=len(byp),judgments=len(dec),first=len(primary),both=estimates[-1]["both"],
+    summary=dict(reviewed_articles=len(byp),judgments=len(dec),first=len(primary),both=estimates[-1]["both"],original_first=sum(r["first_reader"]==LOSS for r in inventory),
+                 retained_leads=sum(r["release_status"] in ("Supported probable loss","Additional reader lead") for r in inventory),
+                 boundary_tables=near[65536],nearby_tables=sum(near[i] for i in range(65436,65637) if i!=65536),
                  first_or_second=sum(r["first_reader"]==LOSS or r["second_reader"]==LOSS for r in inventory),
                  any_reader=sum(LOSS in (r["first_reader"],r["second_reader"],r["independent_16k"]) for r in inventory),
                  article_check_classes=dict(Counter(d["first"] for d in dec.values())),

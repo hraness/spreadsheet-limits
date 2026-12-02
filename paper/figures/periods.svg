@@ -145,24 +145,24 @@ z
    <g id="patch_4">
     <path d="M 197.500998 190.721395 
 L 265.181722 190.721395 
-L 265.181722 109.58562 
-L 197.500998 109.58562 
+L 265.181722 113.771196 
+L 197.500998 113.771196 
 z
 " clip-path="url(#pac240aa938)" style="fill: #17646c"/>
    </g>
    <g id="patch_5">
     <path d="M 327.656236 190.721395 
 L 395.33696 190.721395 
-L 395.33696 153.373181 
-L 327.656236 153.373181 
+L 395.33696 155.304985 
+L 327.656236 155.304985 
 z
 " clip-path="url(#pac240aa938)" style="fill: #17646c"/>
    </g>
    <g id="patch_6">
     <path d="M 457.811474 190.721395 
 L 525.492198 190.721395 
-L 525.492198 145.323997 
-L 457.811474 145.323997 
+L 525.492198 146.933834 
+L 457.811474 146.933834 
 z
 " clip-path="url(#pac240aa938)" style="fill: #17646c"/>
    </g>
@@ -175,13 +175,13 @@ L 548.39952 190.721395
     <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="101.186121" y="25.874107" transform="rotate(-0 101.186121 25.874107)">4.99</text>
    </g>
    <g id="text_13">
-    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="231.34136" y="105.400045" transform="rotate(-0 231.34136 105.400045)">2.52</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="231.34136" y="109.58562" transform="rotate(-0 231.34136 109.58562)">2.39</text>
    </g>
    <g id="text_14">
-    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="361.496598" y="149.187606" transform="rotate(-0 361.496598 149.187606)">1.16</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="361.496598" y="151.11941" transform="rotate(-0 361.496598 151.11941)">1.10</text>
    </g>
    <g id="text_15">
-    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="491.651836" y="141.138422" transform="rotate(-0 491.651836 141.138422)">1.41</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="491.651836" y="142.748258" transform="rotate(-0 491.651836 142.748258)">1.36</text>
    </g>
   </g>
  </g>

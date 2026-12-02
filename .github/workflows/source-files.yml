@@ -8,6 +8,7 @@ on:
       - 'scripts/xlsx_extent.c'
       - 'scripts/check_extents.py'
       - 'scripts/check_legacy_window.py'
+      - 'scripts/check_text_window.py'
       - 'scripts/common.py'
       - 'data/provenance/files.tsv'
       - 'data/provenance/remeasurements.tsv'
@@ -29,6 +30,7 @@ jobs:
       - run: python scripts/check_extents.py
       - name: Read all source tables underlying the legacy-row comparison figure
         run: python scripts/check_legacy_window.py "$RUNNER_TEMP/source-cache" --jobs 2
+      - run: python scripts/check_text_window.py "$RUNNER_TEMP/source-cache"
       - name: Publish the machine-readable measurement receipts
         uses: actions/upload-artifact@v4
         with:
@@ -36,8 +38,9 @@ jobs:
           path: |
             data/provenance/remeasurements.tsv
             data/provenance/legacy-window.tsv
+            data/provenance/legacy-text.tsv
             analysis/extent-agreement.tsv
             analysis/extent-differences.tsv
       - name: Compare with the versioned release receipts
-        run: git diff --exit-code -- data/provenance/remeasurements.tsv data/provenance/legacy-window.tsv analysis/extent-agreement.tsv analysis/extent-differences.tsv
+        run: git diff --exit-code -- data/provenance/remeasurements.tsv data/provenance/legacy-window.tsv data/provenance/legacy-text.tsv analysis/extent-agreement.tsv analysis/extent-differences.tsv
 

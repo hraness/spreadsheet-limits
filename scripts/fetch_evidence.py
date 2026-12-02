@@ -10,7 +10,7 @@ import tempfile
 from urllib.error import HTTPError
 from urllib.parse import parse_qs, quote, urlencode, unquote, urlsplit
 import urllib.request
-from common import boundary_sheets, decisions, LOSS, PROV, save
+from common import boundary_sheets, decisions, LOSS, PROV, rows, save
 
 BASE = "https://pmc-oa-opendata.s3.amazonaws.com/"
 AGENT = "spreadsheet-limits/1.0 (https://github.com/hraness/spreadsheet-limits)"
@@ -45,6 +45,10 @@ def main():
     parser.add_argument("--workbooks", action="store_true", help="Hash every boundary file in a first-reader probable-loss article")
     parser.add_argument("--as-of", required=True, help="Retrieval date (use a fresh cache for a new citation snapshot)")
     opt = parser.parse_args()
+    output = opt.cache / "receipts" / opt.as_of
+    output.mkdir(parents=True, exist_ok=True)
+    xml_receipts = {r["pmcid"]:r["xml_sha256"] for r in rows(PROV/"articles.tsv")}
+    file_receipts = {(r["pmcid"],r["file"]):r for r in rows(PROV/"files.tsv")}
     cases = decisions()
     ids = sorted({p for p, k in cases})
     with gzip.open(PROV / "sample.tsv.gz", "rt") as f:
@@ -73,6 +77,8 @@ def main():
         if xml:
             body = fetch(xml, opt.cache / "xml" / (p + ".xml"))
             xml_hash = hashlib.sha256(body).hexdigest()
+        if xml_hash != xml_receipts[p]:
+            raise ValueError(f"{p}: article XML differs from the release")
         result = []
         for u in meta.get("media_urls") or []:
             key = unquote(urlsplit(u).path.lstrip("/"))
@@ -81,12 +87,17 @@ def main():
                 continue
             src = BASE + quote(key, safe="/")
             md5 = parse_qs(urlsplit(u).query).get("md5", [""])[0]
-            digest, size = "", ""
+            frozen = file_receipts[p, filename]
+            if (md5, src) != (frozen["pmc_md5"], frozen["url"]):
+                raise ValueError(f"{p} {filename}: archive metadata differs from the release")
+            digest, size = frozen["sha256"], frozen["bytes"]
             if p in loss and opt.workbooks:
                 body = fetch(src, opt.cache / "files" / p / filename)
                 if md5 and hashlib.md5(body).hexdigest() != md5:
                     raise ValueError(f"{p} {filename}: PMC MD5 mismatch")
                 digest, size = hashlib.sha256(body).hexdigest(), len(body)
+                if (digest, str(size)) != (frozen["sha256"], frozen["bytes"]):
+                    raise ValueError(f"{p} {filename}: attachment differs from the release")
             result.append(dict(pmcid=p, version=v, file=filename, url=src, pmc_md5=md5, sha256=digest, bytes=size))
         missing = files[p] - {r["file"] for r in result}
         if missing:
@@ -122,13 +133,13 @@ def main():
     with ThreadPoolExecutor(5 if opt.index == "pmc" else 3) as pool:
         if opt.index == "pmc":
             result = list(pool.map(pmc, ids))
-            save(PROV / "articles.tsv", (a for a, _ in result))
-            save(PROV / "files.tsv", (f for _, group in result for f in sorted(group, key=lambda v:v["file"])))
+            save(output / "articles.tsv", (a for a, _ in result))
+            save(output / "files.tsv", (f for _, group in result for f in sorted(group, key=lambda v:v["file"])))
         elif opt.index == "citations":
-            save(PROV / "citations.tsv", pool.map(citations, ids))
+            save(output / "citations.tsv", pool.map(citations, ids))
         else:
-            save(PROV / "crossref.tsv", pool.map(corrections, sorted(loss)))
-    print(f"{opt.index}: receipts written for {len(loss) if opt.index == 'corrections' else len(ids)} articles")
+            save(output / "crossref.tsv", pool.map(corrections, sorted(loss)))
+    print(f"{opt.index}: receipts for {len(loss) if opt.index == 'corrections' else len(ids)} articles in {output}")
 
 
 if __name__ == "__main__":

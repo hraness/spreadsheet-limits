@@ -77,14 +77,18 @@ def compare(table_s5, table_s6, release):
     deposited = profiles(short.values())
     fuller = profiles(reference)
     keyed = defaultdict(list)
-    for i, row in enumerate(deposited):
+    for i, row in enumerate(fuller):
         keyed[rounded(centered(row))].append(i)
     reported, max_profile_error = set(), 0.0
+    labels = list(short)
+    same_label = 0
     for row in published:
         vector = [float(row[k]) for k in S6_FIELDS]
         matches = keyed[rounded(vector)]
         assert len(matches) == 1
         index = matches[0]
+        assert index < len(deposited)
+        same_label += row["Gene"] == labels[index]
         reported.add(index)
         max_profile_error = max(max_profile_error, max(abs(v-w) for v,w in zip(vector, centered(deposited[index]))))
     assert len(reported) == 500 and max_profile_error < 1e-6
@@ -100,7 +104,8 @@ def compare(table_s5, table_s6, release):
                                               "selected_beyond_deposit": sum(i >= len(deposited) for i in top)}
     return {"release_genes": len(fuller), "deposited_gene_labels_matching_release_prefix": len(short),
             "matched_prefix_values_across_24_lines": len(short) * 24, "max_source_abs_error": max_source_error,
-            "unique_profiles_reproduced": len(reported), "max_profile_abs_error": max_profile_error,
+            "unique_profiles_reproduced": len(reported), "exact_gene_labels_at_profile_match": same_label,
+            "max_profile_abs_error": max_profile_error,
             "minimum_nonzero_lines_sensitivity": checks}
 
 

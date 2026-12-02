@@ -2,7 +2,7 @@
 
 **Hraness Research · Working paper v0.1.0 · 2 December 2026**
 
-We audited the supplementary tables of a random sample of one million PubMed Central articles. Of 51,669 articles with measurable tables, 244 had files retained for review. The first reader found evidence of probable loss in **92 articles**. Two readers agreed on **80**. Each case has a public source, a dated version, and an explanation of the decision. [Read the paper](https://hraness.github.io/spreadsheet-limits/paper.html) · [Download the PDF](https://hraness.github.io/spreadsheet-limits/paper.pdf) · [Explore the inventory](https://hraness.github.io/spreadsheet-limits/cases.html)
+We audited the supplementary tables of a random sample of one million PubMed Central articles. Of 51,669 articles with measurable tables, 244 had files retained for review. The first reader flagged 92 articles. Four worksheets in three of those articles contained scientific records beyond the dimension declared in the file. After independent boundary verification, **89 articles** had a probable loss and both original readers agreed in **79**. Each case has a public source, a dated version, and an explanation of the decision. [Read the paper](https://hraness.github.io/spreadsheet-limits/paper.html) · [Download the PDF](https://hraness.github.io/spreadsheet-limits/paper.pdf) · [Explore the inventory](https://hraness.github.io/spreadsheet-limits/cases.html)
 
 A short public file can tell different stories about the research behind it. One ovarian-cancer heatmap reproduces all 500 published feature profiles when selection starts from a 16,383-gene prefix. Extending the same procedure to the full 19,177-gene release replaces 56. In a childhood insulin-resistance study, the shared CSV contains 1,048,575 records, yet the public code and stored adjusted probabilities support a calculation over 7,284,429 tests. The stored results reproduce the paper’s reported count of 120 sites. [Heatmap replay](analysis/figure-traces/README.md) · [Multiple-testing replay](analysis/exhibits/README.md)
 
@@ -13,11 +13,11 @@ A short public file can tell different stories about the research behind it. One
 | A specific paper, the evidence for loss and alternative readings | [Search all 244 articles](https://hraness.github.io/spreadsheet-limits/cases.html) · [Download TSV](data/inventory.tsv) |
 | How an affected table was used and why a case ranks where it does | [Role judgments](data/role-review.tsv) · [Analysis-stage evidence](data/stage-review.tsv) · [Field definitions](data/README.md) |
 | What the two archive projections mean | [Sampling and classification protocol](review/protocol.md) · [Estimates and intervals](analysis/estimates.tsv) |
-| Cases with reusable calculation or figure checks | [Five sampled studies and two published corrections](analysis/exhibits/README.md) · [Three most-cited first-reader cases](analysis/top-cases/top-case-notes.md) · [Three figure replays](analysis/figure-traces/README.md) |
+| Cases with reusable calculation or figure checks | [Five sampled studies and two published corrections](analysis/exhibits/README.md) · [Three most-cited first-reader cases](analysis/top-cases/top-case-notes.md) · [Three figure replays](analysis/figure-traces/README.md) · [Three false positives in the original audit](analysis/reader-errors/README.md) |
 | The file bytes, an alternative judgment or a correction | [Versioned file manifest](data/provenance/files.tsv) · [Reader evidence](data/judgments.tsv) · [Blank human rereading worksheet](review/human-worksheet.tsv) · [Article anchors](data/provenance/article-traces.tsv) · [Correction lookups](data/provenance/crossref.tsv) |
 | The paper, design precedents and revisions | [Manuscript source](paper/manuscript.md) · [Four publication models](review/models/release-models.md) · [Editorial response](review/editorial-changes.md) |
 
-The inventory also retains deliberate fills, file continuations, unresolved cases and disagreements. Altogether 106 papers were flagged by at least one reader. All 106 have an individual rationale for the role of the table. Follow-up priority uses evidence that an analysis used restricted input, the table’s role and dated OpenAlex citations. The website also sorts by citations alone. The paper reports the study’s coverage and uncertainty. Its findings concern this archive snapshot and the file types the screen could measure.
+The inventory also retains deliberate fills, file continuations, unresolved cases and disagreements. The history retains all 106 papers flagged by at least one reader, including overturned cases. All 106 have an individual rationale for the role of the table. Follow-up priority uses evidence that an analysis used restricted input, the table’s role and dated OpenAlex citations. The website also sorts by citations alone. The paper reports the study’s coverage and uncertainty. Its findings concern this archive snapshot and the file types the screen could measure.
 
 ## Reproduce the results
 
@@ -47,10 +47,13 @@ python -m pip install -r requirements.txt
 python scripts/freeze_sample.py source-cache/inventory
 python scripts/fetch_evidence.py source-cache --index pmc --workbooks --as-of 2026-12-02
 python scripts/measure.py source-cache --jobs 2
+python scripts/check_extents.py
+python scripts/check_legacy_window.py source-cache --jobs 2
+python scripts/check_text_window.py source-cache
 python scripts/trace_articles.py source-cache
 ```
 
-The first command after installation reconstructs the frozen draw from 11 dated inventory partitions and checks its uncompressed digest. The next two retrieve and measure the matched files of all 92 first-reader cases. Source downloads total approximately 2.36 GB for those 122 files alone. The manifest separately identifies boundary files for the comparison articles. To replay a single selected analysis, start with its case guide in the table above. Their scripts work from versioned files and publish aggregate output.
+The first command after installation reconstructs the frozen draw from 11 dated inventory partitions and checks its uncompressed digest. The next two retrieve and measure the matched files of all 92 original first-reader cases. Source downloads total approximately 2.36 GB for those 122 files alone. The retrieval command compares the retrieved XML and attachment hashes with the release and writes its own receipts to the dated directory under `source-cache/receipts`. To remeasure the 122 primary files directly from the frozen manifest, use `python scripts/measure.py source-cache --download`. The manifest separately identifies boundary files for the comparison articles. To replay a single selected analysis, start with its case guide in the table above. Their scripts work from versioned files and publish aggregate output.
 
 To rerun the original million-article screening step, use the same sampled identifier file and the archived screen. This makes many requests and writes the article, file and worksheet ledgers into the output directory. To run a small slice set `--first 0 --last 100` on the screening command.
 
