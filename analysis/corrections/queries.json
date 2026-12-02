@@ -1,0 +1,93 @@
+[
+  {
+    "id": "epmc_named",
+    "service": "Europe PMC",
+    "query": "(PUB_TYPE:\"Published Erratum\" OR PUB_TYPE:\"Retraction of Publication\" OR TITLE:\"Correction\" OR TITLE:\"Erratum\" OR TITLE:\"Corrigendum\" OR TITLE:\"Addendum\" OR TITLE:\"Retraction\") AND (spreadsheet OR spreadsheets OR worksheet OR worksheets OR \"Microsoft Excel\" OR \"Excel file\" OR \"Excel sheet\" OR \"Excel spreadsheet\" OR \"Excel format\" OR \"Excel table\" OR \"XLS format\" OR \"XLSX format\") AND FIRST_PDATE:[1900-01-01 TO 2026-12-02]"
+  },
+  {
+    "id": "epmc_named_types",
+    "service": "Europe PMC",
+    "query": "(PUB_TYPE:\"Published Erratum\" OR PUB_TYPE:\"Retraction of Publication\") AND (spreadsheet OR spreadsheets OR worksheet OR worksheets OR Excel) AND FIRST_PDATE:[1900-01-01 TO 2026-12-02]"
+  },
+  {
+    "id": "epmc_named_missing",
+    "service": "Europe PMC",
+    "query": "(PUB_TYPE:\"Published Erratum\" OR PUB_TYPE:\"Retraction of Publication\" OR TITLE:\"Correction\" OR TITLE:\"Erratum\" OR TITLE:\"Corrigendum\" OR TITLE:\"Addendum\" OR TITLE:\"Retraction\") AND (Excel OR spreadsheet OR worksheet OR spreadsheets OR worksheets OR \"XLS file\" OR \"XLSX file\" OR workbook) AND (missing OR omitted OR removed OR disappeared OR truncated OR truncation OR lost OR incomplete OR excluded OR rows OR columns OR \"data loss\" OR \"size limit\" OR \"file size\") AND FIRST_PDATE:[1900-01-01 TO 2026-12-02]"
+  },
+  {
+    "id": "epmc_boundary",
+    "service": "Europe PMC",
+    "query": "(PUB_TYPE:\"Published Erratum\" OR PUB_TYPE:\"Retraction of Publication\" OR TITLE:\"Correction\" OR TITLE:\"Erratum\" OR TITLE:\"Corrigendum\" OR TITLE:\"Addendum\" OR TITLE:\"Retraction\") AND (\"65,536\" OR \"65536\" OR \"65,535\" OR \"65535\" OR \"65,000\" OR \"1,048,576\" OR \"1048576\" OR \"1,048,575\" OR \"1048575\" OR \"16,384\" OR \"16384\" OR \"256 columns\" OR \"65K rows\" OR \"64K rows\" OR \"row limit\" OR \"column limit\" OR \"maximum number of rows\" OR \"maximum number of columns\") AND (table OR spreadsheet OR Excel OR worksheet OR file OR rows OR columns) AND FIRST_PDATE:[1900-01-01 TO 2026-12-02]"
+  },
+  {
+    "id": "epmc_rowmissing",
+    "service": "Europe PMC",
+    "query": "(PUB_TYPE:\"Published Erratum\" OR PUB_TYPE:\"Retraction of Publication\" OR TITLE:\"Correction\" OR TITLE:\"Erratum\" OR TITLE:\"Corrigendum\" OR TITLE:\"Addendum\" OR TITLE:\"Retraction\") AND (\"missing rows\" OR \"missing columns\" OR \"rows were missing\" OR \"columns were missing\" OR \"rows were omitted\" OR \"columns were omitted\" OR \"rows were excluded\" OR \"columns were excluded\" OR \"rows were cut off\" OR \"data were truncated\" OR \"table was truncated\" OR \"file was truncated\" OR \"dataset was truncated\" OR \"spreadsheet error\") AND FIRST_PDATE:[1900-01-01 TO 2026-12-02]"
+  },
+  {
+    "id": "epmc_transfer",
+    "service": "Europe PMC",
+    "query": "(PUB_TYPE:\"Published Erratum\" OR PUB_TYPE:\"Retraction of Publication\" OR TITLE:\"Correction\" OR TITLE:\"Erratum\" OR TITLE:\"Corrigendum\" OR TITLE:\"Addendum\" OR TITLE:\"Retraction\") AND (truncated OR truncation OR cut-off OR \"cut off\" OR incomplete OR missing) AND (\"Excel file\" OR \"spreadsheet file\" OR \"data file\" OR \"supplementary dataset\" OR \"source data file\" OR \"supplementary data file\") AND FIRST_PDATE:[1900-01-01 TO 2026-12-02]"
+  },
+  {
+    "id": "epmc_upload",
+    "service": "Europe PMC",
+    "query": "(PUB_TYPE:\"Published Erratum\" OR PUB_TYPE:\"Retraction of Publication\" OR TITLE:\"Correction\" OR TITLE:\"Erratum\" OR TITLE:\"Corrigendum\" OR TITLE:\"Addendum\" OR TITLE:\"Retraction\") AND (\"an incomplete version\" OR \"uploaded an incomplete\" OR \"incomplete data file\" OR \"incomplete spreadsheet\" OR \"incomplete supplementary\" OR \"uploaded incorrectly\" OR \"error during upload\" OR \"during conversion\" OR \"when converting\") AND (data OR table OR supplement) AND FIRST_PDATE:[1900-01-01 TO 2026-12-02]"
+  },
+  {
+    "id": "epmc_formats",
+    "service": "Europe PMC",
+    "query": "(PUB_TYPE:\"Published Erratum\" OR PUB_TYPE:\"Retraction of Publication\" OR TITLE:\"Correction\" OR TITLE:\"Erratum\" OR TITLE:\"Corrigendum\" OR TITLE:\"Addendum\" OR TITLE:\"Retraction\") AND (\"file size limitation\" OR \"size limitation\" OR \"maximum file size\" OR \"file size limit\" OR \"spreadsheet capacity\" OR \"Excel limitation\" OR \"file size restrictions\" OR \"the first 65\" OR \"the first 1048\") AND (supplementary OR supplemental OR supporting OR dataset OR table) AND FIRST_PDATE:[1900-01-01 TO 2026-12-02]"
+  },
+  {
+    "id": "epmc_incomplete",
+    "service": "Europe PMC",
+    "query": "(PUB_TYPE:\"Published Erratum\" OR PUB_TYPE:\"Retraction of Publication\" OR TITLE:\"Correction\" OR TITLE:\"Erratum\" OR TITLE:\"Corrigendum\" OR TITLE:\"Addendum\" OR TITLE:\"Retraction\") AND (\"only the first\" OR \"only included the first\" OR \"last rows\" OR \"full dataset was not\" OR \"did not contain all\" OR \"incomplete data set\" OR \"only a subset of the data\" OR \"data file was incomplete\") AND (spreadsheet OR supplementary OR supplemental OR dataset OR appendix) AND FIRST_PDATE:[1900-01-01 TO 2026-12-02]"
+  },
+  {
+    "id": "epmc_chain",
+    "service": "Europe PMC",
+    "query": "(CITES:26177982_med OR CITES:26914663_med OR CITES:35197475_med OR CITES:35538087_med) AND (PUB_TYPE:\"Published Erratum\" OR PUB_TYPE:\"Retraction of Publication\" OR TITLE:\"Correction\" OR TITLE:\"Erratum\" OR TITLE:\"Corrigendum\" OR TITLE:\"Addendum\" OR TITLE:\"Retraction\") AND FIRST_PDATE:[1900-01-01 TO 2026-12-02]"
+  },
+  {
+    "id": "pubmed_sheet",
+    "service": "PubMed",
+    "query": "(correction[ti] OR corrections[ti] OR corrigendum[ti] OR erratum[ti] OR addendum[ti] OR retraction[ti] OR \"published erratum\"[pt]) AND (spreadsheet*[All Fields] OR worksheet*[All Fields] OR \"Microsoft Excel\"[All Fields] OR \"Excel file\"[All Fields] OR \"Excel spreadsheet\"[All Fields] OR \"Excel sheet\"[All Fields]) AND (\"1900/01/01\"[dp] : \"2026/12/02\"[dp])"
+  },
+  {
+    "id": "pubmed_boundary",
+    "service": "PubMed",
+    "query": "(correction[ti] OR corrections[ti] OR corrigendum[ti] OR erratum[ti] OR addendum[ti] OR retraction[ti] OR \"published erratum\"[pt]) AND (\"65536\"[All Fields] OR \"65,536\"[All Fields] OR \"1048576\"[All Fields] OR \"1,048,576\"[All Fields] OR \"1048575\"[All Fields] OR \"1,048,575\"[All Fields] OR \"16384\"[All Fields] OR \"16,384\"[All Fields] OR \"256 columns\"[All Fields] OR \"row limit\"[All Fields] OR \"column limit\"[All Fields] OR \"missing rows\"[All Fields] OR \"missing columns\"[All Fields] OR \"rows were missing\"[All Fields] OR \"columns were omitted\"[All Fields] OR \"file was truncated\"[All Fields] OR \"incomplete spreadsheet\"[All Fields] OR \"table was truncated\"[All Fields]) AND (supplementary OR supplemental OR spreadsheet OR Excel OR worksheet OR \"data file\" OR appendix OR rows OR columns) AND (\"1900/01/01\"[dp] : \"2026/12/02\"[dp])"
+  },
+  {
+    "id": "pmc_sheet",
+    "service": "PMC",
+    "query": "(correction[ti] OR corrections[ti] OR corrigendum[ti] OR erratum[ti] OR addendum[ti] OR retraction[ti] OR \"published erratum\"[pt]) AND (spreadsheet*[All Fields] OR worksheet*[All Fields] OR \"Microsoft Excel\"[All Fields] OR \"Excel file\"[All Fields] OR \"Excel spreadsheet\"[All Fields] OR \"Excel sheet\"[All Fields]) AND (\"1900/01/01\"[dp] : \"2026/12/02\"[dp])"
+  },
+  {
+    "id": "pmc_boundary",
+    "service": "PMC",
+    "query": "(correction[ti] OR corrections[ti] OR corrigendum[ti] OR erratum[ti] OR addendum[ti] OR retraction[ti] OR \"published erratum\"[pt]) AND (\"65536\"[All Fields] OR \"65,536\"[All Fields] OR \"1048576\"[All Fields] OR \"1,048,576\"[All Fields] OR \"1048575\"[All Fields] OR \"1,048,575\"[All Fields] OR \"16384\"[All Fields] OR \"16,384\"[All Fields] OR \"256 columns\"[All Fields] OR \"row limit\"[All Fields] OR \"column limit\"[All Fields] OR \"missing rows\"[All Fields] OR \"missing columns\"[All Fields] OR \"rows were missing\"[All Fields] OR \"columns were omitted\"[All Fields] OR \"file was truncated\"[All Fields] OR \"incomplete spreadsheet\"[All Fields] OR \"table was truncated\"[All Fields]) AND (supplementary OR supplemental OR spreadsheet OR Excel OR worksheet OR \"data file\" OR appendix OR rows OR columns) AND (\"1900/01/01\"[dp] : \"2026/12/02\"[dp])"
+  },
+  {
+    "id": "crossref_1",
+    "service": "Crossref",
+    "query": "spreadsheet missing rows data correction",
+    "filter": "update-type:correction,until-pub-date:2026-12-02",
+    "max_rank": 30
+  },
+  {
+    "id": "crossref_2",
+    "service": "Crossref",
+    "query": "truncated supplementary dataset Excel",
+    "filter": "update-type:correction,until-pub-date:2026-12-02",
+    "max_rank": 30
+  },
+  {
+    "id": "crossref_3",
+    "service": "Crossref",
+    "query": "omitted rows worksheet supplementary table",
+    "filter": "update-type:correction,until-pub-date:2026-12-02",
+    "max_rank": 30
+  }
+]

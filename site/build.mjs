@@ -47,9 +47,9 @@ const ranked = supported.toSorted(
 const org = { "@type": "Organization", name: "Hraness", url: repo };
 const descriptions = {
   "index.html":
-    "A million-article audit finds 89 studies with probable data loss at an Excel worksheet limit and traces the missing records into published figures and later research.",
+    "A million-article audit of Excel row and column limits, three documented corrections, 89 file-screen positives and the published results that use missing records.",
   "paper.html":
-    "A working paper on spreadsheet truncation in biomedical research: 89 cases, two-reader sensitivity, a changed ovarian-cancer heatmap and numerical replays of citing studies.",
+    "A working paper on spreadsheet truncation in biomedical research: 89 file-screen positives, a changed ovarian-cancer heatmap, 15 broader analyses and reproducible comparisons with corrected files.",
   "cases.html":
     "Search 244 PubMed Central articles by title, author, DOI or file. Inspect the verified boundaries, alternatives and role of each supplementary table.",
   "most-cited.html":
@@ -57,6 +57,8 @@ const descriptions = {
   "citation-trace.html":
     "Which later studies used the data? Follow the SPARK-X, plasmaCHORD and dental-plaque results to archived inputs and reproduced numerical outputs.",
 };
+descriptions["corrections.html"] = "Three published corrections to shortened research tables, with versioned comparisons and the search of 2,222 records.";
+descriptions["result-impact.html"] = "Trace all 89 studies to their data and inspect matched calculations for cattle, cotton, midges, pears and other studies.";
 const nav = [
   ["index.html", "Overview"],
   ["paper.html", "Paper"],
@@ -86,7 +88,7 @@ function frame(filename, name, content, script = "", options = {}) {
       name: "Spreadsheet limit case inventory",
       creator: org,
       datePublished: "2026-12-02",
-      version: "0.2.0",
+      version: "0.3.0",
       license: "https://creativecommons.org/licenses/by/4.0/",
       distribution: {
         "@type": "DataDownload",
@@ -98,7 +100,7 @@ function frame(filename, name, content, script = "", options = {}) {
     Object.assign(schema, {
       headline: title,
       datePublished: "2026-12-02",
-      version: "0.2.0",
+      version: "0.3.0",
       encoding: {
         "@type": "MediaObject",
         encodingFormat: "application/pdf",
@@ -113,7 +115,7 @@ function frame(filename, name, content, script = "", options = {}) {
 
   const scholarship =
     filename === "paper.html"
-      ? `<meta name="citation_title" content="${title}"><meta name="citation_author" content="Hraness"><meta name="citation_publication_date" content="2026/12/02"><meta name="citation_language" content="en"><meta name="citation_technical_report_number" content="Working paper v0.2.0"><meta name="citation_technical_report_institution" content="Hraness"><meta name="citation_pdf_url" content="${site}paper.pdf">`
+      ? `<meta name="citation_title" content="${title}"><meta name="citation_author" content="Hraness"><meta name="citation_publication_date" content="2026/12/02"><meta name="citation_language" content="en"><meta name="citation_technical_report_number" content="Working paper v0.3.0"><meta name="citation_technical_report_institution" content="Hraness"><meta name="citation_pdf_url" content="${site}paper.pdf">`
       : "";
   const links = nav
     .map(
@@ -126,7 +128,7 @@ function frame(filename, name, content, script = "", options = {}) {
 <title>${html(name)} · Hraness Research</title><meta name="description" content="${html(description)}">
 <meta property="og:type" content="article"><meta property="og:title" content="${html(name)}"><meta property="og:description" content="${html(description)}"><meta property="og:url" content="${url}"><script type="application/ld+json">${markup}</script>${scholarship}<link rel="canonical" href="${url}"><link rel="stylesheet" href="style.css"></head>
 <body><a class="skip" href="#content">Skip to content</a><header><div class="wrap"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Hraness Research</a><nav aria-label="Main">${links}<a href="${repo}">GitHub</a></nav></div></header>
-<main id="content">${content}</main><footer><div class="wrap"><span>Hraness · Working paper v0.2.0 · 2 December 2026</span><a href="sitemap.xml">Sitemap</a><a href="${repo}/releases/tag/v0.2.0">Versioned release and citation</a></div></footer>${script}</body></html>\n`;
+<main id="content">${content}</main><footer><div class="wrap"><span>Hraness · Working paper v0.3.0 · 2 December 2026</span><a href="sitemap.xml">Sitemap</a><a href="${repo}/releases/tag/v0.3.0">Versioned release and citation</a></div></footer>${script}</body></html>\n`;
 }
 function mapped(href, source) {
   if (/^(?:[a-z]+:|#|\/)/i.test(href)) return href;
@@ -147,6 +149,9 @@ function mapped(href, source) {
     "data/inventory.tsv": "data/inventory.tsv",
     "review/models/release-models.md": "models.html",
     "analysis/exhibits/README.md": "exhibits.html",
+    "analysis/result-impact/README.md": "result-impact.html",
+    "analysis/result-impact/follow-up.tsv": "data/follow-up.tsv",
+    "analysis/corrections/README.md": "corrections.html",
     "analysis/figure-traces/README.md": "figure-traces.html",
     "analysis/reader-errors/README.md": "reader-errors.html",
     "review/editorial-changes.md": "editorial.html",
@@ -158,7 +163,7 @@ function mapped(href, source) {
     (p.startsWith("paper/figures/")
       ? p.slice(6)
       : repo +
-        "/blob/v0.2.0/" +
+        "/blob/v0.3.0/" +
         p.split("/").map(encodeURIComponent).join("/"));
   return result + (anchor ? "#" + anchor : "");
 }
@@ -259,7 +264,7 @@ function card(a) {
             "PMC12170858",
           ].includes(a.pmcid)
         ? "exhibits.html"
-        : "";
+        : a.endpoint_checked_first === "True" ? "result-impact.html" : "";
   const trace =
     a.trace.file_anchors
       ?.split(" | ")
@@ -270,7 +275,7 @@ function card(a) {
           ` · <a href="${a.pmc}#${encodeURIComponent(id)}">Article file locator</a>`,
       )
       .join("") || "";
-  return `<details class="case" id="${a.pmcid}" data-first="${html(a.first_reader)}" data-status="${html(a.release_status)}" data-any="${Number(any)}" data-cited="${a.cited_by}" data-year="${a.year}" data-stage="${html(a.analysis_stage)}" data-search="${html(search)}">
+  return `<details class="case" id="${a.pmcid}" data-screened="${Number(a.endpoint_checked_first === "True")}" data-first="${html(a.first_reader)}" data-status="${html(a.release_status)}" data-any="${Number(any)}" data-cited="${a.cited_by}" data-year="${a.year}" data-stage="${html(a.analysis_stage)}" data-search="${html(search)}">
 <summary><span><span class="small">${a.pmcid} · ${a.year || "Year unavailable"} · ${a.cited_by} citations${labels[a.role] ? " · " + labels[a.role] : ""}</span><span class="ttl">${html(a.title)}</span></span></summary>
 <div class="case-body"><p><b>Assessment.</b> ${html(a.release_status)}.${a.release_status === "Boundary contradicted" ? ' Reading stored worksheet cells beyond the declared dimension overturned the declared boundary. <a href="reader-errors.html">Inspect the source check</a>.' : ""}</p><p><b>File assessments.</b> ${html(readings.join(". "))}.${agreement} Tested at ${html(a.limits)}.</p>
 ${a.role_reason ? `<p><b>Role in the paper.</b> ${html(a.role_reason)}</p>` : ""}${state}
@@ -296,15 +301,15 @@ emit(
   frame(
     "index.html",
     title,
-    `<section class="hero"><div><p class="meta">Working paper v0.2.0 · 2 December 2026</p><h1>When published data stop at a spreadsheet limit</h1><p class="lead">In a random sample of one million articles, ${summary.first} shared a table with evidence of missing records at a verified spreadsheet boundary. Restoring the missing genes changes an ovarian-cancer heatmap. In the pathway reconstructions, two supplementary results cross the 0.01 cutoff. In a later spatial study, 57,584 analyzed locations carry labels absent from the published reference spreadsheet.</p><div class="actions">${paperButton}<a href="cases.html">Explore the case inventory</a></div></div>
+    `<section class="hero"><div><p class="meta">Working paper v0.3.0 · 2 December 2026</p><h1>When published data stop at a spreadsheet limit</h1><p class="lead">In one million PubMed Central articles, ${summary.first} met the file criteria for probable loss at a worksheet limit. Restoring missing genes changed 56 of 500 profiles in an ovarian-cancer heatmap. In 15 other studies, a published result contained evidence that the shared table could no longer supply.</p><div class="actions">${paperButton}<a href="cases.html">Explore the case inventory</a></div></div>
 <figure class="finding"><figcaption>Where tables end</figcaption><p>Number of tables by last populated row</p><div class="bars" aria-hidden="true">${bars}</div><div class="axis" aria-hidden="true"><span>65,532</span><strong>65,536</strong><span>65,540</span></div><p>${summary.boundary_tables} tables end at the old Excel row limit. The 200 surrounding lengths average ${(summary.nearby_tables / 200).toFixed(2)} tables each. <a href="paper.html#results">See Figure 1</a></p></figure></section>
 <section class="stats" aria-label="Study population"><div class="stat"><strong>51,669</strong><span>articles with measurable tables</span></div><div class="stat"><strong>244</strong><span>articles reviewed at a boundary</span></div><div class="stat"><strong>${summary.both}</strong><span>verified-boundary cases both readers flagged</span></div></section>
 <section class="home-section"><h2>Did the shorter file reach the analysis?</h2><div><p>A study of childhood insulin resistance shared 1,048,575 results. Its authors adjusted for 7,284,429 tests. Their public code and the probabilities stored in the shorter file let us reproduce the paper’s count of 120 sites.</p><p><a href="exhibits.html">Read the calculation and the other case replays</a></p></div></section>
-<section class="home-section"><h2>Follow the evidence</h2><div class="trail"><a href="most-cited.html"><strong>Which highly cited papers have incomplete spreadsheets?</strong><span>Explore Vickovic, Razavi, Eren and the other studies in citation order.</span></a><a href="citation-trace.html"><strong>Which later results depended on these data?</strong><span>Trace three published calculations from the citing paper to the actual records it used.</span></a><a href="case-pmc9107348.html"><strong>A heatmap built from a shorter gene list</strong><span>All 500 plotted profiles match the short input. Using the larger matrix replaces 56 selections.</span></a><a href="case-pmc6765407.html"><strong>Cell types absent from the reference workbook</strong><span>The published spatial analysis assigns observations to 25 cell types missing from the shared reference.</span></a><a href="exhibits.html"><strong>Two copies after a correction</strong><span>The journal and PMC distribute different versions of a skin-microbiome dataset.</span></a><a href="reader-errors.html"><strong>Three cases the audit overturned</strong><span>Four worksheets reported a limit of 65,536 rows while storing additional measurements beyond it.</span></a><a href="methods.html"><strong>Reproduce the draw and counts</strong><span>Download the exact article versions, file receipts, reader decisions and calculation scripts.</span></a></div></section>`,
+<section class="home-section"><h2>Follow the evidence</h2><div class="trail"><a href="corrections.html"><strong>Three corrections with a verified worksheet boundary</strong><span>In one workbook, 23 intact rows followed a gap of 4,761 records.</span></a><a href="result-impact.html"><strong>Which results used more data than the public file?</strong><span>Compare named results with their source data across the 89 file-screen positives.</span></a><a href="most-cited.html"><strong>Which highly cited papers have incomplete spreadsheets?</strong><span>Explore Vickovic, Razavi, Eren and the other studies in citation order.</span></a><a href="citation-trace.html"><strong>Which later results depended on these data?</strong><span>Trace three published calculations from the citing paper to the actual records it used.</span></a><a href="case-pmc9107348.html"><strong>A heatmap built from a shorter gene list</strong><span>All 500 plotted profiles match the short input. Using the larger matrix replaces 56 selections.</span></a><a href="case-pmc6765407.html"><strong>Cell types absent from the reference workbook</strong><span>The published spatial analysis assigns observations to 25 cell types missing from the shared reference.</span></a><a href="exhibits.html"><strong>Two copies after a correction</strong><span>The journal and PMC distribute different versions of a skin-microbiome dataset.</span></a><a href="reader-errors.html"><strong>Three cases the audit overturned</strong><span>Four worksheets reported a limit of 65,536 rows while storing additional measurements beyond it.</span></a><a href="methods.html"><strong>Reproduce the draw and counts</strong><span>Download the exact article versions, file receipts, reader decisions and calculation scripts.</span></a></div></section>`,
   ),
 );
 const options = [
-  ["supported", "Probable loss at a verified boundary"],
+  ["supported", "Met the file criteria at a verified boundary"],
   ["contradicted", "Boundary contradicted on remeasurement"],
   ["probable silent loss", "Primary reader flags, before extent verification"],
   ["any", "Flagged by any reader"],
@@ -319,7 +324,7 @@ emit(
   frame(
     "cases.html",
     "Case inventory",
-    `<div class="intro"><p class="meta">Evidence inventory · 2 December 2026</p><h1>Case inventory</h1><p class="lead">Inspect all ${summary.reviewed_articles} adjudicated articles. The default view shows ${summary.first} studies with probable missing records at a verified boundary. Their order reflects evidence that the shorter input reached an analysis, followed by the role of the table and citation count. Open an article to see the judgment and its source files.</p><p class="actions"><a href="data/inventory.tsv" download>Download all 244 records (TSV)</a> <a href="methods.html">How the ranking works</a> <a href="most-cited.html">Browse by citation count</a></p></div>
+    `<div class="intro"><p class="meta">Evidence inventory · 2 December 2026</p><h1>Case inventory</h1><p class="lead">Inspect all ${summary.reviewed_articles} adjudicated articles. The default view shows ${summary.first} studies that met the file criteria at a verified boundary, including one whose published inventory was accounted for on follow-up. Their order reflects evidence that the shorter input reached an analysis, followed by the role of the table and citation count. Open an article to see the judgment and its source files.</p><p class="actions"><a href="data/inventory.tsv" download>Download all 244 records (TSV)</a> <a href="methods.html">How the ranking works</a> <a href="most-cited.html">Browse by citation count</a></p></div>
 <form id="filters" class="filters"><label class="search">Find an article<input type="search" name="query" placeholder="Title, author, DOI, PMC ID or filename"></label><label>Show<select name="scope">${options.map((x) => opt(...x)).join("")}</select></label><label>Analysis evidence<select name="stage">${[
       opt("", "All stages"),
       ...Object.keys(summary.stages)
@@ -339,6 +344,8 @@ article(
   '<div class="article-toolbar"><a href="paper.pdf">Download paper (PDF)</a><a href="data/inventory.tsv">Download evidence (TSV)</a></div>',
 );
 article("methods.html", "review/protocol.md", "Methods and reproduction");
+article("corrections.html", "analysis/corrections/README.md", "Published corrections to shortened tables");
+article("result-impact.html", "analysis/result-impact/README.md", "Which findings depend on the shared table?");
 article("models.html", "review/models/release-models.md", "Publication models");
 article(
   "exhibits.html",
@@ -360,6 +367,7 @@ for (const [from, to] of [
   ["site/style.css", "style.css"],
   ["site/cases.js", "cases.js"],
   ["data/inventory.tsv", "data/inventory.tsv"],
+  ["analysis/result-impact/follow-up.tsv", "data/follow-up.tsv"],
 ])
   emit(to, fs.readFileSync(path.join(root, from)));
 for (const f of fs.readdirSync(path.join(root, "paper/figures")).sort())
@@ -439,10 +447,10 @@ for (const a of supported) {
       "Spreadsheet evidence · " + heading,
       `<div class="article-shell"><aside class="toc"><b>Evidence record</b><a href="most-cited.html">Citation ranking</a><a href="cases.html#${a.pmcid}">Inventory and filters</a><a href="paper.html">Working paper</a></aside><article class="article">
 <p class="meta">Supplementary data audit · ${html(a.pmcid)}</p><h1>${html(heading)}</h1><p>${html(credit)} · <i>${html(bio.journal)}</i> · ${html(a.year)}<br>DOI <a href="https://doi.org/${html(a.doi)}">${html(a.doi)}</a> · <a href="${html(a.pmc)}">Source article</a></p>
-<h2>What is missing from the public data?</h2><p>${html(note?.loss || a.role_reason)}${note ? "" : " The measured file and its endpoint are listed below."}</p>
+<h2>What did the file review find?</h2><p>${html(note?.loss || a.role_reason)}${note ? "" : " The measured file and its endpoint are listed below."}</p>
 <h2>Did the shorter file enter the analysis?</h2><p><strong>${html(a.analysis_stage)}.</strong> ${html(a.stage_evidence || "The available public records do not identify the input to a specific calculation.")}</p>${finding}
 <h2>How widely is this paper cited?</h2><p>OpenAlex recorded <strong>${Number(a.cited_by).toLocaleString("en-US")} citations</strong> on 2 December 2026. A citing paper can discuss a method, reuse data from another archive or analyze the supplementary file. Those paths require separate evidence. <a href="${html(a.openalex)}">Citation record</a> · <a href="citation-trace.html">Citing-study evidence</a></p>
-<h2>Source files and reader evidence</h2><ul>${dimensions}</ul><ul>${files}</ul><details class="sub"><summary>Read the file judgments and alternatives</summary><ul>${details}</ul></details><p><a href="methods.html">Measurement and ranking methods</a> · <a href="data/inventory.tsv">Complete audit table</a></p></article></div>`,
+<h2>Source files and reader evidence</h2><p><a href="result-impact.html">Compare result-level evidence</a> · <a href="data/follow-up.tsv" download>Download the full follow-up ledger</a></p><ul>${dimensions}</ul><ul>${files}</ul><details class="sub"><summary>Read the file judgments and alternatives</summary><ul>${details}</ul></details><p><a href="methods.html">Measurement and ranking methods</a> · <a href="data/inventory.tsv">Complete audit table</a></p></article></div>`,
       "",
       { description, schema },
     ),
@@ -459,7 +467,7 @@ emit(
   frame(
     "most-cited.html",
     "Most-cited papers with incomplete supplementary spreadsheets",
-    `<div class="intro"><p class="meta">Citation ranking · 2 December 2026</p><h1>Most-cited papers with incomplete supplementary spreadsheets</h1><p class="lead">The three most-cited studies in this audit examine spatial transcriptomics, plasma cell-free DNA and the oral microbiome. Each has a public spreadsheet with evidence of missing records. Archived inputs let us trace the effect on specific analyses.</p><p><a href="citation-trace.html">Read the downstream replays</a> · <a href="cases.html">Search the full inventory</a></p></div><div class="article ranking"><h2>All 89 supported cases, in citation order</h2><p>Counts come from the dated OpenAlex snapshot. Ties are ordered by PMC identifier. The final column records the evidence about the source paper’s calculation. The citation count describes scholarly reach.</p><div class="table-scroll"><table><thead><tr><th>Rank</th><th>Source study and DOI</th><th>Citations</th><th>Analysis evidence</th></tr></thead><tbody>${rankingRows}</tbody></table></div></div>`,
+    `<div class="intro"><p class="meta">Citation ranking · 2 December 2026</p><h1>Most-cited papers with incomplete supplementary spreadsheets</h1><p class="lead">The three most-cited studies in this audit examine spatial transcriptomics, plasma cell-free DNA and the oral microbiome. Each has a public spreadsheet with evidence of missing records. Archived inputs let us trace the effect on specific analyses.</p><p><a href="citation-trace.html">Read the downstream replays</a> · <a href="cases.html">Search the full inventory</a></p></div><div class="article ranking"><h2>All 89 file-screen positives, in citation order</h2><p>Counts come from the dated OpenAlex snapshot. Ties are ordered by PMC identifier. The final column records the evidence about the source paper’s calculation. The citation count describes scholarly reach.</p><div class="table-scroll"><table><thead><tr><th>Rank</th><th>Source study and DOI</th><th>Citations</th><th>Analysis evidence</th></tr></thead><tbody>${rankingRows}</tbody></table></div></div>`,
   ),
 );
 article(

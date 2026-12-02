@@ -1,0 +1,18 @@
+query	service	service_hits	retained
+epmc_named	Europe PMC	632	632
+epmc_named_types	Europe PMC	288	288
+epmc_named_missing	Europe PMC	602	602
+epmc_boundary	Europe PMC	32	32
+epmc_rowmissing	Europe PMC	21	21
+epmc_transfer	Europe PMC	662	662
+epmc_upload	Europe PMC	184	184
+epmc_formats	Europe PMC	15	15
+epmc_incomplete	Europe PMC	222	222
+epmc_chain	Europe PMC	0	0
+pubmed_sheet	PubMed	43	43
+pubmed_boundary	PubMed	1	1
+pmc_sheet	PMC	773	773
+pmc_boundary	PMC	36	36
+crossref_1	Crossref	151969	30
+crossref_2	Crossref	255	30
+crossref_3	Crossref	146	30

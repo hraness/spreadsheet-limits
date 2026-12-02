@@ -1,0 +1,15 @@
+signature	deposited_format	articles
+1,048,576 rows	.csv	1
+1,048,576 rows	.xlsx	13
+1,048,576 rows	all	14
+16,384 columns	.xlsx	4
+16,384 columns	all	4
+16,384 rows	.xls	8
+16,384 rows	.xlsx	3
+16,384 rows	all	11
+256 columns	.xls	20
+256 columns	.xlsx	8
+256 columns	all	28
+65,536 rows	.xls	29
+65,536 rows	.xlsx	5
+65,536 rows	all	34

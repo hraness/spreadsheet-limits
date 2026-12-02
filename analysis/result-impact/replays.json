@@ -1,0 +1,238 @@
+{
+  "PMC4583400": {
+    "specimens": 2790,
+    "possible_pairs": 3890655,
+    "deposited_pairs": 678810,
+    "deposited_agree_at_three_decimals": 678810,
+    "named_positive_means_tested": 56,
+    "positive_means_matching": [
+      "Tanytarsus aculeatus",
+      "Tanytarsus ahyoni",
+      "Tanytarsus barbitarsis",
+      "Tanytarsus bispinosus",
+      "Tanytarsus biwatrifurcus",
+      "Tanytarsus brundini",
+      "Tanytarsus curticornis",
+      "Tanytarsus dendyi",
+      "Tanytarsus edwardi",
+      "Tanytarsus ejuncidus",
+      "Tanytarsus eminulus",
+      "Tanytarsus gracilentus",
+      "Tanytarsus gregarius",
+      "Tanytarsus herrmanni",
+      "Tanytarsus hjulorum",
+      "Tanytarsus inextentus",
+      "Tanytarsus iriolemeus",
+      "Tanytarsus kiseogi",
+      "Tanytarsus lestagei",
+      "Tanytarsus lugens",
+      "Tanytarsus mcmillani",
+      "Tanytarsus medius",
+      "Tanytarsus miriforceps",
+      "Tanytarsus nemorosus",
+      "Tanytarsus occultus",
+      "Tanytarsus oscillans",
+      "Tanytarsus ovatus",
+      "Tanytarsus oyamai",
+      "Tanytarsus pallidus",
+      "Tanytarsus pollexus",
+      "Tanytarsus shoudigitatus",
+      "Tanytarsus sylvaticus",
+      "Tanytarsus tamagotoi",
+      "Tanytarsus telmaticus",
+      "Tanytarsus unagiseptimus",
+      "Tanytarsus volgensis",
+      "Tanytarsus wirthi"
+    ],
+    "matching_means_without_a_retained_within_group_pair": [
+      "Tanytarsus aculeatus",
+      "Tanytarsus ahyoni",
+      "Tanytarsus biwatrifurcus",
+      "Tanytarsus dendyi",
+      "Tanytarsus edwardi",
+      "Tanytarsus ejuncidus",
+      "Tanytarsus eminulus",
+      "Tanytarsus gracilentus",
+      "Tanytarsus gregarius",
+      "Tanytarsus herrmanni",
+      "Tanytarsus inextentus",
+      "Tanytarsus iriolemeus",
+      "Tanytarsus kiseogi",
+      "Tanytarsus lestagei",
+      "Tanytarsus lugens",
+      "Tanytarsus mcmillani",
+      "Tanytarsus medius",
+      "Tanytarsus miriforceps",
+      "Tanytarsus nemorosus",
+      "Tanytarsus occultus",
+      "Tanytarsus oscillans",
+      "Tanytarsus ovatus",
+      "Tanytarsus pollexus",
+      "Tanytarsus shoudigitatus",
+      "Tanytarsus sylvaticus",
+      "Tanytarsus tamagotoi",
+      "Tanytarsus telmaticus",
+      "Tanytarsus unagiseptimus",
+      "Tanytarsus volgensis"
+    ]
+  },
+  "PMC4619461": {
+    "columns": 256,
+    "terminal_class": "MDE",
+    "identified_isomers_per_class": [
+      14,
+      29,
+      20,
+      116,
+      53,
+      5
+    ],
+    "reported_counts": [
+      14,
+      29,
+      20,
+      116,
+      53,
+      5
+    ],
+    "reported_total": 237,
+    "species_with_terminal_class": 3
+  },
+  "PMC4979022": {
+    "marker_sheet_ends_rows_and_chromosome": [
+      [
+        65536,
+        12
+      ],
+      [
+        65536,
+        5
+      ]
+    ],
+    "published_markers": 36,
+    "joined_markers": 36,
+    "missing_from_marker_sheets": 31,
+    "chromosome_14_markers": 20,
+    "chromosome_14_missing": 20,
+    "published_model_pairs": 58,
+    "paired_raw_and_BH_at_printed_precision": 58
+  },
+  "PMC7769233": {
+    "phenotyped": 355,
+    "genotyped": 436,
+    "deposited": 253,
+    "shared_calls_matching": 253,
+    "phenotyped_TT_reported": 125,
+    "phenotyped_TT_full": 125,
+    "phenotyped_TT_short": 75
+  },
+  "PMC10630373": {
+    "deposited_rows": 65535,
+    "last_plot_index": 65535,
+    "deposited_chromosome_labels": [
+      "1",
+      "1A",
+      "2",
+      "3",
+      "4"
+    ],
+    "last_plot_group": 4.0,
+    "highlighted_chromosomes": [
+      "2",
+      "3",
+      "17"
+    ],
+    "highlighted_chromosomes_missing": [
+      "17"
+    ],
+    "retained_rows_for_highlighted_contigs": {
+      "3361": 54,
+      "1534": 3929,
+      "391": 0
+    }
+  },
+  "PMC3562153": {
+    "7": {
+      "reported": 1978,
+      "companion_rows": 1978,
+      "directions": {
+        "Up": 750,
+        "Down": 1228
+      },
+      "unique_unigene_ids": 966,
+      "missing_after_last": 45,
+      "missing_before_last": 0
+    },
+    "10": {
+      "reported": 1024,
+      "companion_rows": 1024,
+      "directions": {
+        "Up": 581,
+        "Down": 443
+      },
+      "unique_unigene_ids": 486,
+      "missing_after_last": 18,
+      "missing_before_last": 0
+    },
+    "12": {
+      "reported": 3468,
+      "companion_rows": 3468,
+      "directions": {
+        "Up": 2674,
+        "Down": 794
+      },
+      "unique_unigene_ids": 1597,
+      "missing_after_last": 85,
+      "missing_before_last": 0
+    }
+  },
+  "PMC10442230": {
+    "deposited_records": 1048575,
+    "counts_by_condition": {
+      "no4SU_DMSO": 86108,
+      "no4SU_STM2457": 86108,
+      "T0_DMSO": 86108,
+      "T0_STM2457": 86108,
+      "T1_DMSO": 86108,
+      "T1_STM2457": 86108,
+      "T2_DMSO": 86108,
+      "T2_STM2457": 86108,
+      "T3_DMSO": 86108,
+      "T3_STM2457": 86108,
+      "T4_DMSO": 86108,
+      "T4_STM2457": 64581,
+      "T5_DMSO": 36806
+    },
+    "plotted_groups": 18,
+    "absent_plotted_groups": [
+      "T5_STM2457",
+      "T6_DMSO",
+      "T6_STM2457",
+      "T7_DMSO",
+      "T7_STM2457"
+    ]
+  },
+  "PMC5524700": {
+    "retained": 65535,
+    "lowest_score": 0.33,
+    "reported_score_bands": [
+      19,
+      346,
+      1510,
+      17889,
+      68467,
+      16040,
+      11131,
+      24103
+    ],
+    "all_descriptors": 139505,
+    "retained_by_inclusive_threshold": {
+      "0.5": 1875,
+      "0.45": 6198,
+      "0.4": 19764
+    },
+    "retained_strictly_above_0_45": 4890,
+    "retained_below_0_3": 0,
+    "reported_below_0_3": 51274
+  }
+}

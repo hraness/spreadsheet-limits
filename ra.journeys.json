@@ -28,6 +28,15 @@
           "action": "From a citation-ordered list, open the most-cited source paper on a phone with JavaScript disabled.",
           "expect": "Its independent evidence record identifies the source DOI and 57,584 downstream locations and links to the numerical replay.",
           "image": "04-search-arrival.png"
+        },
+        {
+          "action": "From the overview, open the correction search on a phone with JavaScript disabled.",
+          "expect": "The Genographic workbook comparison identifies 4,761 restored records after row 16,384 and links to its source measurements.",
+          "image": "05-correction.png"
+        },
+        {
+          "action": "Filter the inventory for a published catalogue accounted for in the boundary file.",
+          "expect": "One study remains, and its record explains the 237 reported isomers."
         }
       ],
       "run": [
@@ -39,7 +48,9 @@
         "site/style.css",
         "site/cases.js",
         "paper/manuscript.md",
-        "data/inventory.tsv"
+        "data/inventory.tsv",
+        "analysis/result-impact/README.md",
+        "analysis/corrections/README.md"
       ]
     }
   }

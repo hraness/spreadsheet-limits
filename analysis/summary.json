@@ -25,9 +25,10 @@
     "result": 45
   },
   "stages": {
-    "Broader analysis evidenced": 8,
+    "Broader analysis evidenced": 15,
     "Broader source available": 1,
+    "Published inventory accounted for": 1,
     "Restricted analysis supported": 1,
-    "Unresolved": 79
+    "Unresolved": 71
   }
 }
