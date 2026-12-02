@@ -1,0 +1,63 @@
+{
+  "dated_snapshot": "2026-12-02",
+  "unique_index_records": 2754,
+  "seed_to_record_edges": 2755,
+  "unique_pmcs_attempted": 1419,
+  "per_seed": {
+    "oral": {
+      "index_edges": 644,
+      "openalex": 610,
+      "europe_pmc": 414,
+      "both_indexes": 380,
+      "with_pmc_identifier": 281,
+      "xml_retrieval": {
+        "OAI cannotDisseminateFormat": 26,
+        "ok": 255
+      },
+      "with_resolved_bibliography": 248,
+      "with_resolved_body_reference": 244,
+      "with_candidate_pointer": 6
+    },
+    "ovarian": {
+      "index_edges": 12,
+      "openalex": 11,
+      "europe_pmc": 10,
+      "both_indexes": 9,
+      "with_pmc_identifier": 9,
+      "xml_retrieval": {
+        "ok": 9
+      },
+      "with_resolved_bibliography": 9,
+      "with_resolved_body_reference": 9,
+      "with_candidate_pointer": 0
+    },
+    "plasma": {
+      "index_edges": 819,
+      "openalex": 796,
+      "europe_pmc": 655,
+      "both_indexes": 632,
+      "with_pmc_identifier": 473,
+      "xml_retrieval": {
+        "OAI cannotDisseminateFormat": 25,
+        "ok": 448
+      },
+      "with_resolved_bibliography": 445,
+      "with_resolved_body_reference": 433,
+      "with_candidate_pointer": 5
+    },
+    "spatial": {
+      "index_edges": 1280,
+      "openalex": 1165,
+      "europe_pmc": 1013,
+      "both_indexes": 898,
+      "with_pmc_identifier": 656,
+      "xml_retrieval": {
+        "OAI cannotDisseminateFormat": 27,
+        "ok": 629
+      },
+      "with_resolved_bibliography": 610,
+      "with_resolved_body_reference": 583,
+      "with_candidate_pointer": 13
+    }
+  }
+}

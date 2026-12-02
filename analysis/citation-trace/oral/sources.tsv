@@ -1,0 +1,4 @@
+role	pmcid	filename	bytes	sha256	url
+Predecessor raw-count matrix	PMC4104879	1409644111_pnas.1409644111.sd02.xlsx	2893515	69dfd4f2ac7ff35065e17a77e1801a52efed337c822f03c9608b05517f03cd40	https://www.ebi.ac.uk/biostudies/files/S-EPMC4104879/1409644111_pnas.1409644111.sd02.xlsx
+Audited Table S3	PMC4817710	ismej2014195x6.xls	8017408	0aec3170fdd262dc8b3b87f417a7da4346c79ff825dab6319f82d46cbe6d6366	https://pmc-oa-opendata.s3.amazonaws.com/PMC4817710.1/ismej2014195x6.xls
+Downstream genus means	PMC4840391	DataSheet3.XLSX	49482	15e17e668854b3cf725fd873d484317ddae92f17ccc8af5924332601a8f50eeb	https://pmc-oa-opendata.s3.amazonaws.com/PMC4840391.1/DataSheet3.XLSX

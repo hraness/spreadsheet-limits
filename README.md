@@ -1,23 +1,36 @@
 # When published data stop at a spreadsheet limit
 
-**Hraness Research · Working paper v0.1.0 · 2 December 2026**
+**Hraness Research · Working paper v0.2.0 · 2 December 2026**
 
-We audited the supplementary tables of a random sample of one million PubMed Central articles. Of 51,669 articles with measurable tables, 244 had files retained for review. The first reader flagged 92 articles. Four worksheets in three of those articles contained scientific records beyond the dimension declared in the file. After independent boundary verification, **89 articles** had a probable loss and both original readers agreed in **79**. Each case has a public source, a dated version, and an explanation of the decision. [Read the paper](https://hraness.github.io/spreadsheet-limits/paper.html) · [Download the PDF](https://hraness.github.io/spreadsheet-limits/paper.pdf) · [Explore the inventory](https://hraness.github.io/spreadsheet-limits/cases.html)
+A public spreadsheet can preserve a convincing fragment of a study. One ovarian-cancer heatmap reproduces exactly from the fragment. Restoring the missing genes changes 56 of its 500 profiles. In the reconstructed pathway analysis, two supplementary results cross the 0.01 significance threshold, including response to estrogen. In a spatial-transcriptomics study, the public reference omits 25 cell types. In a later analysis, 57,584 locations carried one of those labels. The archived assignments preserve information absent from the public reference.
 
-A short public file can tell different stories about the research behind it. One ovarian-cancer heatmap reproduces all 500 published feature profiles when selection starts from a 16,383-gene prefix. Extending the same procedure to the full 19,177-gene release replaces 56. In a childhood insulin-resistance study, the shared CSV contains 1,048,575 records, yet the public code and stored adjusted probabilities support a calculation over 7,284,429 tests. The stored results reproduce the paper’s reported count of 120 sites. [Heatmap replay](analysis/figure-traces/README.md) · [Multiple-testing replay](analysis/exhibits/README.md)
+We audited 493,421 worksheets and text tables in a random sample of one million PubMed Central articles. **89 of 51,669 articles with measurable tables showed probable data loss at a verified spreadsheet boundary.** Both file readers agreed on 79. The 89 source papers had 6,913 citations in the dated OpenAlex counts. The study follows specific data into later calculations and records where their path remains unknown. [Read the working paper](https://hraness.github.io/spreadsheet-limits/paper.html) · [Download the PDF](https://hraness.github.io/spreadsheet-limits/paper.pdf) · [Search 244 reviewed articles](https://hraness.github.io/spreadsheet-limits/cases.html)
 
-## Find a paper or check a claim
+## Which highly cited papers have incomplete supplementary spreadsheets?
 
-| To examine | Start here |
+| Source study | OpenAlex citations, 2 Dec 2026 | What an independent reader can verify |
+|---|---:|---|
+| [Vickovic et al. · High-definition spatial transcriptomics for in situ tissue profiling](https://hraness.github.io/spreadsheet-limits/case-pmc6765407.html) · DOI 10.1038/s41592-019-0548-y | 1,263 | SPARK-X analyzed 103,602 locations. Of these, 57,584 had a label absent from the deposited reference. [Spatial replay](analysis/citation-trace/spatial/README.md) |
+| [Razavi et al. · High-intensity sequencing reveals the sources of plasma circulating cell-free DNA variants](https://hraness.github.io/spreadsheet-limits/case-pmc7061455.html) · DOI 10.1038/s41591-019-0652-7 | 893 | All 1,418 plasmaCHORD reference labels match a separate Figure 4 source. Of these, 1,190 are on chromosomes absent from the short Figure 3 sheet. [Plasma replay](analysis/citation-trace/plasma/README.md) |
+| [Eren et al. · Minimum entropy decomposition: Unsupervised oligotyping for sensitive partitioning of high-throughput marker gene sequences](https://hraness.github.io/spreadsheet-limits/case-pmc4817710.html) · DOI 10.1038/ismej.2014.195 | 670 | A predecessor count matrix reproduces all five leading genus means in a later plaque study. Substituting the 255-feature sheet changes all five. [Microbiome replay](analysis/citation-trace/oral/README.md) |
+
+The ranking is confined to the 89 supported cases in this sample. Each has a permanent HTML record with its source title, authorship, DOI, dated citation count, file measurements and assessment of the table’s role. The full review frame also includes deliberate fills, continuations, uncertainty and rejected boundaries. [All 89 in citation order](https://hraness.github.io/spreadsheet-limits/most-cited.html) · [Download all 244 reviewed papers](data/inventory.tsv) · [Sitemap](https://hraness.github.io/spreadsheet-limits/sitemap.xml)
+
+## Which findings change?
+
+The ovarian-cancer example reaches a primary figure. The shorter input reproduces the published clusters. We recovered all 32 published adjusted probabilities for the high-WFDC2 pathway table under 65 compatible inputs. On the full gene matrix, response to estrogen rises from 0.00539 to 0.01966–0.02115. Negative regulation of hydrolase activity also crosses the 0.01 cutoff. All 15 categories actually plotted in Figure 6F retain significance. An insulin-resistance study illustrates a different hazard. The authors’ stored multiple-testing adjustment gives 162 significant associations before control exclusion. Repeating the adjustment on just the surviving probabilities gives 107,516. The published count of 120 sites after control exclusion reproduces from the authors’ results. [Ovarian heatmap and pathways](https://hraness.github.io/spreadsheet-limits/ovarian-trace.html) · [Multiple-testing calculation](analysis/exhibits/README.md)
+
+Among the 89, one named source analysis supports restricted input, eight have evidence of a broader calculation or plotted result, one has a broader upstream resource and 79 have an unresolved analysis stage. The consequences for citing works were investigated for four selected studies. [Citation search and outcome replays](analysis/citation-trace/README.md) · [Role and analysis-stage judgments](data/stage-review.tsv)
+
+## Find the evidence behind a number
+
+| Question | Evidence |
 |---|---|
-| A specific paper, the evidence for loss and alternative readings | [Search all 244 articles](https://hraness.github.io/spreadsheet-limits/cases.html) · [Download TSV](data/inventory.tsv) |
-| How an affected table was used and why a case ranks where it does | [Role judgments](data/role-review.tsv) · [Analysis-stage evidence](data/stage-review.tsv) · [Field definitions](data/README.md) |
-| What the two archive projections mean | [Sampling and classification protocol](review/protocol.md) · [Estimates and intervals](analysis/estimates.tsv) |
-| Cases with reusable calculation or figure checks | [Five sampled studies and two published corrections](analysis/exhibits/README.md) · [Three most-cited first-reader cases](analysis/top-cases/top-case-notes.md) · [Three figure replays](analysis/figure-traces/README.md) · [Three false positives in the original audit](analysis/reader-errors/README.md) |
-| The file bytes, an alternative judgment or a correction | [Versioned file manifest](data/provenance/files.tsv) · [Reader evidence](data/judgments.tsv) · [Blank human rereading worksheet](review/human-worksheet.tsv) · [Article anchors](data/provenance/article-traces.tsv) · [Correction lookups](data/provenance/crossref.tsv) |
-| The paper, design precedents and revisions | [Manuscript source](paper/manuscript.md) · [Four publication models](review/models/release-models.md) · [Editorial response](review/editorial-changes.md) |
-
-The inventory also retains deliberate fills, file continuations, unresolved cases and disagreements. The history retains all 106 papers flagged by at least one reader, including overturned cases. All 106 have an individual rationale for the role of the table. Follow-up priority uses evidence that an analysis used restricted input, the table’s role and dated OpenAlex citations. The website also sorts by citations alone. The paper reports the study’s coverage and uncertainty. Its findings concern this archive snapshot and the file types the screen could measure.
+| How was the sample selected, and what do the intervals cover? | [Study protocol](review/protocol.md) · [Frozen sample](data/provenance/sample.tsv.gz) · [Estimates](analysis/estimates.tsv) |
+| Does the file stop where the spreadsheet reader says it does? | [Source file manifest](data/provenance/files.tsv) · [Remeasured rectangles](data/provenance/remeasurements.tsv) · [Four false boundaries](analysis/reader-errors/README.md) |
+| Which result used the data? | [Three most-cited source studies](analysis/top-cases/top-case-notes.md) · [Figure comparisons](analysis/figure-traces/README.md) · [Citing studies and compatible sources](analysis/citation-trace/README.md) |
+| Why was a paper included? | [Reader evidence](data/judgments.tsv) · [Table roles](data/role-review.tsv) · [Data dictionary](data/README.md) · [Human rereading worksheet](review/human-worksheet.tsv) |
+| Which published releases informed this project? | [Four scholarly release models](review/models/release-models.md) · [Editorial questions and responses](review/editorial-changes.md) · [Manuscript source](paper/manuscript.md) |
 
 ## Reproduce the results
 
@@ -53,9 +66,9 @@ python scripts/check_text_window.py source-cache
 python scripts/trace_articles.py source-cache
 ```
 
-The first command after installation reconstructs the frozen draw from 11 dated inventory partitions and checks its uncompressed digest. The next two retrieve and measure the matched files of all 92 original first-reader cases. Source downloads total approximately 2.36 GB for those 122 files alone. The retrieval command compares the retrieved XML and attachment hashes with the release and writes its own receipts to the dated directory under `source-cache/receipts`. To remeasure the 122 primary files directly from the frozen manifest, use `python scripts/measure.py source-cache --download`. The manifest separately identifies boundary files for the comparison articles. To replay a single selected analysis, start with its case guide in the table above. Their scripts work from versioned files and publish aggregate output.
+The first command after installation reconstructs the frozen draw from 11 dated inventory partitions and checks its uncompressed digest. The next two retrieve and measure the matched files of all 92 papers flagged by the primary file reader. Source downloads total approximately 2.36 GB for those 122 files alone. The retrieval command compares the retrieved XML and attachment hashes with the release and writes its own receipts to the dated directory under `source-cache/receipts`. To remeasure the 122 primary files directly from the frozen manifest, use `python scripts/measure.py source-cache --download`. The manifest separately identifies boundary files for the comparison articles. To replay a single selected analysis, start with its case guide in the table above. Their scripts work from versioned files and publish aggregate output.
 
-To rerun the original million-article screening step, use the same sampled identifier file and the archived screen. This makes many requests and writes the article, file and worksheet ledgers into the output directory. To run a small slice set `--first 0 --last 100` on the screening command.
+To repeat the million-article screen, supply the frozen draw to the screening program. This makes many requests and writes the article, file and worksheet ledgers into the output directory. To run a small slice set `--first 0 --last 100` on the screening command.
 
 ```sh
 mkdir -p source-cache/inventory
@@ -63,7 +76,7 @@ gzip -dc data/provenance/sample.tsv.gz > source-cache/inventory/sample-1000000-2
 python scripts/original/sheet_screen.py source-cache/inventory source-cache/screen --threads 4
 ```
 
-The separate gene-name date comparison can be recalculated from its frozen file-level counts. These commands reproduce both published gene-date summary tables, including the seeded bootstrap intervals.
+The gene-name date comparison can be recalculated from its frozen file-level counts. These commands reproduce both published gene-date summary tables, including the seeded bootstrap intervals.
 
 ```sh
 mkdir -p source-cache/gene-date
@@ -86,10 +99,10 @@ node site/pdf.mjs
 npm run check
 ```
 
-Matplotlib generates the three standalone SVG figures. The PDF is printed from the same paper as the HTML edition. Its checksum record ties the published PDF to the rendered page, fonts and figures. Browser-generated PDFs contain creation metadata and can have a different binary digest on a fresh build. The desktop and mobile reader journey is documented in [AGENTS.md](AGENTS.md).
+Matplotlib generates four standalone SVG figures. The PDF is printed from the same paper as the HTML edition. Its checksum record ties the published PDF to the rendered page, fonts and figures. Browser-generated PDFs contain creation metadata and can have a different binary digest on a fresh build. The desktop and mobile reader journey is documented in [AGENTS.md](AGENTS.md).
 
 ## Citation, corrections and reuse
 
-Cite Hraness (2026), *When published data stop at a spreadsheet limit*, working paper v0.1.0. For a case-level correction, identify the PMC identifier, worksheet, article or file version, and the evidence that changes the judgment. Versioned releases preserve the original result for comparison. [Cite this release](CITATION.cff) · [Release history](https://github.com/hraness/spreadsheet-limits/releases) · [Open an issue](https://github.com/hraness/spreadsheet-limits/issues)
+Cite Hraness (2026), *When published data stop at a spreadsheet limit*, working paper v0.2.0. For a case-level correction, identify the PMC identifier, worksheet, article or file version, and the evidence that changes the judgment. Versioned releases preserve the original result for comparison. [Cite this release](CITATION.cff) · [Release history](https://github.com/hraness/spreadsheet-limits/releases) · [Open an issue](https://github.com/hraness/spreadsheet-limits/issues)
 
 Hraness’s code uses the [MIT license](LICENSE). Hraness’s manuscript, figures and audit tables use [CC BY 4.0](paper/LICENSE-CC-BY-4.0.txt). Third-party research files remain available from their original sources under their own terms. The bundled fonts carry their own Open Font Licenses in [docs/fonts](docs/fonts).

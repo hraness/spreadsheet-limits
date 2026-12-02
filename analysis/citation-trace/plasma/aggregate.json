@@ -1,0 +1,61 @@
+{
+  "helzer_fragmentomics": {
+    "distinct_entries_in_published_sample_list": 198,
+    "paper_names_ega_dataset": true,
+    "paper_reports_198_samples": true,
+    "workflow_reads_alignment_files": true
+  },
+  "metach_training": {
+    "code_mentions_original_panel_files": false,
+    "named_files": [
+      "Razavi.CHIP.tsv",
+      "41591_2019_652_MOESM8_ESM.xlsx"
+    ],
+    "uses_wbc_and_biopsy_matched_labels": true
+  },
+  "original_panel_code": {
+    "code_names_both": true,
+    "either_file_in_original_repository": false,
+    "named_export": "Extended_Data_Fig_3c_d.tsv",
+    "named_input": "approx_posterior_by_alt.dispersion.tsv"
+  },
+  "plasmachord_provenance": {
+    "methods_name_original_study": true,
+    "model_code_names_figure_4c": true,
+    "preprocessing_names_annotated_cohort": true,
+    "publisher_and_archived_figure4_bytes_identical": true,
+    "summary_input_to_model": true
+  },
+  "plasmachord_validation": {
+    "ambiguous": 0,
+    "gene_labels_agree": 1417,
+    "matches_by_representation": {
+      "exact_single_base_substitution": 1148,
+      "normalized_deletion": 186,
+      "normalized_insertion": 84
+    },
+    "matches_outside_four_chromosomes_in_3cd": 1190,
+    "participants": 114,
+    "records": 1418,
+    "reference_origins": {
+      "Tumor": 507,
+      "WBC": 911
+    },
+    "reference_origins_agree": 1418,
+    "unique_edit_keys": 1418,
+    "unique_original_matches": 1418,
+    "unmatched": 0
+  },
+  "poon_table_2": {
+    "populated_variant_rows": 81
+  },
+  "separate_citation_of_figure_4": {
+    "figure_4a_matched_mutations": 918,
+    "figure_4a_sum_of_cfdna_categories": 1725,
+    "metach_text_percent_described_as_patients": 53.2,
+    "razavi_text_matched_mutations": 918,
+    "razavi_text_mutation_percent": 53.2,
+    "razavi_text_percent_of_patients_with_evidence": 89.5,
+    "razavi_text_total_mutations": 1727
+  }
+}

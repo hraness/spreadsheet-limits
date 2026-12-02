@@ -714,3 +714,15 @@ footer > .wrap {
     print-color-adjust: exact;
   }
 }
+
+.ranking {
+  margin: 0 0 3rem;
+}
+.ranking td:first-child,
+.ranking td:nth-child(3) {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.ranking td:nth-child(2) {
+  min-width: 16rem;
+}

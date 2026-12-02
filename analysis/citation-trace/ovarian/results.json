@@ -1,0 +1,2529 @@
+{
+  "published_cluster_sizes": {
+    "A": 288,
+    "B": 212
+  },
+  "exact_prefix_cluster_agreement": 500,
+  "full_matrix_sensitivity": {
+    "0": {
+      "published_profiles_retained": 444,
+      "shared_profiles_changing_cluster": 2,
+      "full_cluster_sizes": {
+        "A": 288,
+        "B": 212
+      },
+      "panels": {
+        "B": {
+          "terms_with_reproduced_raw_probability": 84,
+          "unique_reported_hit_symbols": 120,
+          "hit_symbols_in_published_cluster": 91,
+          "hit_symbols_in_either_published_cluster": 91,
+          "hit_symbols_in_full_cluster": 75,
+          "terms": [
+            {
+              "go": "GO:0048771",
+              "term": "tissue remodeling",
+              "reported_hits": 13,
+              "matched_s6": 11,
+              "reported_hits_in_full_cluster": 10
+            },
+            {
+              "go": "GO:0031589",
+              "term": "cell-substrate adhesion",
+              "reported_hits": 18,
+              "matched_s6": 15,
+              "reported_hits_in_full_cluster": 14
+            },
+            {
+              "go": "GO:0030198",
+              "term": "extracellular matrix organization",
+              "reported_hits": 16,
+              "matched_s6": 16,
+              "reported_hits_in_full_cluster": 15
+            },
+            {
+              "go": "GO:0043062",
+              "term": "extracellular structure organization",
+              "reported_hits": 16,
+              "matched_s6": 16,
+              "reported_hits_in_full_cluster": 15
+            },
+            {
+              "go": "GO:0045229",
+              "term": "external encapsulating structure organization",
+              "reported_hits": 16,
+              "matched_s6": 16,
+              "reported_hits_in_full_cluster": 15
+            },
+            {
+              "go": "GO:0001503",
+              "term": "ossification",
+              "reported_hits": 18,
+              "matched_s6": 17,
+              "reported_hits_in_full_cluster": 16
+            },
+            {
+              "go": "GO:0061383",
+              "term": "trabecula morphogenesis",
+              "reported_hits": 7,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:0034329",
+              "term": "cell junction assembly",
+              "reported_hits": 18,
+              "matched_s6": 14,
+              "reported_hits_in_full_cluster": 14
+            },
+            {
+              "go": "GO:0045765",
+              "term": "regulation of angiogenesis",
+              "reported_hits": 16,
+              "matched_s6": 11,
+              "reported_hits_in_full_cluster": 10
+            },
+            {
+              "go": "GO:0010810",
+              "term": "regulation of cell-substrate adhesion",
+              "reported_hits": 13,
+              "matched_s6": 13,
+              "reported_hits_in_full_cluster": 12
+            },
+            {
+              "go": "GO:0060326",
+              "term": "cell chemotaxis",
+              "reported_hits": 15,
+              "matched_s6": 13,
+              "reported_hits_in_full_cluster": 11
+            },
+            {
+              "go": "GO:0045667",
+              "term": "regulation of osteoblast differentiation",
+              "reported_hits": 10,
+              "matched_s6": 10,
+              "reported_hits_in_full_cluster": 9
+            },
+            {
+              "go": "GO:1901888",
+              "term": "regulation of cell junction assembly",
+              "reported_hits": 12,
+              "matched_s6": 10,
+              "reported_hits_in_full_cluster": 10
+            },
+            {
+              "go": "GO:0001706",
+              "term": "endoderm formation",
+              "reported_hits": 7,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0030111",
+              "term": "regulation of Wnt signaling pathway",
+              "reported_hits": 15,
+              "matched_s6": 12,
+              "reported_hits_in_full_cluster": 11
+            },
+            {
+              "go": "GO:0042060",
+              "term": "wound healing",
+              "reported_hits": 17,
+              "matched_s6": 12,
+              "reported_hits_in_full_cluster": 10
+            },
+            {
+              "go": "GO:0060393",
+              "term": "regulation of pathway-restricted SMAD protein phosphorylation",
+              "reported_hits": 7,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:2000027",
+              "term": "regulation of animal organ morphogenesis",
+              "reported_hits": 9,
+              "matched_s6": 9,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:0003002",
+              "term": "regionalization",
+              "reported_hits": 14,
+              "matched_s6": 13,
+              "reported_hits_in_full_cluster": 9
+            },
+            {
+              "go": "GO:0110149",
+              "term": "regulation of biomineralization",
+              "reported_hits": 8,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0001659",
+              "term": "temperature homeostasis",
+              "reported_hits": 10,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:0198738",
+              "term": "cell-cell signaling by wnt",
+              "reported_hits": 16,
+              "matched_s6": 13,
+              "reported_hits_in_full_cluster": 12
+            },
+            {
+              "go": "GO:0007492",
+              "term": "endoderm development",
+              "reported_hits": 7,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0061045",
+              "term": "negative regulation of wound healing",
+              "reported_hits": 7,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 4
+            },
+            {
+              "go": "GO:0003179",
+              "term": "heart valve morphogenesis",
+              "reported_hits": 6,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0030278",
+              "term": "regulation of ossification",
+              "reported_hits": 8,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0001654",
+              "term": "eye development",
+              "reported_hits": 14,
+              "matched_s6": 13,
+              "reported_hits_in_full_cluster": 12
+            },
+            {
+              "go": "GO:0048608",
+              "term": "reproductive structure development",
+              "reported_hits": 15,
+              "matched_s6": 10,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0048568",
+              "term": "embryonic organ development",
+              "reported_hits": 15,
+              "matched_s6": 13,
+              "reported_hits_in_full_cluster": 11
+            },
+            {
+              "go": "GO:0061458",
+              "term": "reproductive system development",
+              "reported_hits": 15,
+              "matched_s6": 10,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0048738",
+              "term": "cardiac muscle tissue development",
+              "reported_hits": 11,
+              "matched_s6": 10,
+              "reported_hits_in_full_cluster": 8
+            },
+            {
+              "go": "GO:0003203",
+              "term": "endocardial cushion morphogenesis",
+              "reported_hits": 5,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 4
+            },
+            {
+              "go": "GO:1990845",
+              "term": "adaptive thermogenesis",
+              "reported_hits": 9,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:1905332",
+              "term": "positive regulation of morphogenesis of an epithelium",
+              "reported_hits": 5,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 4
+            },
+            {
+              "go": "GO:0045926",
+              "term": "negative regulation of growth",
+              "reported_hits": 11,
+              "matched_s6": 9,
+              "reported_hits_in_full_cluster": 9
+            },
+            {
+              "go": "GO:0071222",
+              "term": "cellular response to lipopolysaccharide",
+              "reported_hits": 10,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:0090092",
+              "term": "regulation of transmembrane receptor protein serine/threonine kinase signaling pathway",
+              "reported_hits": 11,
+              "matched_s6": 10,
+              "reported_hits_in_full_cluster": 9
+            },
+            {
+              "go": "GO:0110148",
+              "term": "biomineralization",
+              "reported_hits": 9,
+              "matched_s6": 8,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:0045165",
+              "term": "cell fate commitment",
+              "reported_hits": 11,
+              "matched_s6": 10,
+              "reported_hits_in_full_cluster": 9
+            },
+            {
+              "go": "GO:0060173",
+              "term": "limb development",
+              "reported_hits": 9,
+              "matched_s6": 9,
+              "reported_hits_in_full_cluster": 8
+            },
+            {
+              "go": "GO:1902895",
+              "term": "positive regulation of pri-miRNA transcription by RNA polymerase II",
+              "reported_hits": 5,
+              "matched_s6": 4,
+              "reported_hits_in_full_cluster": 3
+            },
+            {
+              "go": "GO:0042698",
+              "term": "ovulation cycle",
+              "reported_hits": 6,
+              "matched_s6": 3,
+              "reported_hits_in_full_cluster": 3
+            },
+            {
+              "go": "GO:0060343",
+              "term": "trabecula formation",
+              "reported_hits": 4,
+              "matched_s6": 4,
+              "reported_hits_in_full_cluster": 3
+            },
+            {
+              "go": "GO:0003158",
+              "term": "endothelium development",
+              "reported_hits": 8,
+              "matched_s6": 8,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0097529",
+              "term": "myeloid leukocyte migration",
+              "reported_hits": 10,
+              "matched_s6": 10,
+              "reported_hits_in_full_cluster": 9
+            },
+            {
+              "go": "GO:0007416",
+              "term": "synapse assembly",
+              "reported_hits": 9,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0033627",
+              "term": "cell adhesion mediated by integrin",
+              "reported_hits": 6,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0048661",
+              "term": "positive regulation of smooth muscle cell proliferation",
+              "reported_hits": 7,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0050920",
+              "term": "regulation of chemotaxis",
+              "reported_hits": 10,
+              "matched_s6": 9,
+              "reported_hits_in_full_cluster": 8
+            },
+            {
+              "go": "GO:0070555",
+              "term": "response to interleukin-1",
+              "reported_hits": 8,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0048844",
+              "term": "artery morphogenesis",
+              "reported_hits": 6,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 4
+            },
+            {
+              "go": "GO:0050808",
+              "term": "synapse organization",
+              "reported_hits": 14,
+              "matched_s6": 12,
+              "reported_hits_in_full_cluster": 12
+            },
+            {
+              "go": "GO:0021536",
+              "term": "diencephalon development",
+              "reported_hits": 6,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 4
+            },
+            {
+              "go": "GO:0090288",
+              "term": "negative regulation of cellular response to growth factor stimulus",
+              "reported_hits": 7,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0014706",
+              "term": "striated muscle tissue development",
+              "reported_hits": 13,
+              "matched_s6": 12,
+              "reported_hits_in_full_cluster": 10
+            },
+            {
+              "go": "GO:0048754",
+              "term": "branching morphogenesis of an epithelial tube",
+              "reported_hits": 8,
+              "matched_s6": 8,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0071347",
+              "term": "cellular response to interleukin-1",
+              "reported_hits": 7,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 4
+            },
+            {
+              "go": "GO:0001764",
+              "term": "neuron migration",
+              "reported_hits": 8,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:0045446",
+              "term": "endothelial cell differentiation",
+              "reported_hits": 7,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:0071216",
+              "term": "cellular response to biotic stimulus",
+              "reported_hits": 10,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:0033002",
+              "term": "muscle cell proliferation",
+              "reported_hits": 10,
+              "matched_s6": 9,
+              "reported_hits_in_full_cluster": 8
+            },
+            {
+              "go": "GO:0061311",
+              "term": "cell surface receptor signaling pathway involved in heart development",
+              "reported_hits": 4,
+              "matched_s6": 4,
+              "reported_hits_in_full_cluster": 3
+            },
+            {
+              "go": "GO:0061614",
+              "term": "pri-miRNA transcription by RNA polymerase II",
+              "reported_hits": 5,
+              "matched_s6": 4,
+              "reported_hits_in_full_cluster": 3
+            },
+            {
+              "go": "GO:0008045",
+              "term": "motor neuron axon guidance",
+              "reported_hits": 4,
+              "matched_s6": 3,
+              "reported_hits_in_full_cluster": 3
+            },
+            {
+              "go": "GO:0090596",
+              "term": "sensory organ morphogenesis",
+              "reported_hits": 10,
+              "matched_s6": 9,
+              "reported_hits_in_full_cluster": 8
+            },
+            {
+              "go": "GO:0050807",
+              "term": "regulation of synapse organization",
+              "reported_hits": 9,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0032102",
+              "term": "negative regulation of response to external stimulus",
+              "reported_hits": 13,
+              "matched_s6": 11,
+              "reported_hits_in_full_cluster": 8
+            },
+            {
+              "go": "GO:0048333",
+              "term": "mesodermal cell differentiation",
+              "reported_hits": 4,
+              "matched_s6": 3,
+              "reported_hits_in_full_cluster": 3
+            },
+            {
+              "go": "GO:0009615",
+              "term": "response to virus",
+              "reported_hits": 12,
+              "matched_s6": 9,
+              "reported_hits_in_full_cluster": 4
+            },
+            {
+              "go": "GO:0051607",
+              "term": "defense response to virus",
+              "reported_hits": 10,
+              "matched_s6": 8,
+              "reported_hits_in_full_cluster": 3
+            },
+            {
+              "go": "GO:0140546",
+              "term": "defense response to symbiont",
+              "reported_hits": 10,
+              "matched_s6": 8,
+              "reported_hits_in_full_cluster": 3
+            },
+            {
+              "go": "GO:0060993",
+              "term": "kidney morphogenesis",
+              "reported_hits": 6,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 3
+            },
+            {
+              "go": "GO:0050803",
+              "term": "regulation of synapse structure or activity",
+              "reported_hits": 9,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0061041",
+              "term": "regulation of wound healing",
+              "reported_hits": 7,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 4
+            },
+            {
+              "go": "GO:0000302",
+              "term": "response to reactive oxygen species",
+              "reported_hits": 9,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0048015",
+              "term": "phosphatidylinositol-mediated signaling",
+              "reported_hits": 8,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 4
+            },
+            {
+              "go": "GO:0098742",
+              "term": "cell-cell adhesion via plasma-membrane adhesion molecules",
+              "reported_hits": 10,
+              "matched_s6": 8,
+              "reported_hits_in_full_cluster": 8
+            },
+            {
+              "go": "GO:0048732",
+              "term": "gland development",
+              "reported_hits": 13,
+              "matched_s6": 9,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0045785",
+              "term": "positive regulation of cell adhesion",
+              "reported_hits": 13,
+              "matched_s6": 12,
+              "reported_hits_in_full_cluster": 12
+            },
+            {
+              "go": "GO:0050673",
+              "term": "epithelial cell proliferation",
+              "reported_hits": 13,
+              "matched_s6": 11,
+              "reported_hits_in_full_cluster": 9
+            },
+            {
+              "go": "GO:0050678",
+              "term": "regulation of epithelial cell proliferation",
+              "reported_hits": 12,
+              "matched_s6": 10,
+              "reported_hits_in_full_cluster": 8
+            },
+            {
+              "go": "GO:0045453",
+              "term": "bone resorption",
+              "reported_hits": 5,
+              "matched_s6": 4,
+              "reported_hits_in_full_cluster": 3
+            },
+            {
+              "go": "GO:0032570",
+              "term": "response to progesterone",
+              "reported_hits": 4,
+              "matched_s6": 3,
+              "reported_hits_in_full_cluster": 3
+            },
+            {
+              "go": "GO:0040036",
+              "term": "regulation of fibroblast growth factor receptor signaling pathway",
+              "reported_hits": 4,
+              "matched_s6": 4,
+              "reported_hits_in_full_cluster": 3
+            }
+          ]
+        },
+        "A": {
+          "terms_with_reproduced_raw_probability": 32,
+          "unique_reported_hit_symbols": 116,
+          "hit_symbols_in_published_cluster": 116,
+          "hit_symbols_in_either_published_cluster": 116,
+          "hit_symbols_in_full_cluster": 111,
+          "terms": [
+            {
+              "go": "GO:0008544",
+              "term": "epidermis development",
+              "reported_hits": 24,
+              "matched_s6": 24,
+              "reported_hits_in_full_cluster": 24
+            },
+            {
+              "go": "GO:0043588",
+              "term": "skin development",
+              "reported_hits": 21,
+              "matched_s6": 21,
+              "reported_hits_in_full_cluster": 21
+            },
+            {
+              "go": "GO:0016338",
+              "term": "calcium-independent cell-cell adhesion via plasma membrane cell-adhesion molecules",
+              "reported_hits": 7,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0031069",
+              "term": "hair follicle morphogenesis",
+              "reported_hits": 7,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0052547",
+              "term": "regulation of peptidase activity",
+              "reported_hits": 23,
+              "matched_s6": 23,
+              "reported_hits_in_full_cluster": 22
+            },
+            {
+              "go": "GO:0045216",
+              "term": "cell-cell junction organization",
+              "reported_hits": 15,
+              "matched_s6": 15,
+              "reported_hits_in_full_cluster": 15
+            },
+            {
+              "go": "GO:0048730",
+              "term": "epidermis morphogenesis",
+              "reported_hits": 7,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0034329",
+              "term": "cell junction assembly",
+              "reported_hits": 21,
+              "matched_s6": 21,
+              "reported_hits_in_full_cluster": 21
+            },
+            {
+              "go": "GO:0030216",
+              "term": "keratinocyte differentiation",
+              "reported_hits": 12,
+              "matched_s6": 12,
+              "reported_hits_in_full_cluster": 12
+            },
+            {
+              "go": "GO:0050673",
+              "term": "epithelial cell proliferation",
+              "reported_hits": 21,
+              "matched_s6": 21,
+              "reported_hits_in_full_cluster": 20
+            },
+            {
+              "go": "GO:0060669",
+              "term": "embryonic placenta morphogenesis",
+              "reported_hits": 6,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:0060562",
+              "term": "epithelial tube morphogenesis",
+              "reported_hits": 17,
+              "matched_s6": 17,
+              "reported_hits_in_full_cluster": 17
+            },
+            {
+              "go": "GO:0010466",
+              "term": "negative regulation of peptidase activity",
+              "reported_hits": 15,
+              "matched_s6": 15,
+              "reported_hits_in_full_cluster": 14
+            },
+            {
+              "go": "GO:0061138",
+              "term": "morphogenesis of a branching epithelium",
+              "reported_hits": 12,
+              "matched_s6": 12,
+              "reported_hits_in_full_cluster": 12
+            },
+            {
+              "go": "GO:0001667",
+              "term": "ameboidal-type cell migration",
+              "reported_hits": 20,
+              "matched_s6": 20,
+              "reported_hits_in_full_cluster": 20
+            },
+            {
+              "go": "GO:0060571",
+              "term": "morphogenesis of an epithelial fold",
+              "reported_hits": 5,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0001763",
+              "term": "morphogenesis of a branching structure",
+              "reported_hits": 12,
+              "matched_s6": 12,
+              "reported_hits_in_full_cluster": 12
+            },
+            {
+              "go": "GO:0022404",
+              "term": "molting cycle process",
+              "reported_hits": 8,
+              "matched_s6": 8,
+              "reported_hits_in_full_cluster": 8
+            },
+            {
+              "go": "GO:0022405",
+              "term": "hair cycle process",
+              "reported_hits": 8,
+              "matched_s6": 8,
+              "reported_hits_in_full_cluster": 8
+            },
+            {
+              "go": "GO:0048863",
+              "term": "stem cell differentiation",
+              "reported_hits": 12,
+              "matched_s6": 12,
+              "reported_hits_in_full_cluster": 12
+            },
+            {
+              "go": "GO:0016331",
+              "term": "morphogenesis of embryonic epithelium",
+              "reported_hits": 10,
+              "matched_s6": 10,
+              "reported_hits_in_full_cluster": 10
+            },
+            {
+              "go": "GO:0071621",
+              "term": "granulocyte chemotaxis",
+              "reported_hits": 9,
+              "matched_s6": 9,
+              "reported_hits_in_full_cluster": 9
+            },
+            {
+              "go": "GO:0050878",
+              "term": "regulation of body fluid levels",
+              "reported_hits": 16,
+              "matched_s6": 16,
+              "reported_hits_in_full_cluster": 15
+            },
+            {
+              "go": "GO:0051346",
+              "term": "negative regulation of hydrolase activity",
+              "reported_hits": 16,
+              "matched_s6": 16,
+              "reported_hits_in_full_cluster": 15
+            },
+            {
+              "go": "GO:0043627",
+              "term": "response to estrogen",
+              "reported_hits": 7,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:0042060",
+              "term": "wound healing",
+              "reported_hits": 17,
+              "matched_s6": 17,
+              "reported_hits_in_full_cluster": 17
+            },
+            {
+              "go": "GO:0048568",
+              "term": "embryonic organ development",
+              "reported_hits": 17,
+              "matched_s6": 17,
+              "reported_hits_in_full_cluster": 17
+            },
+            {
+              "go": "GO:0055078",
+              "term": "sodium ion homeostasis",
+              "reported_hits": 6,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:0045785",
+              "term": "positive regulation of cell adhesion",
+              "reported_hits": 17,
+              "matched_s6": 17,
+              "reported_hits_in_full_cluster": 15
+            },
+            {
+              "go": "GO:0008543",
+              "term": "fibroblast growth factor receptor signaling pathway",
+              "reported_hits": 7,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0045604",
+              "term": "regulation of epidermal cell differentiation",
+              "reported_hits": 6,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:0019731",
+              "term": "antibacterial humoral response",
+              "reported_hits": 6,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 6
+            }
+          ]
+        }
+      }
+    },
+    "5": {
+      "published_profiles_retained": 446,
+      "shared_profiles_changing_cluster": 2,
+      "full_cluster_sizes": {
+        "A": 289,
+        "B": 211
+      },
+      "panels": {
+        "B": {
+          "terms_with_reproduced_raw_probability": 84,
+          "unique_reported_hit_symbols": 120,
+          "hit_symbols_in_published_cluster": 91,
+          "hit_symbols_in_either_published_cluster": 91,
+          "hit_symbols_in_full_cluster": 77,
+          "terms": [
+            {
+              "go": "GO:0048771",
+              "term": "tissue remodeling",
+              "reported_hits": 13,
+              "matched_s6": 11,
+              "reported_hits_in_full_cluster": 10
+            },
+            {
+              "go": "GO:0031589",
+              "term": "cell-substrate adhesion",
+              "reported_hits": 18,
+              "matched_s6": 15,
+              "reported_hits_in_full_cluster": 14
+            },
+            {
+              "go": "GO:0030198",
+              "term": "extracellular matrix organization",
+              "reported_hits": 16,
+              "matched_s6": 16,
+              "reported_hits_in_full_cluster": 15
+            },
+            {
+              "go": "GO:0043062",
+              "term": "extracellular structure organization",
+              "reported_hits": 16,
+              "matched_s6": 16,
+              "reported_hits_in_full_cluster": 15
+            },
+            {
+              "go": "GO:0045229",
+              "term": "external encapsulating structure organization",
+              "reported_hits": 16,
+              "matched_s6": 16,
+              "reported_hits_in_full_cluster": 15
+            },
+            {
+              "go": "GO:0001503",
+              "term": "ossification",
+              "reported_hits": 18,
+              "matched_s6": 17,
+              "reported_hits_in_full_cluster": 16
+            },
+            {
+              "go": "GO:0061383",
+              "term": "trabecula morphogenesis",
+              "reported_hits": 7,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:0034329",
+              "term": "cell junction assembly",
+              "reported_hits": 18,
+              "matched_s6": 14,
+              "reported_hits_in_full_cluster": 14
+            },
+            {
+              "go": "GO:0045765",
+              "term": "regulation of angiogenesis",
+              "reported_hits": 16,
+              "matched_s6": 11,
+              "reported_hits_in_full_cluster": 10
+            },
+            {
+              "go": "GO:0010810",
+              "term": "regulation of cell-substrate adhesion",
+              "reported_hits": 13,
+              "matched_s6": 13,
+              "reported_hits_in_full_cluster": 12
+            },
+            {
+              "go": "GO:0060326",
+              "term": "cell chemotaxis",
+              "reported_hits": 15,
+              "matched_s6": 13,
+              "reported_hits_in_full_cluster": 12
+            },
+            {
+              "go": "GO:0045667",
+              "term": "regulation of osteoblast differentiation",
+              "reported_hits": 10,
+              "matched_s6": 10,
+              "reported_hits_in_full_cluster": 9
+            },
+            {
+              "go": "GO:1901888",
+              "term": "regulation of cell junction assembly",
+              "reported_hits": 12,
+              "matched_s6": 10,
+              "reported_hits_in_full_cluster": 10
+            },
+            {
+              "go": "GO:0001706",
+              "term": "endoderm formation",
+              "reported_hits": 7,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0030111",
+              "term": "regulation of Wnt signaling pathway",
+              "reported_hits": 15,
+              "matched_s6": 12,
+              "reported_hits_in_full_cluster": 11
+            },
+            {
+              "go": "GO:0042060",
+              "term": "wound healing",
+              "reported_hits": 17,
+              "matched_s6": 12,
+              "reported_hits_in_full_cluster": 10
+            },
+            {
+              "go": "GO:0060393",
+              "term": "regulation of pathway-restricted SMAD protein phosphorylation",
+              "reported_hits": 7,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:2000027",
+              "term": "regulation of animal organ morphogenesis",
+              "reported_hits": 9,
+              "matched_s6": 9,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:0003002",
+              "term": "regionalization",
+              "reported_hits": 14,
+              "matched_s6": 13,
+              "reported_hits_in_full_cluster": 9
+            },
+            {
+              "go": "GO:0110149",
+              "term": "regulation of biomineralization",
+              "reported_hits": 8,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0001659",
+              "term": "temperature homeostasis",
+              "reported_hits": 10,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:0198738",
+              "term": "cell-cell signaling by wnt",
+              "reported_hits": 16,
+              "matched_s6": 13,
+              "reported_hits_in_full_cluster": 12
+            },
+            {
+              "go": "GO:0007492",
+              "term": "endoderm development",
+              "reported_hits": 7,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0061045",
+              "term": "negative regulation of wound healing",
+              "reported_hits": 7,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 4
+            },
+            {
+              "go": "GO:0003179",
+              "term": "heart valve morphogenesis",
+              "reported_hits": 6,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0030278",
+              "term": "regulation of ossification",
+              "reported_hits": 8,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0001654",
+              "term": "eye development",
+              "reported_hits": 14,
+              "matched_s6": 13,
+              "reported_hits_in_full_cluster": 12
+            },
+            {
+              "go": "GO:0048608",
+              "term": "reproductive structure development",
+              "reported_hits": 15,
+              "matched_s6": 10,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0048568",
+              "term": "embryonic organ development",
+              "reported_hits": 15,
+              "matched_s6": 13,
+              "reported_hits_in_full_cluster": 11
+            },
+            {
+              "go": "GO:0061458",
+              "term": "reproductive system development",
+              "reported_hits": 15,
+              "matched_s6": 10,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0048738",
+              "term": "cardiac muscle tissue development",
+              "reported_hits": 11,
+              "matched_s6": 10,
+              "reported_hits_in_full_cluster": 8
+            },
+            {
+              "go": "GO:0003203",
+              "term": "endocardial cushion morphogenesis",
+              "reported_hits": 5,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 4
+            },
+            {
+              "go": "GO:1990845",
+              "term": "adaptive thermogenesis",
+              "reported_hits": 9,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:1905332",
+              "term": "positive regulation of morphogenesis of an epithelium",
+              "reported_hits": 5,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 4
+            },
+            {
+              "go": "GO:0045926",
+              "term": "negative regulation of growth",
+              "reported_hits": 11,
+              "matched_s6": 9,
+              "reported_hits_in_full_cluster": 9
+            },
+            {
+              "go": "GO:0071222",
+              "term": "cellular response to lipopolysaccharide",
+              "reported_hits": 10,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0090092",
+              "term": "regulation of transmembrane receptor protein serine/threonine kinase signaling pathway",
+              "reported_hits": 11,
+              "matched_s6": 10,
+              "reported_hits_in_full_cluster": 9
+            },
+            {
+              "go": "GO:0110148",
+              "term": "biomineralization",
+              "reported_hits": 9,
+              "matched_s6": 8,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:0045165",
+              "term": "cell fate commitment",
+              "reported_hits": 11,
+              "matched_s6": 10,
+              "reported_hits_in_full_cluster": 9
+            },
+            {
+              "go": "GO:0060173",
+              "term": "limb development",
+              "reported_hits": 9,
+              "matched_s6": 9,
+              "reported_hits_in_full_cluster": 8
+            },
+            {
+              "go": "GO:1902895",
+              "term": "positive regulation of pri-miRNA transcription by RNA polymerase II",
+              "reported_hits": 5,
+              "matched_s6": 4,
+              "reported_hits_in_full_cluster": 3
+            },
+            {
+              "go": "GO:0042698",
+              "term": "ovulation cycle",
+              "reported_hits": 6,
+              "matched_s6": 3,
+              "reported_hits_in_full_cluster": 3
+            },
+            {
+              "go": "GO:0060343",
+              "term": "trabecula formation",
+              "reported_hits": 4,
+              "matched_s6": 4,
+              "reported_hits_in_full_cluster": 3
+            },
+            {
+              "go": "GO:0003158",
+              "term": "endothelium development",
+              "reported_hits": 8,
+              "matched_s6": 8,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0097529",
+              "term": "myeloid leukocyte migration",
+              "reported_hits": 10,
+              "matched_s6": 10,
+              "reported_hits_in_full_cluster": 10
+            },
+            {
+              "go": "GO:0007416",
+              "term": "synapse assembly",
+              "reported_hits": 9,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0033627",
+              "term": "cell adhesion mediated by integrin",
+              "reported_hits": 6,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0048661",
+              "term": "positive regulation of smooth muscle cell proliferation",
+              "reported_hits": 7,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0050920",
+              "term": "regulation of chemotaxis",
+              "reported_hits": 10,
+              "matched_s6": 9,
+              "reported_hits_in_full_cluster": 8
+            },
+            {
+              "go": "GO:0070555",
+              "term": "response to interleukin-1",
+              "reported_hits": 8,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0048844",
+              "term": "artery morphogenesis",
+              "reported_hits": 6,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 4
+            },
+            {
+              "go": "GO:0050808",
+              "term": "synapse organization",
+              "reported_hits": 14,
+              "matched_s6": 12,
+              "reported_hits_in_full_cluster": 12
+            },
+            {
+              "go": "GO:0021536",
+              "term": "diencephalon development",
+              "reported_hits": 6,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 4
+            },
+            {
+              "go": "GO:0090288",
+              "term": "negative regulation of cellular response to growth factor stimulus",
+              "reported_hits": 7,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0014706",
+              "term": "striated muscle tissue development",
+              "reported_hits": 13,
+              "matched_s6": 12,
+              "reported_hits_in_full_cluster": 10
+            },
+            {
+              "go": "GO:0048754",
+              "term": "branching morphogenesis of an epithelial tube",
+              "reported_hits": 8,
+              "matched_s6": 8,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0071347",
+              "term": "cellular response to interleukin-1",
+              "reported_hits": 7,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 4
+            },
+            {
+              "go": "GO:0001764",
+              "term": "neuron migration",
+              "reported_hits": 8,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:0045446",
+              "term": "endothelial cell differentiation",
+              "reported_hits": 7,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:0071216",
+              "term": "cellular response to biotic stimulus",
+              "reported_hits": 10,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0033002",
+              "term": "muscle cell proliferation",
+              "reported_hits": 10,
+              "matched_s6": 9,
+              "reported_hits_in_full_cluster": 8
+            },
+            {
+              "go": "GO:0061311",
+              "term": "cell surface receptor signaling pathway involved in heart development",
+              "reported_hits": 4,
+              "matched_s6": 4,
+              "reported_hits_in_full_cluster": 3
+            },
+            {
+              "go": "GO:0061614",
+              "term": "pri-miRNA transcription by RNA polymerase II",
+              "reported_hits": 5,
+              "matched_s6": 4,
+              "reported_hits_in_full_cluster": 3
+            },
+            {
+              "go": "GO:0008045",
+              "term": "motor neuron axon guidance",
+              "reported_hits": 4,
+              "matched_s6": 3,
+              "reported_hits_in_full_cluster": 3
+            },
+            {
+              "go": "GO:0090596",
+              "term": "sensory organ morphogenesis",
+              "reported_hits": 10,
+              "matched_s6": 9,
+              "reported_hits_in_full_cluster": 8
+            },
+            {
+              "go": "GO:0050807",
+              "term": "regulation of synapse organization",
+              "reported_hits": 9,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0032102",
+              "term": "negative regulation of response to external stimulus",
+              "reported_hits": 13,
+              "matched_s6": 11,
+              "reported_hits_in_full_cluster": 8
+            },
+            {
+              "go": "GO:0048333",
+              "term": "mesodermal cell differentiation",
+              "reported_hits": 4,
+              "matched_s6": 3,
+              "reported_hits_in_full_cluster": 3
+            },
+            {
+              "go": "GO:0009615",
+              "term": "response to virus",
+              "reported_hits": 12,
+              "matched_s6": 9,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0051607",
+              "term": "defense response to virus",
+              "reported_hits": 10,
+              "matched_s6": 8,
+              "reported_hits_in_full_cluster": 4
+            },
+            {
+              "go": "GO:0140546",
+              "term": "defense response to symbiont",
+              "reported_hits": 10,
+              "matched_s6": 8,
+              "reported_hits_in_full_cluster": 4
+            },
+            {
+              "go": "GO:0060993",
+              "term": "kidney morphogenesis",
+              "reported_hits": 6,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 3
+            },
+            {
+              "go": "GO:0050803",
+              "term": "regulation of synapse structure or activity",
+              "reported_hits": 9,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0061041",
+              "term": "regulation of wound healing",
+              "reported_hits": 7,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 4
+            },
+            {
+              "go": "GO:0000302",
+              "term": "response to reactive oxygen species",
+              "reported_hits": 9,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0048015",
+              "term": "phosphatidylinositol-mediated signaling",
+              "reported_hits": 8,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 4
+            },
+            {
+              "go": "GO:0098742",
+              "term": "cell-cell adhesion via plasma-membrane adhesion molecules",
+              "reported_hits": 10,
+              "matched_s6": 8,
+              "reported_hits_in_full_cluster": 8
+            },
+            {
+              "go": "GO:0048732",
+              "term": "gland development",
+              "reported_hits": 13,
+              "matched_s6": 9,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0045785",
+              "term": "positive regulation of cell adhesion",
+              "reported_hits": 13,
+              "matched_s6": 12,
+              "reported_hits_in_full_cluster": 12
+            },
+            {
+              "go": "GO:0050673",
+              "term": "epithelial cell proliferation",
+              "reported_hits": 13,
+              "matched_s6": 11,
+              "reported_hits_in_full_cluster": 9
+            },
+            {
+              "go": "GO:0050678",
+              "term": "regulation of epithelial cell proliferation",
+              "reported_hits": 12,
+              "matched_s6": 10,
+              "reported_hits_in_full_cluster": 8
+            },
+            {
+              "go": "GO:0045453",
+              "term": "bone resorption",
+              "reported_hits": 5,
+              "matched_s6": 4,
+              "reported_hits_in_full_cluster": 3
+            },
+            {
+              "go": "GO:0032570",
+              "term": "response to progesterone",
+              "reported_hits": 4,
+              "matched_s6": 3,
+              "reported_hits_in_full_cluster": 3
+            },
+            {
+              "go": "GO:0040036",
+              "term": "regulation of fibroblast growth factor receptor signaling pathway",
+              "reported_hits": 4,
+              "matched_s6": 4,
+              "reported_hits_in_full_cluster": 3
+            }
+          ]
+        },
+        "A": {
+          "terms_with_reproduced_raw_probability": 32,
+          "unique_reported_hit_symbols": 116,
+          "hit_symbols_in_published_cluster": 116,
+          "hit_symbols_in_either_published_cluster": 116,
+          "hit_symbols_in_full_cluster": 111,
+          "terms": [
+            {
+              "go": "GO:0008544",
+              "term": "epidermis development",
+              "reported_hits": 24,
+              "matched_s6": 24,
+              "reported_hits_in_full_cluster": 24
+            },
+            {
+              "go": "GO:0043588",
+              "term": "skin development",
+              "reported_hits": 21,
+              "matched_s6": 21,
+              "reported_hits_in_full_cluster": 21
+            },
+            {
+              "go": "GO:0016338",
+              "term": "calcium-independent cell-cell adhesion via plasma membrane cell-adhesion molecules",
+              "reported_hits": 7,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0031069",
+              "term": "hair follicle morphogenesis",
+              "reported_hits": 7,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0052547",
+              "term": "regulation of peptidase activity",
+              "reported_hits": 23,
+              "matched_s6": 23,
+              "reported_hits_in_full_cluster": 22
+            },
+            {
+              "go": "GO:0045216",
+              "term": "cell-cell junction organization",
+              "reported_hits": 15,
+              "matched_s6": 15,
+              "reported_hits_in_full_cluster": 15
+            },
+            {
+              "go": "GO:0048730",
+              "term": "epidermis morphogenesis",
+              "reported_hits": 7,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0034329",
+              "term": "cell junction assembly",
+              "reported_hits": 21,
+              "matched_s6": 21,
+              "reported_hits_in_full_cluster": 21
+            },
+            {
+              "go": "GO:0030216",
+              "term": "keratinocyte differentiation",
+              "reported_hits": 12,
+              "matched_s6": 12,
+              "reported_hits_in_full_cluster": 12
+            },
+            {
+              "go": "GO:0050673",
+              "term": "epithelial cell proliferation",
+              "reported_hits": 21,
+              "matched_s6": 21,
+              "reported_hits_in_full_cluster": 20
+            },
+            {
+              "go": "GO:0060669",
+              "term": "embryonic placenta morphogenesis",
+              "reported_hits": 6,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:0060562",
+              "term": "epithelial tube morphogenesis",
+              "reported_hits": 17,
+              "matched_s6": 17,
+              "reported_hits_in_full_cluster": 17
+            },
+            {
+              "go": "GO:0010466",
+              "term": "negative regulation of peptidase activity",
+              "reported_hits": 15,
+              "matched_s6": 15,
+              "reported_hits_in_full_cluster": 14
+            },
+            {
+              "go": "GO:0061138",
+              "term": "morphogenesis of a branching epithelium",
+              "reported_hits": 12,
+              "matched_s6": 12,
+              "reported_hits_in_full_cluster": 12
+            },
+            {
+              "go": "GO:0001667",
+              "term": "ameboidal-type cell migration",
+              "reported_hits": 20,
+              "matched_s6": 20,
+              "reported_hits_in_full_cluster": 20
+            },
+            {
+              "go": "GO:0060571",
+              "term": "morphogenesis of an epithelial fold",
+              "reported_hits": 5,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0001763",
+              "term": "morphogenesis of a branching structure",
+              "reported_hits": 12,
+              "matched_s6": 12,
+              "reported_hits_in_full_cluster": 12
+            },
+            {
+              "go": "GO:0022404",
+              "term": "molting cycle process",
+              "reported_hits": 8,
+              "matched_s6": 8,
+              "reported_hits_in_full_cluster": 8
+            },
+            {
+              "go": "GO:0022405",
+              "term": "hair cycle process",
+              "reported_hits": 8,
+              "matched_s6": 8,
+              "reported_hits_in_full_cluster": 8
+            },
+            {
+              "go": "GO:0048863",
+              "term": "stem cell differentiation",
+              "reported_hits": 12,
+              "matched_s6": 12,
+              "reported_hits_in_full_cluster": 12
+            },
+            {
+              "go": "GO:0016331",
+              "term": "morphogenesis of embryonic epithelium",
+              "reported_hits": 10,
+              "matched_s6": 10,
+              "reported_hits_in_full_cluster": 10
+            },
+            {
+              "go": "GO:0071621",
+              "term": "granulocyte chemotaxis",
+              "reported_hits": 9,
+              "matched_s6": 9,
+              "reported_hits_in_full_cluster": 9
+            },
+            {
+              "go": "GO:0050878",
+              "term": "regulation of body fluid levels",
+              "reported_hits": 16,
+              "matched_s6": 16,
+              "reported_hits_in_full_cluster": 15
+            },
+            {
+              "go": "GO:0051346",
+              "term": "negative regulation of hydrolase activity",
+              "reported_hits": 16,
+              "matched_s6": 16,
+              "reported_hits_in_full_cluster": 15
+            },
+            {
+              "go": "GO:0043627",
+              "term": "response to estrogen",
+              "reported_hits": 7,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:0042060",
+              "term": "wound healing",
+              "reported_hits": 17,
+              "matched_s6": 17,
+              "reported_hits_in_full_cluster": 17
+            },
+            {
+              "go": "GO:0048568",
+              "term": "embryonic organ development",
+              "reported_hits": 17,
+              "matched_s6": 17,
+              "reported_hits_in_full_cluster": 17
+            },
+            {
+              "go": "GO:0055078",
+              "term": "sodium ion homeostasis",
+              "reported_hits": 6,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:0045785",
+              "term": "positive regulation of cell adhesion",
+              "reported_hits": 17,
+              "matched_s6": 17,
+              "reported_hits_in_full_cluster": 15
+            },
+            {
+              "go": "GO:0008543",
+              "term": "fibroblast growth factor receptor signaling pathway",
+              "reported_hits": 7,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0045604",
+              "term": "regulation of epidermal cell differentiation",
+              "reported_hits": 6,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:0019731",
+              "term": "antibacterial humoral response",
+              "reported_hits": 6,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 6
+            }
+          ]
+        }
+      }
+    },
+    "6": {
+      "published_profiles_retained": 446,
+      "shared_profiles_changing_cluster": 2,
+      "full_cluster_sizes": {
+        "A": 288,
+        "B": 212
+      },
+      "panels": {
+        "B": {
+          "terms_with_reproduced_raw_probability": 84,
+          "unique_reported_hit_symbols": 120,
+          "hit_symbols_in_published_cluster": 91,
+          "hit_symbols_in_either_published_cluster": 91,
+          "hit_symbols_in_full_cluster": 79,
+          "terms": [
+            {
+              "go": "GO:0048771",
+              "term": "tissue remodeling",
+              "reported_hits": 13,
+              "matched_s6": 11,
+              "reported_hits_in_full_cluster": 11
+            },
+            {
+              "go": "GO:0031589",
+              "term": "cell-substrate adhesion",
+              "reported_hits": 18,
+              "matched_s6": 15,
+              "reported_hits_in_full_cluster": 14
+            },
+            {
+              "go": "GO:0030198",
+              "term": "extracellular matrix organization",
+              "reported_hits": 16,
+              "matched_s6": 16,
+              "reported_hits_in_full_cluster": 16
+            },
+            {
+              "go": "GO:0043062",
+              "term": "extracellular structure organization",
+              "reported_hits": 16,
+              "matched_s6": 16,
+              "reported_hits_in_full_cluster": 16
+            },
+            {
+              "go": "GO:0045229",
+              "term": "external encapsulating structure organization",
+              "reported_hits": 16,
+              "matched_s6": 16,
+              "reported_hits_in_full_cluster": 16
+            },
+            {
+              "go": "GO:0001503",
+              "term": "ossification",
+              "reported_hits": 18,
+              "matched_s6": 17,
+              "reported_hits_in_full_cluster": 16
+            },
+            {
+              "go": "GO:0061383",
+              "term": "trabecula morphogenesis",
+              "reported_hits": 7,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:0034329",
+              "term": "cell junction assembly",
+              "reported_hits": 18,
+              "matched_s6": 14,
+              "reported_hits_in_full_cluster": 14
+            },
+            {
+              "go": "GO:0045765",
+              "term": "regulation of angiogenesis",
+              "reported_hits": 16,
+              "matched_s6": 11,
+              "reported_hits_in_full_cluster": 10
+            },
+            {
+              "go": "GO:0010810",
+              "term": "regulation of cell-substrate adhesion",
+              "reported_hits": 13,
+              "matched_s6": 13,
+              "reported_hits_in_full_cluster": 12
+            },
+            {
+              "go": "GO:0060326",
+              "term": "cell chemotaxis",
+              "reported_hits": 15,
+              "matched_s6": 13,
+              "reported_hits_in_full_cluster": 12
+            },
+            {
+              "go": "GO:0045667",
+              "term": "regulation of osteoblast differentiation",
+              "reported_hits": 10,
+              "matched_s6": 10,
+              "reported_hits_in_full_cluster": 9
+            },
+            {
+              "go": "GO:1901888",
+              "term": "regulation of cell junction assembly",
+              "reported_hits": 12,
+              "matched_s6": 10,
+              "reported_hits_in_full_cluster": 10
+            },
+            {
+              "go": "GO:0001706",
+              "term": "endoderm formation",
+              "reported_hits": 7,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0030111",
+              "term": "regulation of Wnt signaling pathway",
+              "reported_hits": 15,
+              "matched_s6": 12,
+              "reported_hits_in_full_cluster": 11
+            },
+            {
+              "go": "GO:0042060",
+              "term": "wound healing",
+              "reported_hits": 17,
+              "matched_s6": 12,
+              "reported_hits_in_full_cluster": 10
+            },
+            {
+              "go": "GO:0060393",
+              "term": "regulation of pathway-restricted SMAD protein phosphorylation",
+              "reported_hits": 7,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:2000027",
+              "term": "regulation of animal organ morphogenesis",
+              "reported_hits": 9,
+              "matched_s6": 9,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0003002",
+              "term": "regionalization",
+              "reported_hits": 14,
+              "matched_s6": 13,
+              "reported_hits_in_full_cluster": 9
+            },
+            {
+              "go": "GO:0110149",
+              "term": "regulation of biomineralization",
+              "reported_hits": 8,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0001659",
+              "term": "temperature homeostasis",
+              "reported_hits": 10,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:0198738",
+              "term": "cell-cell signaling by wnt",
+              "reported_hits": 16,
+              "matched_s6": 13,
+              "reported_hits_in_full_cluster": 12
+            },
+            {
+              "go": "GO:0007492",
+              "term": "endoderm development",
+              "reported_hits": 7,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0061045",
+              "term": "negative regulation of wound healing",
+              "reported_hits": 7,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 4
+            },
+            {
+              "go": "GO:0003179",
+              "term": "heart valve morphogenesis",
+              "reported_hits": 6,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0030278",
+              "term": "regulation of ossification",
+              "reported_hits": 8,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0001654",
+              "term": "eye development",
+              "reported_hits": 14,
+              "matched_s6": 13,
+              "reported_hits_in_full_cluster": 12
+            },
+            {
+              "go": "GO:0048608",
+              "term": "reproductive structure development",
+              "reported_hits": 15,
+              "matched_s6": 10,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0048568",
+              "term": "embryonic organ development",
+              "reported_hits": 15,
+              "matched_s6": 13,
+              "reported_hits_in_full_cluster": 11
+            },
+            {
+              "go": "GO:0061458",
+              "term": "reproductive system development",
+              "reported_hits": 15,
+              "matched_s6": 10,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0048738",
+              "term": "cardiac muscle tissue development",
+              "reported_hits": 11,
+              "matched_s6": 10,
+              "reported_hits_in_full_cluster": 8
+            },
+            {
+              "go": "GO:0003203",
+              "term": "endocardial cushion morphogenesis",
+              "reported_hits": 5,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 4
+            },
+            {
+              "go": "GO:1990845",
+              "term": "adaptive thermogenesis",
+              "reported_hits": 9,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:1905332",
+              "term": "positive regulation of morphogenesis of an epithelium",
+              "reported_hits": 5,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 4
+            },
+            {
+              "go": "GO:0045926",
+              "term": "negative regulation of growth",
+              "reported_hits": 11,
+              "matched_s6": 9,
+              "reported_hits_in_full_cluster": 9
+            },
+            {
+              "go": "GO:0071222",
+              "term": "cellular response to lipopolysaccharide",
+              "reported_hits": 10,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0090092",
+              "term": "regulation of transmembrane receptor protein serine/threonine kinase signaling pathway",
+              "reported_hits": 11,
+              "matched_s6": 10,
+              "reported_hits_in_full_cluster": 9
+            },
+            {
+              "go": "GO:0110148",
+              "term": "biomineralization",
+              "reported_hits": 9,
+              "matched_s6": 8,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:0045165",
+              "term": "cell fate commitment",
+              "reported_hits": 11,
+              "matched_s6": 10,
+              "reported_hits_in_full_cluster": 9
+            },
+            {
+              "go": "GO:0060173",
+              "term": "limb development",
+              "reported_hits": 9,
+              "matched_s6": 9,
+              "reported_hits_in_full_cluster": 8
+            },
+            {
+              "go": "GO:1902895",
+              "term": "positive regulation of pri-miRNA transcription by RNA polymerase II",
+              "reported_hits": 5,
+              "matched_s6": 4,
+              "reported_hits_in_full_cluster": 3
+            },
+            {
+              "go": "GO:0042698",
+              "term": "ovulation cycle",
+              "reported_hits": 6,
+              "matched_s6": 3,
+              "reported_hits_in_full_cluster": 3
+            },
+            {
+              "go": "GO:0060343",
+              "term": "trabecula formation",
+              "reported_hits": 4,
+              "matched_s6": 4,
+              "reported_hits_in_full_cluster": 3
+            },
+            {
+              "go": "GO:0003158",
+              "term": "endothelium development",
+              "reported_hits": 8,
+              "matched_s6": 8,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0097529",
+              "term": "myeloid leukocyte migration",
+              "reported_hits": 10,
+              "matched_s6": 10,
+              "reported_hits_in_full_cluster": 10
+            },
+            {
+              "go": "GO:0007416",
+              "term": "synapse assembly",
+              "reported_hits": 9,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0033627",
+              "term": "cell adhesion mediated by integrin",
+              "reported_hits": 6,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0048661",
+              "term": "positive regulation of smooth muscle cell proliferation",
+              "reported_hits": 7,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0050920",
+              "term": "regulation of chemotaxis",
+              "reported_hits": 10,
+              "matched_s6": 9,
+              "reported_hits_in_full_cluster": 8
+            },
+            {
+              "go": "GO:0070555",
+              "term": "response to interleukin-1",
+              "reported_hits": 8,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0048844",
+              "term": "artery morphogenesis",
+              "reported_hits": 6,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 4
+            },
+            {
+              "go": "GO:0050808",
+              "term": "synapse organization",
+              "reported_hits": 14,
+              "matched_s6": 12,
+              "reported_hits_in_full_cluster": 12
+            },
+            {
+              "go": "GO:0021536",
+              "term": "diencephalon development",
+              "reported_hits": 6,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 4
+            },
+            {
+              "go": "GO:0090288",
+              "term": "negative regulation of cellular response to growth factor stimulus",
+              "reported_hits": 7,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0014706",
+              "term": "striated muscle tissue development",
+              "reported_hits": 13,
+              "matched_s6": 12,
+              "reported_hits_in_full_cluster": 10
+            },
+            {
+              "go": "GO:0048754",
+              "term": "branching morphogenesis of an epithelial tube",
+              "reported_hits": 8,
+              "matched_s6": 8,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0071347",
+              "term": "cellular response to interleukin-1",
+              "reported_hits": 7,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 4
+            },
+            {
+              "go": "GO:0001764",
+              "term": "neuron migration",
+              "reported_hits": 8,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:0045446",
+              "term": "endothelial cell differentiation",
+              "reported_hits": 7,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:0071216",
+              "term": "cellular response to biotic stimulus",
+              "reported_hits": 10,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0033002",
+              "term": "muscle cell proliferation",
+              "reported_hits": 10,
+              "matched_s6": 9,
+              "reported_hits_in_full_cluster": 8
+            },
+            {
+              "go": "GO:0061311",
+              "term": "cell surface receptor signaling pathway involved in heart development",
+              "reported_hits": 4,
+              "matched_s6": 4,
+              "reported_hits_in_full_cluster": 3
+            },
+            {
+              "go": "GO:0061614",
+              "term": "pri-miRNA transcription by RNA polymerase II",
+              "reported_hits": 5,
+              "matched_s6": 4,
+              "reported_hits_in_full_cluster": 3
+            },
+            {
+              "go": "GO:0008045",
+              "term": "motor neuron axon guidance",
+              "reported_hits": 4,
+              "matched_s6": 3,
+              "reported_hits_in_full_cluster": 3
+            },
+            {
+              "go": "GO:0090596",
+              "term": "sensory organ morphogenesis",
+              "reported_hits": 10,
+              "matched_s6": 9,
+              "reported_hits_in_full_cluster": 8
+            },
+            {
+              "go": "GO:0050807",
+              "term": "regulation of synapse organization",
+              "reported_hits": 9,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0032102",
+              "term": "negative regulation of response to external stimulus",
+              "reported_hits": 13,
+              "matched_s6": 11,
+              "reported_hits_in_full_cluster": 8
+            },
+            {
+              "go": "GO:0048333",
+              "term": "mesodermal cell differentiation",
+              "reported_hits": 4,
+              "matched_s6": 3,
+              "reported_hits_in_full_cluster": 3
+            },
+            {
+              "go": "GO:0009615",
+              "term": "response to virus",
+              "reported_hits": 12,
+              "matched_s6": 9,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:0051607",
+              "term": "defense response to virus",
+              "reported_hits": 10,
+              "matched_s6": 8,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0140546",
+              "term": "defense response to symbiont",
+              "reported_hits": 10,
+              "matched_s6": 8,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0060993",
+              "term": "kidney morphogenesis",
+              "reported_hits": 6,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 3
+            },
+            {
+              "go": "GO:0050803",
+              "term": "regulation of synapse structure or activity",
+              "reported_hits": 9,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0061041",
+              "term": "regulation of wound healing",
+              "reported_hits": 7,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 4
+            },
+            {
+              "go": "GO:0000302",
+              "term": "response to reactive oxygen species",
+              "reported_hits": 9,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0048015",
+              "term": "phosphatidylinositol-mediated signaling",
+              "reported_hits": 8,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 4
+            },
+            {
+              "go": "GO:0098742",
+              "term": "cell-cell adhesion via plasma-membrane adhesion molecules",
+              "reported_hits": 10,
+              "matched_s6": 8,
+              "reported_hits_in_full_cluster": 8
+            },
+            {
+              "go": "GO:0048732",
+              "term": "gland development",
+              "reported_hits": 13,
+              "matched_s6": 9,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0045785",
+              "term": "positive regulation of cell adhesion",
+              "reported_hits": 13,
+              "matched_s6": 12,
+              "reported_hits_in_full_cluster": 12
+            },
+            {
+              "go": "GO:0050673",
+              "term": "epithelial cell proliferation",
+              "reported_hits": 13,
+              "matched_s6": 11,
+              "reported_hits_in_full_cluster": 9
+            },
+            {
+              "go": "GO:0050678",
+              "term": "regulation of epithelial cell proliferation",
+              "reported_hits": 12,
+              "matched_s6": 10,
+              "reported_hits_in_full_cluster": 8
+            },
+            {
+              "go": "GO:0045453",
+              "term": "bone resorption",
+              "reported_hits": 5,
+              "matched_s6": 4,
+              "reported_hits_in_full_cluster": 4
+            },
+            {
+              "go": "GO:0032570",
+              "term": "response to progesterone",
+              "reported_hits": 4,
+              "matched_s6": 3,
+              "reported_hits_in_full_cluster": 3
+            },
+            {
+              "go": "GO:0040036",
+              "term": "regulation of fibroblast growth factor receptor signaling pathway",
+              "reported_hits": 4,
+              "matched_s6": 4,
+              "reported_hits_in_full_cluster": 3
+            }
+          ]
+        },
+        "A": {
+          "terms_with_reproduced_raw_probability": 32,
+          "unique_reported_hit_symbols": 116,
+          "hit_symbols_in_published_cluster": 116,
+          "hit_symbols_in_either_published_cluster": 116,
+          "hit_symbols_in_full_cluster": 113,
+          "terms": [
+            {
+              "go": "GO:0008544",
+              "term": "epidermis development",
+              "reported_hits": 24,
+              "matched_s6": 24,
+              "reported_hits_in_full_cluster": 24
+            },
+            {
+              "go": "GO:0043588",
+              "term": "skin development",
+              "reported_hits": 21,
+              "matched_s6": 21,
+              "reported_hits_in_full_cluster": 21
+            },
+            {
+              "go": "GO:0016338",
+              "term": "calcium-independent cell-cell adhesion via plasma membrane cell-adhesion molecules",
+              "reported_hits": 7,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0031069",
+              "term": "hair follicle morphogenesis",
+              "reported_hits": 7,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0052547",
+              "term": "regulation of peptidase activity",
+              "reported_hits": 23,
+              "matched_s6": 23,
+              "reported_hits_in_full_cluster": 22
+            },
+            {
+              "go": "GO:0045216",
+              "term": "cell-cell junction organization",
+              "reported_hits": 15,
+              "matched_s6": 15,
+              "reported_hits_in_full_cluster": 15
+            },
+            {
+              "go": "GO:0048730",
+              "term": "epidermis morphogenesis",
+              "reported_hits": 7,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0034329",
+              "term": "cell junction assembly",
+              "reported_hits": 21,
+              "matched_s6": 21,
+              "reported_hits_in_full_cluster": 21
+            },
+            {
+              "go": "GO:0030216",
+              "term": "keratinocyte differentiation",
+              "reported_hits": 12,
+              "matched_s6": 12,
+              "reported_hits_in_full_cluster": 12
+            },
+            {
+              "go": "GO:0050673",
+              "term": "epithelial cell proliferation",
+              "reported_hits": 21,
+              "matched_s6": 21,
+              "reported_hits_in_full_cluster": 21
+            },
+            {
+              "go": "GO:0060669",
+              "term": "embryonic placenta morphogenesis",
+              "reported_hits": 6,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:0060562",
+              "term": "epithelial tube morphogenesis",
+              "reported_hits": 17,
+              "matched_s6": 17,
+              "reported_hits_in_full_cluster": 17
+            },
+            {
+              "go": "GO:0010466",
+              "term": "negative regulation of peptidase activity",
+              "reported_hits": 15,
+              "matched_s6": 15,
+              "reported_hits_in_full_cluster": 14
+            },
+            {
+              "go": "GO:0061138",
+              "term": "morphogenesis of a branching epithelium",
+              "reported_hits": 12,
+              "matched_s6": 12,
+              "reported_hits_in_full_cluster": 12
+            },
+            {
+              "go": "GO:0001667",
+              "term": "ameboidal-type cell migration",
+              "reported_hits": 20,
+              "matched_s6": 20,
+              "reported_hits_in_full_cluster": 20
+            },
+            {
+              "go": "GO:0060571",
+              "term": "morphogenesis of an epithelial fold",
+              "reported_hits": 5,
+              "matched_s6": 5,
+              "reported_hits_in_full_cluster": 5
+            },
+            {
+              "go": "GO:0001763",
+              "term": "morphogenesis of a branching structure",
+              "reported_hits": 12,
+              "matched_s6": 12,
+              "reported_hits_in_full_cluster": 12
+            },
+            {
+              "go": "GO:0022404",
+              "term": "molting cycle process",
+              "reported_hits": 8,
+              "matched_s6": 8,
+              "reported_hits_in_full_cluster": 8
+            },
+            {
+              "go": "GO:0022405",
+              "term": "hair cycle process",
+              "reported_hits": 8,
+              "matched_s6": 8,
+              "reported_hits_in_full_cluster": 8
+            },
+            {
+              "go": "GO:0048863",
+              "term": "stem cell differentiation",
+              "reported_hits": 12,
+              "matched_s6": 12,
+              "reported_hits_in_full_cluster": 12
+            },
+            {
+              "go": "GO:0016331",
+              "term": "morphogenesis of embryonic epithelium",
+              "reported_hits": 10,
+              "matched_s6": 10,
+              "reported_hits_in_full_cluster": 10
+            },
+            {
+              "go": "GO:0071621",
+              "term": "granulocyte chemotaxis",
+              "reported_hits": 9,
+              "matched_s6": 9,
+              "reported_hits_in_full_cluster": 9
+            },
+            {
+              "go": "GO:0050878",
+              "term": "regulation of body fluid levels",
+              "reported_hits": 16,
+              "matched_s6": 16,
+              "reported_hits_in_full_cluster": 16
+            },
+            {
+              "go": "GO:0051346",
+              "term": "negative regulation of hydrolase activity",
+              "reported_hits": 16,
+              "matched_s6": 16,
+              "reported_hits_in_full_cluster": 15
+            },
+            {
+              "go": "GO:0043627",
+              "term": "response to estrogen",
+              "reported_hits": 7,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:0042060",
+              "term": "wound healing",
+              "reported_hits": 17,
+              "matched_s6": 17,
+              "reported_hits_in_full_cluster": 17
+            },
+            {
+              "go": "GO:0048568",
+              "term": "embryonic organ development",
+              "reported_hits": 17,
+              "matched_s6": 17,
+              "reported_hits_in_full_cluster": 17
+            },
+            {
+              "go": "GO:0055078",
+              "term": "sodium ion homeostasis",
+              "reported_hits": 6,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:0045785",
+              "term": "positive regulation of cell adhesion",
+              "reported_hits": 17,
+              "matched_s6": 17,
+              "reported_hits_in_full_cluster": 16
+            },
+            {
+              "go": "GO:0008543",
+              "term": "fibroblast growth factor receptor signaling pathway",
+              "reported_hits": 7,
+              "matched_s6": 7,
+              "reported_hits_in_full_cluster": 7
+            },
+            {
+              "go": "GO:0045604",
+              "term": "regulation of epidermal cell differentiation",
+              "reported_hits": 6,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 6
+            },
+            {
+              "go": "GO:0019731",
+              "term": "antibacterial humoral response",
+              "reported_hits": 6,
+              "matched_s6": 6,
+              "reported_hits_in_full_cluster": 6
+            }
+          ]
+        }
+      }
+    }
+  }
+}

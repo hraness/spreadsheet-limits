@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="591.59952pt" height="217.203903pt" viewBox="0 0 591.59952 217.203903" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Hraness</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 217.203903 
+L 591.59952 217.203903 
+L 591.59952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 176.91875 180.647653 
+L 584.39952 180.647653 
+L 584.39952 30.611045 
+L 176.91875 30.611045 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #405760" x="217.666827" y="194.246091" transform="rotate(-0 217.666827 194.246091)">0.005</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #405760" x="319.537019" y="194.246091" transform="rotate(-0 319.537019 194.246091)">0.010</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #405760" x="421.407212" y="194.246091" transform="rotate(-0 421.407212 194.246091)">0.015</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #405760" x="523.277404" y="194.246091" transform="rotate(-0 523.277404 194.246091)">0.020</text>
+     </g>
+    </g>
+    <g id="text_5">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #293c44" x="380.659135" y="207.924216" transform="rotate(-0 380.659135 207.924216)">Benjamini–Hochberg adjusted P</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_5">
+      <path d="M 176.91875 71.53012 
+L 584.39952 71.53012 
+" clip-path="url(#pc81042d4e5)" style="fill: none; stroke: #d9e3e4; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405760" x="170.91875" y="75.329339" transform="rotate(-0 170.91875 75.329339)">Response to estrogen</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_7">
+      <path d="M 176.91875 139.728578 
+L 584.39952 139.728578 
+" clip-path="url(#pc81042d4e5)" style="fill: none; stroke: #d9e3e4; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+     <g id="text_7">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #405760" transform="translate(7.2 138.688735)">Negative regulation of hydrolase</text>
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #405760" transform="translate(134.057812 149.886547)">activity</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_9">
+    <path d="M 319.537019 180.647653 
+L 319.537019 30.611045 
+" clip-path="url(#pc81042d4e5)" style="fill: none; stroke-dasharray: 5.18,2.24; stroke-dashoffset: 0; stroke: #78898e; stroke-width: 1.4"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 176.91875 180.647653 
+L 584.39952 180.647653 
+" style="fill: none; stroke: #9fb0b3; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <defs>
+     <path id="mbc8e429b02" d="M 0 4 
+C 1.060812 4 2.078319 3.578535 2.828427 2.828427 
+C 3.578535 2.078319 4 1.060812 4 0 
+C 4 -1.060812 3.578535 -2.078319 2.828427 -2.828427 
+C 2.078319 -3.578535 1.060812 -4 0 -4 
+C -1.060812 -4 -2.078319 -3.578535 -2.828427 -2.828427 
+C -3.578535 -2.078319 -4 -1.060812 -4 0 
+C -4 1.060812 -3.578535 2.078319 -2.828427 2.828427 
+C -2.078319 3.578535 -1.060812 4 0 4 
+z
+" style="stroke: #17646c"/>
+    </defs>
+    <g clip-path="url(#pc81042d4e5)">
+     <use xlink:href="#mbc8e429b02" x="225.599567" y="71.53012" style="fill: #17646c; stroke: #17646c"/>
+    </g>
+   </g>
+   <g id="line2d_11">
+    <path d="M 516.419927 71.53012 
+L 546.688338 71.53012 
+" clip-path="url(#pc81042d4e5)" style="fill: none; stroke: #a74824; stroke-width: 5; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_12">
+    <g clip-path="url(#pc81042d4e5)">
+     <use xlink:href="#mbc8e429b02" x="225.599567" y="139.728578" style="fill: #17646c; stroke: #17646c"/>
+    </g>
+   </g>
+   <g id="line2d_13">
+    <path d="M 353.51431 139.728578 
+L 372.152909 139.728578 
+" clip-path="url(#pc81042d4e5)" style="fill: none; stroke: #a74824; stroke-width: 5; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #465b61" x="323.611827" y="46.052189" transform="rotate(-0 323.611827 46.052189)">Study cutoff</text>
+   </g>
+   <g id="legend_1">
+    <g id="line2d_14">
+     <g>
+      <use xlink:href="#mbc8e429b02" x="194.01875" y="14.488594" style="fill: #17646c; stroke: #17646c"/>
+     </g>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="210.21875" y="17.638594" transform="rotate(-0 210.21875 17.638594)">Published adjusted P</text>
+    </g>
+    <g id="line2d_15">
+     <path d="M 321.597969 14.488594 
+L 330.597969 14.488594 
+L 339.597969 14.488594 
+" style="fill: none; stroke: #a74824; stroke-width: 5; stroke-linecap: round"/>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start" x="346.797969" y="17.638594" transform="rotate(-0 346.797969 17.638594)">Full-matrix range</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc81042d4e5">
+   <rect x="176.91875" y="30.611045" width="407.48077" height="150.036609"/>
+  </clipPath>
+ </defs>
+</svg>
