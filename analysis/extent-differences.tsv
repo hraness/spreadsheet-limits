@@ -1,0 +1,5 @@
+pmcid	file	sheet	check	last_row	last_column	axis	expected
+PMC10187272	media-3.xlsx	neuronal	65,536 rows	246980	12	last_row	65536
+PMC4807923	pone.0151722.s018.xlsx	Sheet3	65,536 rows	79268	16	last_row	65536
+PMC4807923	pone.0151722.s018.xlsx	Sheet4	65,536 rows	79268	16	last_row	65536
+PMC6327427	12967_2018_1751_MOESM3_ESM.xlsx	0vs5_dmCpGs	65,536 rows	110727	18	last_row	65536
