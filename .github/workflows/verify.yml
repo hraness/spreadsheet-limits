@@ -28,6 +28,10 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install xlrd==2.0.1 openpyxl==3.1.5
+      - name: Reproduce source comparisons across seven previously unresolved articles
+        run: python analysis/result-impact/replay.py "$RUNNER_TEMP/result-follow-up" --download --check
+      - name: Compare archived supplements with their published replacements
+        run: python analysis/corrections/replacements.py "$RUNNER_TEMP/notice-files" --check
       - name: Reproduce the published count of 120 sites
         run: python analysis/exhibits/replay_exhibits.py "$RUNNER_TEMP/exhibits" --case PMC13041278 --download --check
       - name: Retrieve the versioned ovarian heatmap inputs

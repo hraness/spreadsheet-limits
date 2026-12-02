@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "build": "node site/build.mjs",
-    "check": "python3 scripts/verify.py && python3 scripts/check_citations.py && node site/build.mjs --check",
+    "check": "python3 scripts/verify.py && python3 scripts/check_citations.py && python3 scripts/check_followup.py && node site/build.mjs --check",
     "journey": "ra walk read-evidence"
   },
   "devDependencies": {

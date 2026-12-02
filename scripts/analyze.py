@@ -101,6 +101,8 @@ def build(output=ROOT):
         lead = any((p,k) in eligible and LOSS in d.values() for k,d in checks.items()) or third.get(p,{}).get("classification")==LOSS
         contradicted = any((p,k) not in eligible for k in checks)
         status = "Supported probable loss" if supported else ("Additional reader lead" if lead else ("Boundary contradicted" if contradicted else "Comparison"))
+        if supported and st.get("stage") == "Published inventory accounted for":
+            status = "File-screen positive with published inventory accounted for"
         accepted_both = any((p,k) in eligible and d["first"]==LOSS and d.get("second")==LOSS for k,d in checks.items())
         inventory.append(dict(pmcid=p,doi=a["doi"],title=a["title"],year=year,year_from_citation=bool(fmt),
            release_status=status,endpoint_checked_first=supported,endpoint_checked_both=accepted_both,first_reader=c1,second_reader=c2 or "unread",same_limit_both=matched,
@@ -111,7 +113,7 @@ def build(output=ROOT):
            stage_source=st.get("source",""),article_scope=" | ".join(dict.fromkeys(text_checks)),
            cited_by=cites[p]["cited_by"],citation_date=cites[p]["date"],openalex=cites[p]["work"],
            crossref_updates=cross.get(p,{}).get("updates",""),pmc=f"https://pmc.ncbi.nlm.nih.gov/articles/{p}/"))
-    inventory.sort(key=lambda a:(["Supported probable loss","Additional reader lead","Boundary contradicted","Comparison"].index(a["release_status"]), a["analysis_stage"]!="Restricted analysis supported",
+    inventory.sort(key=lambda a:(["Supported probable loss","File-screen positive with published inventory accounted for","Additional reader lead","Boundary contradicted","Comparison"].index(a["release_status"]), a["analysis_stage"]!="Restricted analysis supported",
                                  ROLES.index(a["role"]) if a["role"] in ROLES else len(ROLES),
                                  -int(a["cited_by"] or -1),a["pmcid"]))
     save(output/"data/inventory.tsv",inventory)
@@ -141,7 +143,7 @@ def build(output=ROOT):
     near=Counter(live_rows.values())
     save(dest/"pileup.tsv",({"last_filled_row":s,"tables":near[s]} for s in range(65436,65637)))
     summary=dict(reviewed_articles=len(byp),judgments=len(dec),first=len(primary),both=estimates[-1]["both"],original_first=sum(r["first_reader"]==LOSS for r in inventory),
-                 retained_leads=sum(r["release_status"] in ("Supported probable loss","Additional reader lead") for r in inventory),
+                 retained_leads=sum(r["endpoint_checked_first"] or r["release_status"] == "Additional reader lead" for r in inventory),
                  boundary_tables=near[65536],nearby_tables=sum(near[i] for i in range(65436,65637) if i!=65536),
                  first_or_second=sum(r["first_reader"]==LOSS or r["second_reader"]==LOSS for r in inventory),
                  any_reader=sum(LOSS in (r["first_reader"],r["second_reader"],r["independent_16k"]) for r in inventory),

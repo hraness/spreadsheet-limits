@@ -103,6 +103,21 @@ try {
     .getByRole("link", { name: "Read the numerical replay" })
     .click();
   assert.ok(await discovery.getByRole("heading", { level: 1 }).isVisible());
+  await discovery.goto(origin);
+  await discovery.getByRole("link", { name: /Three corrections with a verified worksheet boundary/ }).click();
+  const restored = discovery.getByText(/first 16,384 rows match cell for cell/);
+  await restored.scrollIntoViewIfNeeded();
+  assert.ok(await restored.isVisible());
+  const correctionTable = discovery.locator(".table-scroll").first();
+  assert.ok(await correctionTable.evaluate(el => el.scrollWidth <= el.clientWidth));
+  await discovery.getByRole("link", { name: "Additional source hashes and measurements" }).waitFor();
+  if (process.env.RA_WALK_DIR)
+    await discovery.screenshot({ path: path.join(process.env.RA_WALK_DIR, "05-correction.png") });
+  await page.goto(origin + "/cases.html");
+  await page.locator("select[name=stage]").selectOption("Published inventory accounted for");
+  assert.equal(await page.locator("#result-count").innerText(), "1 article");
+  await page.locator("#PMC4619461 > summary").click();
+  assert.ok((await page.locator("#PMC4619461").innerText()).includes("237"));
   await plain.close();
   assert.deepEqual(errors, []);
   console.log(

@@ -30,7 +30,7 @@ function apply() {
     const inScope =
       scope.value === "all" ||
       (scope.value === "supported" &&
-        ds.status === "Supported probable loss") ||
+        ds.screened === "1") ||
       (scope.value === "contradicted" &&
         ds.status === "Boundary contradicted") ||
       (scope.value === "any" ? ds.any === "1" : ds.first === scope.value);
@@ -62,7 +62,7 @@ function openLinkedCase() {
   const card = document.getElementById(id);
   if (!card || !card.classList.contains("case")) return;
   form.reset();
-  if (card.dataset.status !== "Supported probable loss") scope.value = "all";
+  if (card.dataset.screened !== "1") scope.value = "all";
   apply();
   card.open = true;
   requestAnimationFrame(() => card.scrollIntoView({ block: "start" }));

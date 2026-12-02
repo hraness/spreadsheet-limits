@@ -1,0 +1,5 @@
+assessment	reader	articles	measured	percent	projected	low_95	high_95
+Verified file screen	primary	89	51669	0.172	836	680	1017
+Verified file screen	both	79	51669	0.153	742	596	914
+Excluding explained inventory	primary	88	51669	0.170	826	672	1007
+Excluding explained inventory	both	78	51669	0.151	732	587	904

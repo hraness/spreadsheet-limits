@@ -1,0 +1,66 @@
+{
+  "sources": [
+    {
+      "pmcid": "PMC1904368",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC1904368.1/pgen.0030104.sd001.xls",
+      "sha256": "7cdb2552aedfe1e04017b0ecdd5082d337d622ddf6bb4a79f9069e97ae388ca0",
+      "dimensions": [
+        [
+          16407,
+          49
+        ]
+      ]
+    },
+    {
+      "pmcid": "PMC1994714",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC1994714.1/pgen.0030169.sd001.xls",
+      "sha256": "c8dd755f4c95b29285f64d5b13e79c7af06e903506790201a0d24cc6f862509d",
+      "dimensions": [
+        [
+          21168,
+          49
+        ]
+      ]
+    },
+    {
+      "pmcid": "PMC7108747",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7108747.1/pcbi.1007732.s012.tsv",
+      "sha256": "0b9974883dac60f458e727e4c11005ecff37fb8e1c38a3b29a7a34641e5386df",
+      "dimensions": [
+        [
+          440,
+          4
+        ]
+      ],
+      "max_characters": 32759,
+      "cells_at_32767": 0
+    },
+    {
+      "pmcid": "PMC8664182",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8664182.1/pcbi.1009687.s001.tsv",
+      "sha256": "c657136dd84c6dfeb14ff49e871d8f3ecc4b5dfe4e822e499f1dcb717312ff9d",
+      "dimensions": [
+        [
+          440,
+          4
+        ]
+      ],
+      "max_characters": 330495,
+      "cells_at_32767": 0
+    }
+  ],
+  "genographic": {
+    "identical_prefix": 16384,
+    "identical_suffix": 23,
+    "inserted_rows": 4761,
+    "distinct_added_keys_absent_from_initial": 4761
+  },
+  "accession_list": {
+    "species": 439,
+    "changed_accession_sets": 9,
+    "corrected_accessions_absent_from_initial_by_species": 72372,
+    "initial_cell_lengths_among_changed": [
+      32759
+    ]
+  }
+}

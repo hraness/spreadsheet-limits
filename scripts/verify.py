@@ -170,8 +170,8 @@ def publication():
     for source, page in parsed.items():
         for href in page.links:
             link = urlsplit(href)
-            if link.netloc == "github.com" and link.path.startswith("/hraness/spreadsheet-limits/blob/v0.2.0/"):
-                target = ROOT / unquote(link.path.split("/blob/v0.2.0/",1)[1])
+            if link.netloc == "github.com" and link.path.startswith("/hraness/spreadsheet-limits/blob/v0.3.0/"):
+                target = ROOT / unquote(link.path.split("/blob/v0.3.0/",1)[1])
                 check(target.exists(), f"{source.name} links to missing repository file {target.name}")
             if link.netloc or link.scheme:
                 continue
