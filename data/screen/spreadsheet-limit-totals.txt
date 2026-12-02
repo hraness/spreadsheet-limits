@@ -1,0 +1,21 @@
+Articles with a cut table across the three spreadsheet-limit checks, each counted once (added after the row check's second reader; not part of its design)
+  65,536 rows: first reader 37 losses; the second reader read 37 of them and calls 29 losses
+  256 columns, .xls files: first reader 20 losses; the second reader read 20 of them and calls 20 losses
+  256 columns, .xlsx files: first reader 8 losses; the second reader read 8 of them and calls 7 losses
+  newer limits: first reader 17 losses; the second reader read 17 of them and calls 15 losses
+  a first-reader loss in more than one check: PMC11558093 (65,536 rows; 256 columns, .xlsx files), a loss for both readers in each of them
+  first reader: 81 articles -> archive about 761 (95% interval 604 to 945)
+  both readers: 70 articles -> archive about 657 (95% interval 512 to 830)
+  65,536 rows alone, either reader (the first reader's losses and the second reader's other losses): 40 articles -> archive about 376 (95% interval 268 to 511)
+  256 columns in either format, both readers: 27 articles -> archive about 254 (95% interval 167 to 369)
+  without PMC12277360 (256 columns, .xlsx files), which the second reader called a loss only after rewriting its row: that check, both readers: 6 articles -> archive about 56 (95% interval 21 to 123); the three checks, both readers: 69 articles -> archive about 648 (95% interval 504 to 820)
+Added for the 16,384-row lead, found after the fact (row16k-second-reader-design.md); the lines above are unchanged
+  16,384 rows: first reader 8 losses (11 with its three uncertain articles); the second reader read 14 of the 14 articles and calls 10 losses; both readers 8, either reader 10
+  four checks, first reader: 89 articles -> archive about 836 (95% interval 671 to 1028)
+  four checks, first reader with its three uncertain 16,384-row articles: 92 articles -> archive about 864 (95% interval 696 to 1059)
+  four checks, both readers: 78 articles -> archive about 732 (95% interval 579 to 914)
+Added for the .xlsx 16,384-row check (row16k-xlsx-design.md); the lines above are unchanged
+  16,384 rows, .xlsx files: first reader 3 losses; the second reader read 5 of the 5 articles and calls 2 losses; both readers 2, either reader 3
+  five checks, first reader: 92 articles -> archive about 864 (95% interval 696 to 1059)
+  five checks, first reader, without the .xlsx losses that rest on knowledge outside the files (PMC9107348; added after the agreement): 91 articles -> archive about 854 (95% interval 688 to 1049)
+  five checks, both readers: 80 articles -> archive about 751 (95% interval 596 to 935)

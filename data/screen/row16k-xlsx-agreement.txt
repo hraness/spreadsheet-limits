@@ -1,0 +1,17 @@
+Second reader of the .xlsx 16,384-row check: 5 of 5 articles classified
+  four classes agree on 4 of 5 (80%), Cohen's kappa 0.62; loss against the rest agree on 4 (80%), kappa 0.62
+  first reader -> second reader: probable silent loss -> probable silent loss: 2; undetermined -> undetermined: 2; probable silent loss -> undetermined: 1
+  first reader's losses: 3 articles -> archive about 28 (95% interval 6 to 82)
+  second reader's losses: 2 articles -> archive about 19 (95% interval 2 to 68)
+  losses both readers call losses: 2 articles -> archive about 19 (95% interval 2 to 68)
+  losses either reader calls losses: 3 articles -> archive about 28 (95% interval 6 to 82)
+  every article (order, PMC identifier: first reader [kinds] -> second reader [kinds]):
+    01 PMC13101470: probable silent loss [value sort] -> probable silent loss [value sort]
+    02 PMC9107348: probable silent loss [order] -> undetermined []
+    03 PMC6586793: undetermined [] -> undetermined []
+    04 PMC8893721: probable silent loss [order] -> probable silent loss [order]
+    05 PMC9882958: undetermined [] -> undetermined []
+  every disagreement, with both readers' evidence:
+    02 PMC9107348: probable silent loss -> undetermined
+      first: Table S5 in 12032_2022_1665_MOESM6_ESM.xlsx lists 16,383 genes in the order of their Ensembl numbers: it opens with TSPAN6, TNMD and DPM1 (ENSG00000000003, 0005 and 0419) and stops at row 16,384 with H3C12, SND1 and ZNF785 (ENSG00000197153, 7157 and 7162), partway through an order that runs past ENSG00000280000. The numbers are not in the table, so the order rests on the reader's knowledge of these genes' numbers; no other file is shown to continue it.
+      second: 12032_2022_1665_MOESM6_ESM.xlsx / Table S5 is a matrix of 16,383 genes by 24 cell lines (HE4 LOW/HIGH) with the gene column unsorted as text (first TSPAN6, last ZNF785) and unsorted values, and no p-values, block column, stated gene count or other sheet with these columns. Its rows open TSPAN6, TNMD, DPM1 as in Ensembl gene-ID order, but no column carries that key, so no kind applies.

@@ -1,0 +1,7 @@
+check	tested	matched	different
+16,384 rows (.xls)	14	14	0
+16,384 rows (.xlsx)	3	3	0
+256 columns (.xls)	75	75	0
+256 columns (.xlsx)	21	21	0
+65,536 rows	69	65	4
+Current row or column limit	25	25	0

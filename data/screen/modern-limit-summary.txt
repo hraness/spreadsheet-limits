@@ -1,0 +1,15 @@
+Machine classes of the tables at a limit (fresh downloads, every cell read on a second computer)
+  rows group: 84 tables in 70 articles; to classify 60 tables in 49 articles; not filled to the limit 22 tables in 20 articles; size record only 2 tables in 1 articles
+  columns group: 64 tables in 51 articles; to classify 52 tables in 40 articles; not filled to the limit 12 tables in 11 articles
+  articles with at least one table left to classify: 88
+Fresh measurement against the screen's re-measurement of the same worksheets: 141 agree on the last row and last column holding a value, 0 differ
+Spike: worksheets at exactly each limit against the mean at each of the 100 sizes below it
+  rows, as recorded by the screen (size records, every format): 375 at the limit; 146 in the 100 sizes below (mean 1.46 per size); 257 times the mean
+  rows, as re-measured (last row holding a value): 82 at the limit; 19 in the 100 sizes below (mean 0.19 per size); 432 times the mean
+  columns, as recorded by the screen (size records, every format): 586 at the limit; 367 in the 100 sizes below (mean 3.67 per size); 160 times the mean
+  columns, as re-measured (last column holding a value): 64 at the limit; 46 in the 100 sizes below (mean 0.46 per size); 139 times the mean
+Articles classified by hand: 88 of 88 with a table left to classify
+  classes: full-row fill 32, probable silent loss 17, undetermined 17, full-column fill 16, continued elsewhere 6
+  rows group losses: 14 articles -> archive about 131 (95% interval 72 to 221); strict kinds only: 14 articles -> archive about 131 (95% interval 72 to 221)
+  columns group losses: 4 articles -> archive about 38 (95% interval 10 to 96); strict kinds only: 1 articles -> archive about 9 (95% interval 0 to 52)
+  both groups, each article once: 17 articles -> archive about 160 (95% interval 93 to 256); strict kinds only: 15 articles -> archive about 141 (95% interval 79 to 232)

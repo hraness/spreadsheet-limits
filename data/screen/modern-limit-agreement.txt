@@ -1,0 +1,23 @@
+Second reader: 34 articles (17 first-reader losses and 17 others drawn with random.Random(20261205))
+  five classes: agree on 28 of 34 (82%), Cohen's kappa 0.74
+  loss against the rest: agree on 31 of 34 (91%), Cohen's kappa 0.82
+  first-reader losses the second reader also calls losses: 15 of 17
+  drawn articles the second reader calls losses: 1 of 17
+  first reader -> second reader (articles):
+    probable silent loss -> probable silent loss: 15
+    full-row fill -> full-row fill: 6
+    full-column fill -> full-column fill: 3
+    full-column fill -> undetermined: 3
+    undetermined -> undetermined: 3
+    probable silent loss -> undetermined: 2
+    continued elsewhere -> continued elsewhere: 1
+    undetermined -> probable silent loss: 1
+  every disagreement (first reader's position, PMC identifier, first class -> second class, second reader's kinds):
+    33 PMC13396449: undetermined -> probable silent loss [order]
+    43 PMC7181842: full-column fill -> undetermined []
+    59 PMC11009300: probable silent loss -> undetermined []
+    82 PMC11236120: full-column fill -> undetermined []
+    87 PMC11551428: probable silent loss -> undetermined []
+    118 PMC10154325: full-column fill -> undetermined []
+  losses both readers call losses: 15 articles -> archive about 141 (95% interval 79 to 232)
+  first-reader losses with the second reader's extra calls: 18 articles -> archive about 169 (95% interval 100 to 267) (the drawn articles are a sample of the other 71, so this does not scale to them)

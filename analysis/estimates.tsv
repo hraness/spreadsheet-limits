@@ -1,0 +1,6 @@
+limit	reviewed	first	first_projection	first_low	first_high	both	both_projection	both_low	both_high
+65,536 rows	68	34	319	226	439	28	263	180	373
+256 columns	73	28	263	180	373	27	254	172	362
+16,384 rows	19	11	103	54	180	10	94	48	168
+Current limits	88	17	160	97	250	15	141	82	227
+Any limit	244	89	836	680	1017	79	742	596	914

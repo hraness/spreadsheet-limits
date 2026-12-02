@@ -1,0 +1,9 @@
+version	tables	at_65536	in_100_below	in_100_above	mean_per_value_in_windows	ratio_to_window_mean_or_floor	log10_poisson_p_upper
+as recorded	all	149	38	126	0.8200	182	-273.8
+as recorded	xls	84	7	0	0.0350	2400	-248.8
+as recorded	xlsx	64	31	115	0.7300	88	-98.2
+as recorded	text	1	0	11	0.0550	18	-1.3
+re-measured	all	118	21	109	0.6500	182	-217.0
+re-measured	xls	84	7	0	0.0350	2400	-248.8
+re-measured	xlsx	34	14	98	0.5600	61	-47.3
+re-measured	text	0	0	11	0.0550	0	0.0

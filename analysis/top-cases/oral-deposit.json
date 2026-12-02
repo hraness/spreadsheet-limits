@@ -1,0 +1,39 @@
+{
+  "pmcid": "PMC4817710",
+  "pinned_deposit_url": "https://raw.githubusercontent.com/meren/hmp-oral-microbiota/e79a0bdfbf87df277156c32c82b786383869ee61/v3v5/percent-matrix-no-patient-id.txt",
+  "deposit_sha256": "3457d4c78eb9bd3b617080b67a5c85a0c73b4623536f4ea55aae38ef379e8d7d",
+  "workbook_sha256": "0aec3170fdd262dc8b3b87f417a7da4346c79ff825dab6319f82d46cbe6d6366",
+  "deposit_rows": 1475,
+  "oral_site_rows": 1332,
+  "rows_from_other_sites_excluded": 143,
+  "rows_per_oral_site": {
+    "BM": 148,
+    "HP": 148,
+    "KG": 148,
+    "PT": 148,
+    "SUBP": 148,
+    "SUPP": 148,
+    "SV": 148,
+    "TD": 148,
+    "TH": 148
+  },
+  "features_in_deposit": 481,
+  "workbook_inventory_features_in_deposit": 385,
+  "reads_in_other_deposit_features_for_these_oral_rows": 3249,
+  "visible_features": 255,
+  "exact_count_vectors_in_both_unordered_multisets": 1332,
+  "feature_totals_reproduced": 385,
+  "missing_feature_totals_reproduced": 130,
+  "reads_recovered_in_missing_features": 95961,
+  "maximum_absolute_noninteger_residual_in_reads": 3.245168045395985e-08,
+  "direct_horn_sensitivity": {
+    "published_255_features": {
+      "pseudo_F": 112.09210385611198,
+      "R2": 0.4039833994672044
+    },
+    "recovered_385_features": {
+      "pseudo_F": 111.15185972065328,
+      "R2": 0.4019568291953216
+    }
+  }
+}

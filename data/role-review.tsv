@@ -1,0 +1,107 @@
+pmcid	role	reason
+PMC2664332	result	The matched small-RNA records support a comparison of target and paralog lists.
+PMC2685141	resource	Table S1.1 is the reference tag library used for identifying matches.
+PMC2831895	core	The pairwise expression tables contain the study's primary microarray comparisons.
+PMC2990642	core	Dataset 2 is one of the three species-level proteomic inventories being compared.
+PMC3032688	core	Table S3 is the species-by-protein search underlying the comparative catalogue.
+PMC3037315	resource	The network reference file advertises a complete interaction set and a higher-quality subset.
+PMC3309015	core	Genomic start-position scores underlie the reported distribution of transcription initiation.
+PMC3359783	core	The kinase catalogue is a principal product of the study. The boundary affects the annotations for one long entry.
+PMC3547057	core	The annotation table covers assembled transcripts for the tissue comparison.
+PMC3562153	core	The contig and unigene annotations describe the principal transcriptome resource.
+PMC3724711	resource	The Swiss-Prot records are a reference set for the localization analysis.
+PMC3826839	resource	The compound list supplies decoys for evaluating a prediction tool.
+PMC3861526	result	Table S14 lists annotations used in the comparison of assembly strategies.
+PMC4105591	resource	The marker list describes the genotyping array used for the mapping study.
+PMC4106866	ancillary	The incomplete blocks occur on hidden sheets that appear to supply a chart.
+PMC4382108	core	The annotation workbook describes the union of variants underlying the resource.
+PMC4432871	core	Supplementary Table S2 contains the expression measurements for the floral bud survey.
+PMC4458020	result	One contrast stops inside a chromosome while another sheet covers later chromosomes.
+PMC4462102	result	Two sheets report computational predictions for one protein.
+PMC4583400	core	The pairwise distance matrix is a main data product of the divergence analysis.
+PMC4619461	core	The study-level chemical records supply the comparisons in the meta-analysis.
+PMC4802306	result	The reaction–gene correlation lists are outputs of the metabolic model comparison.
+PMC4807923	core	The supplement is explicitly described as input data for the flux predictions.
+PMC4817710	core	The count matrices compare three ways of partitioning the same samples.
+PMC4819189	core	The species-specific expression table is part of the transcriptome comparison.
+PMC4970709	core	The unigene annotation table is part of the assembled plant transcriptome resource.
+PMC4979022	core	The SNP and chromosome list describes the principal genotyping resource.
+PMC5080608	result	Supplementary Table 3 inventories genomic regions for the reported methylation comparison.
+PMC5114649	result	Table S8 supplies the allele-specific read counts used in one comparison.
+PMC5120355	core	The genotype and marker-position matrices accompany the family maps.
+PMC5327384	core	The gene estimates are the outcome-related driver screen's cohort-level results.
+PMC5327544	core	The affected contrasts are genome-wide differential expression results.
+PMC5508533	resource	The gene-set workbook is an input resource for enrichment analysis.
+PMC5524700	result	The ranked descriptor table can be checked against a separate banded summary.
+PMC5842258	result	The positional annotation file can be compared with the study's separate expression matrix.
+PMC6199332	result	Supplementary Dataset 2 supplies per-allele accuracy estimates for validation of the reference panel.
+PMC6327427	core	Table S1 lists the differential methylation results for the age comparisons.
+PMC6445088	core	The OTU abundance matrix supplies the trial's longitudinal microbiome observations.
+PMC6458308	result	Supplementary Data 2 contains the gene-activity profiles for one screen.
+PMC6506828	result	Table S4 supplies genomic peaks for the chromatin comparison.
+PMC6765407	core	The affected workbooks include reference profiles used to assign cell types in the spatial analysis.
+PMC6964824	core	The deposited motif-occurrence table integrates genomic coordinates and activity states across cancers.
+PMC7061455	result	The worksheet supplies Extended Data Figure 3c–d. Its legend explicitly allows a selection of sites.
+PMC7170895	result	The MES83 table supplies a specific gene-expression comparison in the glioblastoma study.
+PMC7272653	result	The residue-pair matrix is source data for Supplementary Figure S13a.
+PMC7441920	result	The genus-level classifications support the taxonomic comparison in the microbiome study.
+PMC7540743	result	Table S6 contains the computational scores for one supporting comparison.
+PMC7769233	core	Table S14 contains accession-level genotypes in the population study.
+PMC7940635	result	The affected sheet supplies the signal profiles shown in Supplementary Figure 5b.
+PMC8253743	result	Dataset 3 lists motif-associated genomic peaks for a supporting analysis.
+PMC8313278	result	Dataset S1 describes chemical measurements across the sampled plant parts.
+PMC8880850	core	The authors identify the workbook as the survey variables and values used for analysis.
+PMC8893721	result	The named file contains expression results attached to Figure 8.
+PMC9033840	core	Table S2 is a sample-by-feature abundance matrix for the cohort.
+PMC9107348	result	Table S5 contains a gene-level output for an expression analysis.
+PMC9170612	result	This supplementary gene list is accompanied by a differently ordered result sheet.
+PMC9531894	result	The author-by-topic output supports a reported clustering analysis.
+PMC9894549	result	The affected sheets supply spatial quantifications for specific figure panels.
+PMC9977146	core	The feature matrix is a principal input resource for the classification study.
+PMC10187272	core	Table S3 reports genome-wide comparisons between sample groups for the chromatin study.
+PMC10442230	result	The source-data workbook maps the affected table to Extended Data Figure 2C.
+PMC10533544	result	Supplementary Data 6 lists matches for one analysis in a larger survey.
+PMC10533998	core	Multiple expression matrices accompany the prognostic analysis of the same cohort.
+PMC10630373	result	The affected worksheet is the data behind Figure 2.
+PMC10632143	core	Table S4 is the mutation catalogue used to characterize the sampled skin specimens.
+PMC10632474	core	Supplementary Data 1 contains the positional observations for the primary screen.
+PMC10804787	core	The files cover gene-expression results for the developmental comparison.
+PMC10988632	result	The kinase and transcription-factor score matrices support a specific pan-cancer comparison.
+PMC11009300	resource	Data S24 records species-level assignments used for comparative annotation.
+PMC11271586	result	The incomplete source tables contain posterior draws for main Figure 1B and 1C.
+PMC11289481	result	The affected files contain gene-expression contrasts for the tumor subgroup analyses.
+PMC11551428	result	The two matrices concern one cell cluster in a broader expression study.
+PMC11558093	resource	The boundary affects interaction and sample matrices assembled for a metabolic model.
+PMC11604517	result	The affected enrichment output belongs to Data S1 for Figures 5 and S5.
+PMC11733543	result	The affected table reports a gene-level statistical comparison.
+PMC11886895	result	The circular-RNA result list is one component of the reported regulatory network analysis.
+PMC11976380	core	Table S1 supplies the gene-level annotation catalogue behind the comparative analysis.
+PMC12170858	result	Figure 2a compares expression measurements before and after sample treatment.
+PMC12172227	result	The expression matrix is used in the supplementary cohort analysis.
+PMC12209463	core	Supplementary Dataset 2 is the guide-level result of the genome-wide screen.
+PMC12220940	result	The worksheets are labeled as supporting values for specific figures.
+PMC12277360	core	The affected sample-by-feature table covers the older participants in the skin cohort.
+PMC12366265	result	File S4 records protein-group measurements for the mass-spectrometry analysis.
+PMC12398958	result	Supplementary Material 4 gives one expression profile in a multi-assay comparison.
+PMC12500167	result	The statistical and mean matrices support the comparison of six analysis methods.
+PMC12574892	core	The student and school questionnaire files are the study's principal analytic data resource.
+PMC12709904	result	Table S10 records the pairwise correlations used for a gene-network analysis.
+PMC13009706	core	The element catalogue underlies a main annotation claim of the plant-genome study.
+PMC13041278	core	Supplementary file 9 contains the pooled tests behind the paper's primary discovery count.
+PMC13101470	result	Table S16 records the feature-level statistics in one metabolite comparison.
+PMC13626959	result	The paired-sample measurements are source data for Figure 1f.
+PMC13796900	result	The affected worksheet is labeled as source data for two main panels and a supplementary figure.
+PMC1386695	core	Additional file 5 supplies processed measurements across the full array on which the dataset description rests.
+PMC4397815	result	The supplement contains the annotation report supporting the reported comparison of two transcriptomes.
+PMC4408573	core	The affected workbook is the reported annotation catalogue across all three sampled tissues.
+PMC6854694	result	Table S7 reports the expression-change comparison between the two experimental groups.
+PMC5615131	resource	The supplement is the annotation catalogue for the combined assembly used as a reference by the study.
+PMC6918511	result	The candidate sheets contain principal-component scores for the metabolome comparison. A matrix can have many more scores than a particular plotted panel displays.
+PMC4359163	result	The authors describe the attachment as normalized expression and clinical data supporting their survival curves.
+PMC10372478	result	The candidate sheet contains paired tumor and normal sample columns supporting one of the protein comparisons.
+PMC9589229	core	The attachment holds the questionnaire-item, total and mean columns from the study dataset.
+PMC8634728	core	The attachment supplies cohort expression columns used to characterize the risk signature.
+PMC2702342	core	The allele dataset is central to the published marker resource. The first reader located the later marker blocks below a repeated header on the same sheet; the second reader flagged the width.
+PMC5453694	core	Table S1 is described as the complete expressed-feature inventory across the four libraries.
+PMC13396449	result	The candidate time-series sheet supplies the source data for Supplementary Figure 14.
+PMC13602260	result	Table S3 contains the staged differential-expression contrasts linked to Figure 3.

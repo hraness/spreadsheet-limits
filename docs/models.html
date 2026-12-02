@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Publication models · Hraness Research</title><meta name="description" content="A reproducible audit of public research tables at spreadsheet limits, with article-level evidence and analysis replays.">
+<link rel="canonical" href="https://hraness.github.io/spreadsheet-limits/models.html"><link rel="stylesheet" href="style.css"></head>
+<body><a class="skip" href="#content">Skip to content</a><header><div class="wrap"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Hraness Research</a><nav aria-label="Main"><a href="index.html">Overview</a><a href="paper.html">Paper</a><a href="cases.html">Case inventory</a><a href="methods.html">Methods</a><a href="https://github.com/hraness/spreadsheet-limits">GitHub</a></nav></div></header>
+<main id="content"><div class="article-shell"><aside class="toc" aria-label="On this page"><b>On this page</b><a href="#what-the-authors-put-where">What the authors put where</a><a href="#repository-metadata">Repository metadata</a><a href="#search-and-selection">Search and selection</a></aside><article class="article"><h1>Four publication models for a spreadsheet audit</h1>
+<p>The closest precedent is Longpre and colleagues’ dataset audit. A reader can move from a paper-wide claim to the record behind it. Three other releases show how to cite a source file, how to rebuild a figure, and what evidence qualifies an item for a result. All four have an archived preprint, a 2024 or 2025 journal or conference publication, a public repository, and a project site.</p>
+<div class="table-scroll" role="region" aria-label="Scrollable data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Release</th>
+<th>Publication and archived version</th>
+<th align="right">Citations on 2 December 2026</th>
+<th>Practice to use</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Longpre et al., <em>A large-scale audit of dataset licensing and attribution in AI</em></td>
+<td><a href="https://doi.org/10.1038/s42256-024-00878-8">Nature Machine Intelligence, 2024</a> · <a href="https://arxiv.org/abs/2310.16787v3">arXiv v3, 2023</a></td>
+<td align="right"><a href="https://openalex.org/W4402057292">330</a></td>
+<td>Publish the evidence fields and their provenance with the inventory.</td>
+</tr>
+<tr>
+<td>Peidli et al., <em>scPerturb: harmonized single-cell perturbation data</em></td>
+<td><a href="https://doi.org/10.1038/s41592-023-02144-y">Nature Methods, 2024</a> · <a href="https://www.biorxiv.org/content/10.1101/2022.08.20.504663v3">bioRxiv v3, 2023</a></td>
+<td align="right"><a href="https://openalex.org/W4391262585">306</a></td>
+<td>Give every record a retrievable source and tell readers which release they are browsing.</td>
+</tr>
+<tr>
+<td>Luecken et al., <em>Defining and benchmarking open problems in single-cell analysis</em></td>
+<td><a href="https://doi.org/10.1038/s41587-025-02694-w">Nature Biotechnology, 2025</a> · <a href="https://doi.org/10.21203/rs.3.rs-4181617/v1">Research Square v1, 2024</a></td>
+<td align="right"><a href="https://openalex.org/W4411900437">109</a></td>
+<td>Give the reader of a figure the inputs and command that produced it.</td>
+</tr>
+<tr>
+<td>Jimenez et al., <em>SWE-bench: Can Language Models Resolve Real-World GitHub Issues?</em></td>
+<td><a href="https://openreview.net/forum?id=VTF8yNQM66">ICLR, 2024</a> · <a href="https://arxiv.org/abs/2310.06770v3">arXiv v3, 2024</a></td>
+<td align="right"><a href="https://openalex.org/W4387561453">2,859</a></td>
+<td>Define the unit and acceptance test. Preserve the checks that can change a classification.</td>
+</tr>
+</tbody></table></div>
+<h2 id="what-the-authors-put-where">What the authors put where</h2>
+<p><strong>Data Provenance.</strong> The README opens with links to the paper and explorer, then covers setup, execution, collected fields, citation export and contributions. The site gives the explorer and downloadable collection different entry points. The paper explains which annotations came from APIs, which needed specialist review, and how source attribution was checked. For a spreadsheet record, the equivalent fields are the workbook and worksheet, the observed boundary, the evidence of missing records, and the evidence for what entered the analysis. Each should have its own source. <a href="https://github.com/Data-Provenance-Initiative/Data-Provenance-Collection/blob/ce6662deccf011574427b6f112df479d261960b8/README.md">Pinned README</a> · <a href="https://www.dataprovenance.org/data-provenance-explorer">Explorer</a> · <a href="https://www.nature.com/articles/s42256-024-00878-8">Methods</a></p>
+<p><strong>scPerturb.</strong> The README leads with the publication, data access, and example use, then explains reproducibility. The paper identifies the original accessions behind 44 datasets. The site links the journal paper, a dataset browser, and archived downloads. It warns that the browser covers a subset of the latest archive. The spreadsheet site should show its inventory version, the number of articles in the current view, and the download containing the complete release. <a href="https://github.com/sanderlab/scPerturb/blob/b69f72a070a92bcbaf41e7f9897b11598109ab48/README.md">Pinned README</a> · <a href="https://www.sanderlab.org/scPerturb/">Project site</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12220817/">Paper and data availability</a></p>
+<p><strong>Open Problems.</strong> The paper points directly to the repository that rebuilds its figures. The README starts with clone and submodule commands, lists R dependencies, and names the script for each figure. The live site identifies each benchmark release and reports the numbers of datasets, methods, and metrics on that version. For this audit, someone who disagrees with a plotted count should be able to open the underlying rows and regenerate the figure from the same release. <a href="https://github.com/openproblems-bio/nbt2025-manuscript/blob/1a271f9180e90be846bb9bceb8534a2c5c47d6de/README.md">Pinned README</a> · <a href="https://openproblems.bio/benchmarks/batch_integration/">Versioned benchmark</a> · <a href="https://www.nature.com/articles/s41587-025-02694-w">Paper</a></p>
+<p><strong>SWE-bench.</strong> The README links user documentation and covers setup, evaluation, available datasets, contributions and citation. The site gives the original benchmark its own page and identifies later subsets separately. The paper defines the unit of analysis and describes the executable tests used to accept a result. For spreadsheet loss, a comparable check is whether a named analysis input reproduces a particular figure with a specified set of records. A statement of the study’s intended sample size supports a different claim. <a href="https://github.com/SWE-bench/SWE-bench/blob/02e7a74ffd0b707aab73d203fe87bdc7c76afc8e/README.md">Pinned README</a> · <a href="https://www.swebench.com/original">Original benchmark</a> · <a href="https://arxiv.org/html/2310.06770v3">Evaluation criteria</a></p>
+<h2 id="repository-metadata">Repository metadata</h2>
+<p>GitHub reported Pages enabled on the scPerturb and SWE-bench repositories. Two of the four repositories leave the description and topics empty. Discoverability therefore calls for an editorial choice. A useful description for this study is “Evidence and reproducible counts of supplementary research tables ending at spreadsheet row and column limits.” Suitable topics include <code>research-integrity</code>, <code>reproducible-research</code>, <code>bioinformatics</code>, <code>spreadsheets</code>, <code>data-quality</code> and <code>pubmed-central</code>. A dated release tag, its commit, the paper PDF and the inventory checksum let readers identify the copy they used.</p>
+<div class="table-scroll" role="region" aria-label="Scrollable data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Repository</th>
+<th>About field</th>
+<th>Repository topics</th>
+<th>First Git tag returned by GitHub</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Data Provenance Collection</td>
+<td>Empty</td>
+<td>None</td>
+<td><code>v1.1.0</code>, also a published release</td>
+</tr>
+<tr>
+<td>scPerturb</td>
+<td>Describes the resource and its Python and R tools</td>
+<td><code>cite-seq</code>, <code>database</code>, <code>perturbation</code>, <code>python</code>, <code>r</code>, <code>scatac-seq</code>, <code>science</code>, <code>scrna-seq</code>, <code>single-cell</code>, <code>statistics</code></td>
+<td><code>v0.1.0</code>, also a published release</td>
+</tr>
+<tr>
+<td>Open Problems manuscript</td>
+<td>Empty</td>
+<td>None</td>
+<td>None</td>
+</tr>
+<tr>
+<td>SWE-bench</td>
+<td>Uses the research question in its title</td>
+<td><code>benchmark</code>, <code>language-model</code>, <code>software-engineering</code></td>
+<td><code>v5.0.1</code></td>
+</tr>
+</tbody></table></div>
+<p>The metadata snapshot contains the unmodified description strings, full commit identifiers, commit dates, README hashes, GitHub Pages flags, release records and citation queries. <a href="https://github.com/hraness/spreadsheet-limits/blob/v0.1.0/review/models/release-metadata.json">Release metadata</a></p>
+<h2 id="search-and-selection">Search and selection</h2>
+<p>On 2 December 2026 we searched for single-cell resources, reproducibility studies, dataset audits and benchmarks with public project sites. We then ran five targeted OpenAlex queries restricted to publication years 2023–2025, saving eight results per query in relevance order. The terms were “dataset licensing attribution AI”, “harmonized single-cell perturbation data”, “single-cell analysis open problems benchmarking”, “multimodal dataset curation DataComp” and “software engineering GitHub issues language model benchmark”. This was a purposive search for publication designs. The eligibility screen required a public preprint, a journal or conference version in the date window, at least 100 OpenAlex citations, and a repository and site that a reader could inspect. scPerturb’s first preprint appeared in 2022 and its third version in 2023. <a href="https://github.com/hraness/spreadsheet-limits/blob/v0.1.0/review/models/search-snapshot.json">Search responses</a> · <a href="https://api.biorxiv.org/details/biorxiv/10.1101/2022.08.20.504663/na/json">bioRxiv version history</a></p>
+<p>DataComp met the screen with 998 citations. Its fixed evaluation pipeline overlapped with SWE-bench, whose original and reviewed subsets offered a closer analogue to the two readings in this audit. The 2021 NeurIPS study of test-label errors is a close scientific precedent outside the date window. Kapoor and Narayanan’s 2023 leakage audit is relevant to the analysis-stage question, but its published reproducibility package uses Code Ocean. <a href="https://doi.org/10.52202/075280-1179">DataComp proceedings</a> · <a href="https://arxiv.org/abs/2103.14749">Label-error study</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10499856/">Leakage audit and code availability</a></p>
+<p>Counts above come from one direct OpenAlex work response per paper. Versions were never added together. OpenAlex identifies SWE-bench as a conference paper under its arXiv DOI. Its search and single-work endpoints returned 331 and 330 respectively for the Longpre article that day. We use the single-work response throughout. The snapshot records the retrieval time and the exact endpoints so a future reader can explain a difference. <a href="https://github.com/hraness/spreadsheet-limits/blob/v0.1.0/review/models/release-metadata.json">Release metadata</a> · <a href="https://github.com/hraness/spreadsheet-limits/blob/v0.1.0/review/models/search-snapshot.json">Search responses</a></p>
+</article></div></main><footer><div class="wrap"><span>Hraness · Working paper v0.1.0 · 2 December 2026</span><a href="https://github.com/hraness/spreadsheet-limits/releases/tag/v0.1.0">Versioned release and citation</a></div></footer></body></html>

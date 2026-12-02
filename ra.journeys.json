@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "journeys": {
+    "read-evidence": {
+      "title": "Trace the study finding to a paper and recover from an empty search",
+      "start": "A loopback copy of the deployed static site in a fresh headless Chromium.",
+      "steps": [
+        {
+          "action": "Read the scope of the audit on the home page and open the inventory.",
+          "expect": "The sample size, measured-article denominator and 89 verified-boundary cases are visible.",
+          "image": "01-overview.png"
+        },
+        {
+          "action": "Find the methylation case by its PMC identifier and read the analysis evidence.",
+          "expect": "The case opens with the authors' source link and the 120-site result.",
+          "image": "02-case.png"
+        },
+        {
+          "action": "On a phone, search for an absent article and reset the filters.",
+          "expect": "The search announces zero matches and Reset restores the initial inventory.",
+          "image": "03-recovery.png"
+        },
+        {
+          "action": "Open the paper and download the evidence table.",
+          "expect": "The paper contains the estimates and the download has one row per adjudicated article."
+        }
+      ],
+      "run": [
+        "node",
+        "site/walk.mjs"
+      ],
+      "sources": [
+        "site/build.mjs",
+        "site/style.css",
+        "site/cases.js",
+        "paper/manuscript.md",
+        "data/inventory.tsv"
+      ]
+    }
+  }
+}

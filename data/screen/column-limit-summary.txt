@@ -1,0 +1,12 @@
+.xls worksheets with a recorded size: 35526
+256 columns: 117; mean per width 156-255: 1.50; ratio 78.0; wider than 256: 0
+widths 250-256: 250:0, 251:6, 252:0, 253:2, 254:2, 255:16, 256:117
+16,384 rows (exploratory, not registered): 26; mean per length 16,184-16,383: 0.040; ratio 650
+articles by class: probable silent loss 20, undetermined 20, full-row fill 7, continued elsewhere 2
+loss articles by kind of evidence: (a) 2, (b) 3, (c) 2, (d) 2, (e) 2, (f) 7, (g) 1, (h) 1, (i) 2
+all kinds (a)-(i): 20 articles -> archive 188 (95% 115 to 290); positions [1, 2, 4, 5, 8, 9, 14, 17, 18, 20, 24, 26, 27, 28, 30, 36, 39, 40, 42, 46]
+all kinds, without article 27: 19 articles -> archive 178 (95% 107 to 279); positions [1, 2, 4, 5, 8, 9, 14, 17, 18, 20, 24, 26, 28, 30, 36, 39, 40, 42, 46]
+kinds (a)-(e) only: 10 articles -> archive 94 (95% 45 to 173); positions [1, 2, 4, 14, 18, 26, 27, 28, 40, 42]
+kinds (a)-(e), without article 27: 9 articles -> archive 85 (95% 39 to 160); positions [1, 2, 4, 14, 18, 26, 28, 40, 42]
+16,384-row articles with signs of a cut, if 8: archive 75 (95% 32 to 148)
+16,384-row articles with signs of a cut, if 11: archive 103 (95% 52 to 185)

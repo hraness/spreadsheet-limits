@@ -1,0 +1,31 @@
+Second reader of the 16,384-row check: 14 of 14 articles classified
+  four classes agree on 12 of 14 (86%), Cohen's kappa 0.70; loss against the rest agree on 12 (86%), kappa 0.70
+  first reader -> second reader: probable silent loss -> probable silent loss: 8; undetermined -> undetermined: 4; undetermined -> probable silent loss: 2
+  with the first reader's three uncertain articles as losses: loss against the rest agree on 13 (93%), kappa 0.81
+  first reader's losses: 8 articles -> archive about 75 (95% interval 32 to 148); with its three uncertain articles: 11 articles -> archive about 103 (95% interval 52 to 185)
+  second reader's losses: 10 articles -> archive about 94 (95% interval 45 to 173)
+  losses both readers call losses: 8 articles -> archive about 75 (95% interval 32 to 148)
+  losses either reader calls losses: 10 articles -> archive about 94 (95% interval 45 to 173)
+  with the first reader's three uncertain articles as losses: both readers 10 articles -> archive about 94 (95% interval 45 to 173); either reader 11 articles -> archive about 103 (95% interval 52 to 185)
+  every article (order, PMC identifier: first reader -> second reader [second reader's kinds]):
+    01 PMC11733543: probable silent loss -> probable silent loss [value sort]
+    02 PMC11131991: undetermined (could not be judged) -> undetermined []
+    03 PMC12574892: probable silent loss -> probable silent loss [blocks;order]
+    04 PMC12398958: probable silent loss -> probable silent loss [order]
+    05 PMC4397815: undetermined (consistent with a cut; judging it needs outside knowledge) -> undetermined []
+    06 PMC6458308: probable silent loss -> probable silent loss [order]
+    07 PMC6964824: probable silent loss -> probable silent loss [order]
+    08 PMC9868253: undetermined (could not be judged) -> undetermined []
+    09 PMC4408573: undetermined (consistent with a cut; judging it needs outside knowledge) -> probable silent loss [order]
+    10 PMC4105591: probable silent loss -> probable silent loss [order;internal count]
+    11 PMC1386695: undetermined (could not be judged) -> undetermined []
+    12 PMC7170895: probable silent loss -> probable silent loss [value sort;order]
+    13 PMC9170612: probable silent loss -> probable silent loss [order]
+    14 PMC13602260: undetermined (consistent with a cut; judging it needs outside knowledge) -> probable silent loss [value sort;order]
+  every disagreement, with both readers' evidence:
+    09 PMC4408573: undetermined -> probable silent loss
+      first: Land-snail gene clusters stop at cluster 17,109, and none of the single genes that this naming scheme lists after the clusters appears.
+      second: Table S1 annotations.txt in 12864_2015_1510_MOESM2_ESM.xls (BIFF5, 16,383 rows) is sorted as text by geneID (CL<n>.Contig<m>_All, text up 1.0) and stops at CL17109.Contig2_All at row 16,384, before any cluster number starting with 2 to 9: of the cluster numbers up to 17,109, 7,637 of the 7,902 that sort before the last row are present and none of the 9,207 that sort after it (the 265 gaps before keep identifier coverage from holding strictly). The other files (secreted peptides, GO, FPKM sheets and a 251-line text) have other columns and do not continue it.
+    14 PMC13602260: undetermined -> probable silent loss
+      first: Six tables of genes from a newly assembled set of a worm's active genes, roughly in order of p-value, all stop at exactly 16,384 rows, among genes marked as not changed; the files do not say how many genes the set holds.
+      second: All six sheets of mmc4.xls (Excel 5.0/95) at the limit (DEG_LMvslF, DEG_eMvseF, DEG_D5MvsD5F, DEG_D4MvsD4F, DEG_D3MvsD3F, DEG_D2MvsD2F) hold 16,383 genes sorted by falling |logFC|, end in non-significant LowFC rows, and stop at |logFC| 0.513, 0.418, 0.385, 0.146, 0.204 and 0.167 rather than near 0. In every sheet adj.P.Val exceeds the largest P.Value present (13, 48, 209, 15,953, 16,104 and 16,098 values respectively, e.g. up to 0.9993 against a largest p of 0.9696 in DEG_D4MvsD4F), so larger p-values were tested but are missing; the sheets are parallel comparisons and no other file continues 

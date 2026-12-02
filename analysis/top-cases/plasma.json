@@ -1,0 +1,33 @@
+{
+  "pmcid": "PMC7061455",
+  "sha256": {
+    "NIHMS1541314-supplement-1541314_SourceDataExtFig3.xlsx": "7e88a7f13aacd91840862008a1bb2b3dc7510348be94aaa12c579ddcec36694f"
+  },
+  "results": {
+    "c_d_rows_by_chromosome": {
+      "chr1": 413448,
+      "chr10": 215754,
+      "chr11": 190203,
+      "chr12": 229170
+    },
+    "panel_e_unique_site_substitution_keys": 20000,
+    "panel_e_chromosomes": [
+      "chr21"
+    ],
+    "panel_e_keys_missing_from_c_d": 20000,
+    "c_d_panel_means_left_to_right": [
+      1.29260619614195,
+      1.2614447533535709,
+      1.5320939065618833,
+      1.1416929367305448,
+      1.3775930945737804,
+      0.3740916577081673,
+      4.257691012360074,
+      1.494015719751364,
+      1.6209812533263663,
+      2.723121040492166,
+      0.9487894949536404,
+      4.5581191045924045
+    ]
+  }
+}

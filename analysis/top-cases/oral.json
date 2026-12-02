@@ -1,0 +1,56 @@
+{
+  "pmcid": "PMC4817710",
+  "sha256": {
+    "ismej2014195x6.xls": "0aec3170fdd262dc8b3b87f417a7da4346c79ff825dab6319f82d46cbe6d6366"
+  },
+  "results": {
+    "TAXA COUNTS": {
+      "features_present": 125,
+      "features_listed": 125,
+      "features_missing": 0,
+      "total_reads_in_feature_list": 5921971,
+      "reads_in_missing_features": 0,
+      "all_visible_column_totals_match": true,
+      "samples": 1332,
+      "oral_sites": 9,
+      "direct_horn_pseudo_F": 142.37395668555448,
+      "direct_horn_R2": 0.4626301847418657
+    },
+    "3% OTU COUNTS": {
+      "features_present": 255,
+      "features_listed": 329,
+      "features_missing": 74,
+      "total_reads_in_feature_list": 5900135,
+      "reads_in_missing_features": 9569,
+      "all_visible_column_totals_match": true,
+      "samples": 1332,
+      "oral_sites": 9,
+      "direct_horn_pseudo_F": 134.8641021933577,
+      "direct_horn_R2": 0.4491890003937713
+    },
+    "OLIGO COUNTS": {
+      "features_present": 255,
+      "features_listed": 385,
+      "features_missing": 130,
+      "total_reads_in_feature_list": 5679236,
+      "reads_in_missing_features": 95961,
+      "all_visible_column_totals_match": true,
+      "samples": 1332,
+      "oral_sites": 9,
+      "direct_horn_pseudo_F": 112.09210385611198,
+      "direct_horn_R2": 0.4039833994672044
+    },
+    "MED COUNTS": {
+      "features_present": 255,
+      "features_listed": 858,
+      "features_missing": 603,
+      "total_reads_in_feature_list": 5795266,
+      "reads_in_missing_features": 266272,
+      "all_visible_column_totals_match": true,
+      "samples": 1332,
+      "oral_sites": 9,
+      "direct_horn_pseudo_F": 111.45948492258259,
+      "direct_horn_R2": 0.40262138928881097
+    }
+  }
+}

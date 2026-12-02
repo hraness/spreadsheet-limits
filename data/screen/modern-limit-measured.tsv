@@ -1,0 +1,660 @@
+pmcid	file	sheet	group	recorded_rows	recorded_columns	status	rows_with_values	last_row_with_value	last_column_with_value	columns_with_values	rows_with_values_in_last_1000	cells_in_last_row	rows_with_value_in_last_column	machine_class
+PMC10026849	NIHMS1860004-supplement-3.xlsx	Sheet1	rows	1048576	11	ok	1048576	1048576	11	11	1000	1	0	to classify
+PMC10028209	Data_Sheet_2.xlsx	Table S2	window-columns	198	16383	ok	190	198	75	75	0	0	0	
+PMC10055298	media-1.xlsx	Supplementary Table 3	window-columns	655	16383	ok	96	99	6	5	0	0	0	
+PMC10085997	41467_2023_37730_MOESM6_ESM.xlsx	Figure 1a_track_i	window-columns	7884	16380	ok	7884	7884	4	4	0	0	0	
+PMC10106839	supplementary_tables_s1-s10_ioad016.xlsx	Table S1	window-columns	2508	16381	ok	2507	2508	10	9	0	0	0	
+PMC10154325	41467_2023_38213_MOESM3_ESM.xlsx	Figure_1l	rows	1048576	2	ok	1048576	1048576	2	2	1000	2	0	to classify
+PMC10194198	mmc1.xlsx	PBMCs 已排序 n=100	window-columns	624	16364	ok	624	624	102	102	0	0	0	
+PMC10194198	mmc1.xlsx	Plasma 已排序 n=100	window-columns	762	16321	ok	762	762	102	102	0	0	0	
+PMC10214605	13100_2023_295_MOESM10_ESM.xlsx	GInt_gammaproteobacteria	columns	1619	16384	ok	1619	1619	16384	16384	0	0	1	to classify
+PMC10214605	13100_2023_295_MOESM11_ESM.xlsx	Table S1	window-rows	1048573	3	ok	74	1048573	3	3	1	0	0	
+PMC10226476	peerj-11-15294-s004.xlsx	Sheet1	window-rows	1048557	9	ok	20	20	9	9	0	0	0	
+PMC10268361	12920_2023_1549_MOESM3_ESM.xlsx	Table S13	columns	56	16384	ok	56	56	16384	16384	0	0	1	to classify
+PMC10279686	41598_2023_33762_MOESM2_ESM.xlsx	Pseudomolecules	window-columns	64	16379	ok	64	64	5	5	0	0	0	
+PMC10335933	41588_2023_1423_MOESM4_ESM.xlsx	Contents	window-columns	29	16383	ok	20	20	1	1	0	0	0	
+PMC10352603	CTM2-13-e1335-s004.xlsx	GSE157284	window-rows	1048500	6	ok	818	818	6	6	0	0	0	
+PMC10352870	CNS-29-2177-s001.xlsx	Matched Patients	window-columns	13	16383	ok	13	13	12	12	0	0	0	
+PMC10352870	CNS-29-2177-s001.xlsx	Postoperative Patients	window-columns	51	16383	ok	51	51	11	11	0	0	0	
+PMC10366641	mmc6.xlsx	Sheet1	window-columns	24	16381	ok	17	24	3	3	0	0	0	
+PMC10367386	40249_2023_1121_MOESM5_ESM.xlsx	lncRNA_DPI_10_vs_C.DE_ALL.annot	window-columns	11426	16382	ok	11426	11426	16	16	0	0	0	
+PMC10367386	40249_2023_1121_MOESM5_ESM.xlsx	lncRNA_DPI_14_vs_C.DE_ALL.annot	window-columns	699	16382	ok	699	699	16	16	0	0	0	
+PMC10367386	40249_2023_1121_MOESM5_ESM.xlsx	lncRNA_DPI_6_vs_C.DE_ALL.annota	window-columns	1279	16382	ok	1279	1279	16	16	0	0	0	
+PMC10370732	pone.0288382.s001.xlsx	101_database_n=38_1-5 repet	window-columns	195	16368	ok	191	191	90	90	0	0	0	
+PMC10404696	mmc4.xlsx	Spatial	rows	1048576	17	ok	1048576	1048576	9	9	1000	9	0	to classify
+PMC10434624	Table_1.XLSX	Genome list	window-rows	1048568	11	ok	168	168	11	11	0	0	0	
+PMC10442230	41594_2023_997_MOESM5_ESM.xlsx	Extended Data Figure 2C	rows	1048576	3	ok	1048576	1048576	3	3	1000	3	0	to classify
+PMC10470744	mbio.03589-22-s0009.xlsx	Table S1F	window-rows	1048571	10	ok	41	41	10	10	0	0	0	
+PMC10500978	ct3c00506_si_007.xlsx	MP2-F12-gem-beta-1.4	rows	1048576	138	ok	246	1048576	138	127	1	1	0	not filled to the limit
+PMC10500978	ct3c00506_si_007.xlsx	PNO-LMP2-F12	rows	1048576	73	ok	246	1048576	73	56	1	1	0	not filled to the limit
+PMC10503962	pntd.0011205.s002.xlsx	Sheet1	window-columns	12	16377	ok	11	12	8	8	0	0	0	
+PMC10503962	pntd.0011205.s005.xlsx	Sheet1	columns	21	16384	ok	19	20	16384	16384	0	0	1	to classify
+PMC10513251	pone.0291658.s001.xlsx	original data	window-columns	637	16339	ok	611	611	36	36	0	0	0	
+PMC10514057	41419_2023_6145_MOESM7_ESM.xlsx	Guide RNA sequences	window-rows	1048571	3	ok	5	5	3	3	0	0	0	
+PMC10529557	pone.0291311.s011.csv		rows			ok	1047566	1048576	29	29	1000	1	0	to classify
+PMC10543041	media-8.xlsx	S5. GSCAN-meQTL Lookup	window-columns	1204	16382	ok	1204	1204	31	31	0	0	0	
+PMC10553801	pgen.1010950.s039.xlsx	Full1	window-columns	397	16382	ok	357	360	20	19	0	0	0	
+PMC10557160	12870_2023_4489_MOESM10_ESM.xlsx	Sheet1	window-columns	1048576	16367	ok	41	41	8	8	0	0	0	
+PMC10557160	12870_2023_4489_MOESM8_ESM.xlsx	Sheet1	window-columns	267	16381	ok	267	267	12	12	0	0	0	
+PMC10557160	12870_2023_4489_MOESM9_ESM.xlsx	GO and KEGG enrichment	window-columns	50	16383	ok	45	46	8	8	0	0	0	
+PMC10566734	pdig.0000347.s005.xlsx	Sheet1	window-columns	41	16382	ok	31	31	13	13	0	0	0	
+PMC10616291	41467_2023_42665_MOESM6_ESM.xlsx	Fig. S3d	window-columns	267	16383	ok	231	233	49	49	0	0	0	
+PMC10616291	41467_2023_42665_MOESM6_ESM.xlsx	Fig. S6c	window-columns	174	16383	ok	172	174	28	28	0	0	0	
+PMC10616291	41467_2023_42665_MOESM6_ESM.xlsx	Fig. S7l	window-columns	111	16383	ok	64	66	10	10	0	0	0	
+PMC10616830	Table_2.xlsx	Sheet1	window-columns	227	16380	ok	226	226	10	10	0	0	0	
+PMC10626677	40104_2023_936_MOESM4_ESM.xlsx	Table_2	rows+window-columns	1048576	16382	ok	195	1048576	16382	6	1	1	0	not filled to the limit
+PMC10632371	41467_2023_42861_MOESM8_ESM.xlsx	D0-D7-D10 overlap	window-columns	1048576	16378	ok	189	189	7	7	0	0	0	
+PMC10675928	40168_2023_1703_MOESM1_ESM.xlsx	1F	window-rows	1048553	47	ok	46	49	47	40	0	0	0	
+PMC10682485	41467_2023_43680_MOESM6_ESM.xlsx	FigS13d_root length ratio	window-columns	20	16379	ok	17	20	16	15	0	0	0	
+PMC10719937	phytokeys-236-097_article-108651__-s006.xlsx	Feuil1	window-rows	1048565	9	ok	12	12	9	9	0	0	0	
+PMC10721633	41467_2023_43823_MOESM4_ESM.xlsx	Plasmids	window-columns	155	16380	ok	62	155	4	4	0	0	0	
+PMC10730090	develop-150-202070-TableS3.xlsx	Sheet1	columns	158	16384	ok	155	158	16384	16366	0	0	1	to classify
+PMC10746254	mbio.01467-23-s0002.xlsx	Table S5	window-columns	216	16383	ok	216	216	8	8	0	0	0	
+PMC10760936	NIHMS1945839-supplement-MMC5.xlsx	Table S5	window-columns	17746	16380	ok	17746	17746	26	20	0	0	0	
+PMC10766531	43588_2023_568_MOESM11_ESM.xlsx	Fig3.d_Uncertainty	rows	1048576	2	ok	1048576	1048576	2	2	1000	1	0	to classify
+PMC10792921	13071_2023_6103_MOESM2_ESM.xlsx	MatrixOutput	columns	136	16384	ok	132	132	16384	131	0	0	129	not filled to the limit
+PMC10794646	Table_1.xlsx	Sheet1	window-columns	57	16383	ok	57	57	29	29	0	0	0	
+PMC10804835	13321_2024_802_MOESM2_ESM.xlsx	Table S2 - PTML models	window-rows	1048549	45	ok	109293	109293	45	45	0	0	0	
+PMC10804835	13321_2024_802_MOESM2_ESM.xlsx	Table S3 - HPTML calc	window-rows	1048569	288	ok	336	336	24	24	0	0	0	
+PMC10804835	13321_2024_802_MOESM2_ESM.xlsx	Table S5 - React types count	window-rows	1048554	28	ok	109296	109298	26	25	0	0	0	
+PMC10810941	134_2023_7271_MOESM2_ESM.xlsx	Site Summary	window-columns	121	16382	ok	118	118	48	48	0	0	0	
+PMC10821934	41467_2024_45184_MOESM3_ESM.xlsx	Fig5d-5e-5f	rows	1048576	2	ok	1048576	1048576	2	2	1000	2	0	to classify
+PMC10858205	41598_2024_53978_MOESM1_ESM.xlsx	ABCD Group	window-columns	116	16304	ok	116	116	118	118	0	0	0	
+PMC10895040	Table_1.XLSX	Table S7 -  backward MR	columns	36	16384	ok	35	35	16384	16384	0	0	1	to classify
+PMC10905538	BTM2-9-e10628-s003.xlsx	Supplementary Material - Data S	columns	100	16384	ok	100	100	16384	16384	0	0	100	to classify
+PMC10912515	Table_2.xlsx	Basic list	window-columns	69	16335	ok	58	61	10	10	0	0	0	
+PMC10912515	Table_3.xlsx	Basic list	window-columns	217	16382	ok	40	43	10	10	0	0	0	
+PMC10913370	spectrum.02880-23-s0003.xlsx	Table_S11_TcZC3HTTP-3xFLAG	window-rows	1048497	55	ok	1544	1544	55	55	0	0	0	
+PMC10915097	Table_3.XLSX	Spearman	window-columns	71	16332	ok	71	71	7	7	0	0	0	
+PMC10919017	40104_2024_1001_MOESM1_ESM.xlsx	CUT-DEGs	window-rows	1048534	7	ok	316	316	3	2	0	0	0	
+PMC10924371	12974_2024_3052_MOESM8_ESM.xlsx	Sheet1	window-rows	1048501	14	ok	165	165	14	14	0	0	0	
+PMC10928200	41467_2024_46444_MOESM4_ESM.xlsx	Supplementary Figure 6	window-columns	41	16345	ok	40	41	3	3	0	0	0	
+PMC10951307	41467_2024_46897_MOESM4_ESM.xlsx	Supplementary Data 9	window-columns	697	16379	ok	697	697	14	14	0	0	0	
+PMC10965952	41398_2024_2880_MOESM3_ESM.xlsx	Sup Table 1	window-columns	50	16380	ok	30	33	20	20	0	0	0	
+PMC10977984	jci-134-173718-s071.xlsx	Fig 3A	window-columns	233	16382	ok	100	103	16382	50	0	0	0	
+PMC10977984	jci-134-173718-s071.xlsx	Fig 3G	columns	155	16384	ok	97	104	16384	32	0	0	93	not filled to the limit
+PMC10977989	jci-134-170848-s191.xlsx	Fig. S1A-B	window-rows	1048518	5	ok	40	40	5	5	0	0	0	
+PMC11003888	414_2023_3139_MOESM1_ESM.xlsx	Sheet1	window-columns	6	16375	ok	6	6	8	8	0	0	0	
+PMC11009300	41467_2024_47264_MOESM27_ESM.xlsx	DataS24	rows	1048576	6	ok	1048576	1048576	6	5	1000	4	0	to classify
+PMC11035633	41467_2024_47762_MOESM6_ESM.xlsx	Figure 5	columns	586	16384	ok	565	586	16384	16384	0	0	2	to classify
+PMC11035748	Table_8.XLSX	Table 8	window-columns	17	16383	ok	8	15	5	4	0	0	0	
+PMC11035748	Table_9.XLSX	Plasmid resistance	window-columns	157	16383	ok	82	84	27	27	0	0	0	
+PMC11127974	42003_2024_6325_MOESM4_ESM.xlsx	Sheet 9	rows	1048576	1	ok	427	1048576	1	1	40	1	0	not filled to the limit
+PMC11140897	12870_2024_5194_MOESM1_ESM.xlsx	Table S1	window-columns	438	16380	ok	432	436	8	8	0	0	0	
+PMC11148173	42003_2024_6373_MOESM3_ESM.xlsx	Fig6h	window-rows	1048484	93	ok	77	77	22	22	0	0	0	
+PMC11188316	Table_1.xlsx	Supplementary table 3	window-columns	103	16383	ok	14	14	40	40	0	0	0	
+PMC11188316	Table_1.xlsx	Supplementary table 5	window-columns	103	16383	ok	17	17	41	41	0	0	0	
+PMC11189199	pone.0298585.s006.xlsx	Additional 6	window-rows	1048515	17	ok	120	120	17	15	0	0	0	
+PMC11236120	pone.0306766.s001.xlsx	burn wound model in mice 	rows	1048576	37	ok	1048308	1048576	37	33	1000	10	0	to classify
+PMC11236966	41598_2024_66189_MOESM3_ESM.xlsx	Table S3	window-columns	51	16377	ok	23	26	6	5	0	0	0	
+PMC11256703	13071_2024_6391_MOESM5_ESM.xlsx	C. NF vs M	window-columns	1084	16375	ok	1082	1084	9	9	0	0	0	
+PMC11263959	mmc5.xlsx	S4_3	window-columns	277	16383	ok	277	277	6	6	0	0	0	
+PMC11263959	mmc5.xlsx	S4_4	window-columns	359	16383	ok	359	359	6	6	0	0	0	
+PMC11271586	41467_2024_50367_MOESM4_ESM.xlsx	s_fig_1b1	rows	1048576	20	ok	1048576	1048576	20	20	1000	18	0	to classify
+PMC11271586	41467_2024_50367_MOESM4_ESM.xlsx	s_fig_1c	rows	1048576	7	ok	1048576	1048576	7	7	1000	5	0	to classify
+PMC11272161	elife-93077-supp5.xlsx	SupplementaryTable5_EGFRvIIISOR	rows	1048576	13	ok	1048576	1048576	13	13	1000	1	0	to classify
+PMC11275744	media-2.xlsx	Table S5	window-columns	78	16383	ok	59	69	19	19	0	0	0	
+PMC11300531	CJP2-10-e12391-s006.xlsx	Hong Kong Cohort	window-columns	53	16383	ok	53	53	3	3	0	0	0	
+PMC11300531	CJP2-10-e12391-s006.xlsx	Singapore Cohort	window-columns	58	16383	ok	58	58	3	3	0	0	0	
+PMC11300531	CJP2-10-e12391-s006.xlsx	Zhujiang Cohort	window-columns	70	16383	ok	60	60	3	3	0	0	0	
+PMC11301721	supplementary_tables3_r1_ycae095.xlsx	Milk	window-columns	6	16382	ok	5	6	16382	16284	0	0	0	
+PMC11360537	12870_2024_5416_MOESM2_ESM.xlsx	Table S4-3	window-columns	14	16381	ok	9	9	18	18	0	0	0	
+PMC11367238	2023_284566_HUANG_TABLES_SUPPL.xlsx	Table S2	window-columns	200	16381	ok	191	191	33	33	0	0	0	
+PMC11367238	2023_284566_HUANG_TABLES_SUPPL.xlsx	Table S3	window-columns	196	16382	ok	193	193	33	33	0	0	0	
+PMC11367238	2023_284566_HUANG_TABLES_SUPPL.xlsx	Table S4	window-columns	202	16382	ok	193	193	33	33	0	0	0	
+PMC11381385	Table_3.XLSX	Sheet1	window-columns	17	16381	ok	17	17	11	11	0	0	0	
+PMC11381385	Table_4.XLSX	Sheet1	window-columns	10	16382	ok	10	10	36	36	0	0	0	
+PMC11387791	41598_2024_71555_MOESM1_ESM.xlsx	Suvey questions	window-columns	17	16383	ok	11	13	2	2	0	0	0	
+PMC11403967	13287_2024_3930_MOESM5_ESM.xlsx	1G	window-rows	1048575	8	ok	4656	4656	8	8	0	0	0	
+PMC11403967	13287_2024_3930_MOESM5_ESM.xlsx	2B	window-rows	1048575	8	ok	735	735	8	8	0	0	0	
+PMC11403967	13287_2024_3930_MOESM5_ESM.xlsx	S4A	window-rows	1048575	7	ok	820	820	7	7	0	0	0	
+PMC11403967	13287_2024_3930_MOESM5_ESM.xlsx	S4B	window-rows	1048575	7	ok	548	548	7	7	0	0	0	
+PMC11411783	12882_2024_3730_MOESM1_ESM.xlsx	Table S1	window-columns	655	16284	ok	655	655	86	83	0	0	0	
+PMC11452992	12870_2024_5579_MOESM4_ESM.xlsx	LT2 vs LC	window-rows	1048515	13	ok	231	234	13	13	0	0	0	
+PMC11456867	mmc2.xlsx	Lipidomics positive mode	window-columns	331	16354	ok	331	331	31	31	0	0	0	
+PMC11456867	mmc2.xlsx	metabolomics negtive mode	window-columns	246	16354	ok	246	246	31	31	0	0	0	
+PMC11456867	mmc2.xlsx	metabolomics positive mode	window-columns	252	16348	ok	252	252	31	31	0	0	0	
+PMC11459707	12890_2024_3289_MOESM1_ESM.xlsx	Table S1 instruments	window-columns	5415	16383	ok	1861	1861	11	11	0	0	0	
+PMC11459707	12890_2024_3289_MOESM1_ESM.xlsx	Table S4 GO analysis	window-columns	26	16380	ok	26	26	5	5	0	0	0	
+PMC11459707	12890_2024_3289_MOESM1_ESM.xlsx	TableS5 KEGG analysis	window-columns	10	16383	ok	10	10	4	4	0	0	0	
+PMC11459707	12890_2024_3289_MOESM1_ESM.xlsx	TableS6 Primer details	window-columns	7	16383	ok	7	7	2	2	0	0	0	
+PMC11480720	mrr-3-3-35-SupplementaryMaterials.xlsx	Supplementary Table 1	window-columns	59	16382	ok	55	55	9	9	0	0	0	
+PMC11511878	41598_2024_75861_MOESM1_ESM.xlsx	Sheet1	window-columns	1228	16382	ok	1227	1228	26	26	0	0	0	
+PMC11511878	41598_2024_75861_MOESM1_ESM.xlsx	Sheet3	window-columns	31	16337	ok	28	29	4	4	0	0	0	
+PMC11525545	41598_2024_77921_MOESM2_ESM.xlsx	Table S20	window-columns	231	16349	ok	231	231	22	22	0	0	0	
+PMC11530701	41467_2024_53831_MOESM10_ESM.xlsx	Fig. 4f	window-rows	1048499	10	ok	1048499	1048499	10	10	923	0	0	
+PMC11533341	12977_2024_652_MOESM2_ESM.xlsx	Supplementary table 9	columns	162	16384	ok	161	162	16384	16384	0	0	3	to classify
+PMC11540232	pone.0310123.s003.xlsx	Rise time	rows	1048576	5	ok	126	1048576	5	5	1	4	0	not filled to the limit
+PMC11541590	41467_2024_54058_MOESM28_ESM.xlsx	Supplementary Fig. 57	window-columns	49	16369	ok	46	49	16369	1033	0	0	0	
+PMC11551428	pnas.2412349121.sd04.xlsx	Cluster10 - spliced	columns	103	16384	ok	103	103	16384	16384	0	0	103	to classify
+PMC11551428	pnas.2412349121.sd04.xlsx	Cluster10 - unspliced	columns	103	16384	ok	103	103	16384	16384	0	0	103	to classify
+PMC11603639	12870_2024_5847_MOESM3_ESM.xlsx	Sheet2	window-columns	247	16382	ok	14	14	3	3	0	0	0	
+PMC11688042	medi-103-e41064-s001.xlsx	S1	window-columns	79	16382	ok	78	78	2	2	0	0	0	
+PMC11697713	mmc2.xlsx	gene-pmoA	window-rows	1048476	25	ok	66	66	19	19	0	0	0	
+PMC11699815	12957_2024_3648_MOESM2_ESM.xlsx	Sheet 2	window-columns	44	16382	ok	44	44	12	12	0	0	0	
+PMC11705834	spectrum.01206-24-s0001.xlsx	Table S3	window-rows	1048575	8	ok	29	1048575	8	8	1	0	0	
+PMC11732490	mmc6.xlsx	G1 vs G2	rows	1048576	7	ok	1048576	1048576	7	7	1000	3	0	to classify
+PMC11760199	peerj-13-18856-s003.xlsx	Figure 1-raw data	window-columns	86	16381	ok	69	69	17	17	0	0	0	
+PMC11760199	peerj-13-18856-s003.xlsx	Figure 4-raw data	window-columns	14	16373	ok	14	14	4	4	0	0	0	
+PMC11760199	peerj-13-18856-s003.xlsx	Figure 5-raw data	window-columns	7	16380	ok	6	6	3	3	0	0	0	
+PMC11803412	HBM-46-e70156-s002.xlsx	Table S1 - Results table	window-rows+window-columns	1048573	16381	ok	4563	4563	16381	16381	0	0	0	
+PMC11807174	41467_2025_56788_MOESM4_ESM.xlsx	Fig6	window-rows	1048536	9	ok	216	216	9	8	0	0	0	
+PMC11828935	42003_2025_7698_MOESM3_ESM.xlsx	Supplementary Data 7	window-columns	1048576	16378	ok	8	8	9	9	0	0	0	
+PMC11839193	CPR-58-e13755-s003.xlsx	Actin filament organization	window-rows	1048575	7	ok	274	274	7	7	0	0	0	
+PMC11871335	41598_2025_91164_MOESM10_ESM.xlsx	Sheet1	window-rows	1048526	13	ok	81	81	13	13	0	0	0	
+PMC11877943	12885_2025_13576_MOESM1_ESM.xlsx	Supplementary Table 2	window-columns	8780	16379	ok	8779	8780	18	18	0	0	0	
+PMC11884709	humanfactors-v12-e59458-s001.xlsx	Scoping Literature	rows	1048576	36	ok	63	1048576	36	30	1	1	0	not filled to the limit
+PMC11894079	41467_2025_56919_MOESM3_ESM.xlsx	fig. 2c	window-columns	18044	16369	ok	18044	18044	16369	16369	0	0	0	
+PMC11894741	Table_1.XLSX	Betimsel Tablo	window-rows	1048562	20	ok	68	1048562	20	14	1	0	0	
+PMC11923872	ADVS-12-2415824-s001.xlsx	Normoxia_upregulation	window-rows	1048575	4	ok	2109	2109	4	4	0	0	0	
+PMC11930757	mmc2.xlsx	Table S5	window-columns	14	16376	ok	14	14	20	20	0	0	0	
+PMC11937551	42004_2025_1490_MOESM9_ESM.xlsx	All + issues fixed	window-rows	1048564	38	ok	258	258	38	38	0	0	0	
+PMC11937551	42004_2025_1490_MOESM9_ESM.xlsx	FINAL	window-rows	1048565	45	ok	259	259	45	45	0	0	0	
+PMC11953374	41467_2025_57150_MOESM12_ESM.xlsx	Top 50 PAMs of Cas12as 	rows	1048576	1173	ok	1048576	1048576	1173	1173	1000	1	0	to classify
+PMC11956453	12864_2025_11501_MOESM3_ESM.xlsx	Sheet1	window-columns	94	16360	ok	94	94	5	5	0	0	0	
+PMC11966830	EFS2-23-e9318-s005.xlsx	Studies from Applications	columns	116	16384	ok	115	115	16384	17	0	0	1	not filled to the limit
+PMC11976380	10142_2025_1580_MOESM2_ESM.xlsx	Unigenes.blast.m8.filter	rows	1048576	12	ok	1048576	1048576	12	12	1000	12	0	to classify
+PMC11976380	10142_2025_1580_MOESM3_ESM.xlsx	Unigenes.blast.m8.filter.anno	window-rows	1048574	6	ok	1048574	1048574	5	5	998	0	0	
+PMC11976380	10142_2025_1580_MOESM4_ESM.xlsx	Unigenes.absolute.level1	columns	28	16384	ok	28	28	16384	16384	0	0	18	to classify
+PMC11976380	10142_2025_1580_MOESM6_ESM.xlsx	Unigenes.absolute.og	columns	31634	16384	ok	31634	31634	16384	16384	0	0	1	to classify
+PMC11986133	41467_2025_56949_MOESM10_ESM.xlsx	Fig.3	window-columns	1794	16382	ok	1794	1794	67	59	0	0	0	
+PMC11995892	peerj-13-19179-s001.xlsx	Data of RAD51	window-rows	1048566	15	ok	86	86	15	14	0	0	0	
+PMC11995892	peerj-13-19179-s001.xlsx	Process data organization	window-columns	127	16361	ok	86	86	20	20	0	0	0	
+PMC12002268	pnas.2418418122.sd01.xlsx	Gel4	window-columns	5536	16364	ok	5536	5536	21	21	0	0	0	
+PMC12002268	pnas.2418418122.sd01.xlsx	PeakHeights	window-columns	609	16381	ok	544	609	28	27	0	0	0	
+PMC12003446	439_2025_2729_MOESM5_ESM.xlsx	FrCx	window-rows	1048568	10	ok	35	35	10	10	0	0	0	
+PMC12003730	41467_2025_58992_MOESM6_ESM.xlsx	Figure 7e	window-columns	22	16383	ok	20	22	72	71	0	0	0	
+PMC12004506	NIHMS2070931-supplement-2.xlsx	TZP 2	window-columns	135	16381	ok	113	113	29	18	0	0	0	
+PMC12019214	41467_2025_58820_MOESM3_ESM.xlsx	Olivine 	window-columns	159	16365	ok	132	159	27	27	0	0	0	
+PMC12045268	peerj-13-19400-s001.xlsx	Biochar temperature	window-rows	1048491	10	ok	553	553	9	9	0	0	0	
+PMC12049021	12870_2025_6615_MOESM2_ESM.xlsx	Table S2	window-columns	46	16383	ok	22	23	15	15	0	0	0	
+PMC12049021	12870_2025_6615_MOESM2_ESM.xlsx	Table S3	window-columns	46	16383	ok	15	16	15	15	0	0	0	
+PMC12052155	pone.0320778.s005.xlsx	Figure 5	window-rows	1048570	14	ok	42	1048570	7	7	1	0	0	
+PMC12057957	pone.0320379.s009.xlsx	WOMAC total	window-columns	64	16383	ok	45	64	19	19	0	0	0	
+PMC12059378	mmc1.xlsx	Additional file 2	window-columns	21	16381	ok	12	13	9	9	0	0	0	
+PMC12059378	mmc1.xlsx	Additional file 3	window-columns	19	16380	ok	10	11	8	8	0	0	0	
+PMC12059378	mmc1.xlsx	Additional file1	window-columns	93	16381	ok	92	93	2	2	0	0	0	
+PMC12086135	12672_2025_2652_MOESM6_ESM.xlsx	Sheet1	window-columns	237	16383	ok	237	237	390	390	0	0	0	
+PMC12099067	MCO2-6-e70218-s001.xlsx	Supplementary Table 3	window-columns	222	16370	ok	222	222	7	7	0	0	0	
+PMC12102057	12284_2025_799_MOESM2_ESM.xlsx	Table S2	window-columns	27440	16382	ok	27440	27440	15	15	0	0	0	
+PMC12104066	Table1.xlsx	Table S6	window-columns	135	16348	ok	135	135	7	7	0	0	0	
+PMC12131699	JIPB-67-1533-s002.xlsx	SDS 2	window-columns	57	16383	ok	50	57	12	11	0	0	0	
+PMC12135322	13148_2025_1889_MOESM13_ESM.xlsx	Het	window-columns	8	16376	ok	8	8	16376	2052	0	0	0	
+PMC12135434	mmc1.xlsx	Table 1	window-columns	55	16362	ok	52	54	23	23	0	0	0	
+PMC12144090	41467_2025_60183_MOESM4_ESM.xlsx	Figure 1b	columns	23	16384	ok	17	23	16384	16384	0	0	2	to classify
+PMC12144090	41467_2025_60183_MOESM4_ESM.xlsx	Figure 1c	columns	1035	16384	ok	1032	1034	16384	16384	0	0	2	to classify
+PMC12149036	12672_2025_2848_MOESM2_ESM.xlsx	Supplementary Table S8	window-columns	141	16382	ok	53	54	10	10	0	0	0	
+PMC12153072	pr5c00194_si_002.xlsx	MassIVE_MSFile_Key	rows	1048576	8	ok	34	1048576	8	8	1	1	0	not filled to the limit
+PMC12170858	43856_2025_934_MOESM4_ESM.xlsx	Figure2_a	columns	18810	16384	ok	3	3	16384	16384	0	0	3	to classify
+PMC12184660	pnas.2503732122.sd04.xlsx	35DPA-WT-plt6-pericarp	columns	20996	16384	ok	20996	20996	16384	18	0	0	1	not filled to the limit
+PMC12198007	42255_2025_1280_MOESM6_ESM.xlsx	Figure 4F	window-columns	105	16382	ok	104	105	4	4	0	0	0	
+PMC12216265	41598_2025_7815_MOESM2_ESM.xlsx	CRISPRGeneDependency	columns	50	16384	ok	50	50	16384	16384	0	0	50	to classify
+PMC12216265	41598_2025_7815_MOESM2_ESM.xlsx	CRISPRGeneEffect	columns	50	16384	ok	50	50	16384	16384	0	0	50	to classify
+PMC12216998	41467_2025_60488_MOESM7_ESM.xlsx	figure 3a	rows	1048576	17	ok	1048576	1048576	17	14	1000	4	0	to classify
+PMC12216998	41467_2025_60488_MOESM7_ESM.xlsx	figure S13a	rows	1048576	7	ok	1048576	1048576	7	6	1000	2	0	to classify
+PMC12216998	41467_2025_60488_MOESM7_ESM.xlsx	figure S8a	rows	1048576	20	ok	1048576	1048576	20	16	1000	4	0	to classify
+PMC12220977	jciinsight-10-186131-s232.xlsx	Fig 4B-D	window-columns	162	16383	ok	122	160	19	17	0	0	0	
+PMC12220977	jciinsight-10-186131-s232.xlsx	Supplemental Fig 2	window-columns	123	16383	ok	27	28	14	9	0	0	0	
+PMC12240376	pone.0327628.s006.xlsx	Sepsis	window-columns	44	16383	ok	31	31	11	11	0	0	0	
+PMC12267628	41467_2025_61680_MOESM12_ESM.xlsx	Fig. 5	window-columns	151	16383	ok	69	113	19	19	0	0	0	
+PMC12267628	41467_2025_61680_MOESM12_ESM.xlsx	Fig. 6	window-columns	179	16382	ok	108	171	19	19	0	0	0	
+PMC12267628	41467_2025_61680_MOESM12_ESM.xlsx	Supplementary Fig. 2	window-columns	95	16383	ok	62	86	28	28	0	0	0	
+PMC12267628	41467_2025_61680_MOESM12_ESM.xlsx	Supplementary Fig. 4	window-columns	52	16373	ok	24	33	19	19	0	0	0	
+PMC12267628	41467_2025_61680_MOESM12_ESM.xlsx	Supplementary Fig. 5	window-columns	85	16373	ok	48	81	19	19	0	0	0	
+PMC12267628	41467_2025_61680_MOESM12_ESM.xlsx	Supplementary Fig. 6	window-columns	95	16373	ok	22	74	19	19	0	0	0	
+PMC12273697	peerj-13-19692-s004.xlsx	Efficientcy Pool1	window-columns	43	16382	ok	23	25	17	17	0	0	0	
+PMC12273697	peerj-13-19692-s004.xlsx	Efficientcy Pool2	window-columns	43	16382	ok	23	25	13	13	0	0	0	
+PMC12273697	peerj-13-19692-s004.xlsx	Efficientcy Pool3	window-columns	43	16382	ok	23	25	13	13	0	0	0	
+PMC12297363	41467_2025_61684_MOESM5_ESM.xlsx	accession_list	window-rows	1048551	2	ok	1048551	1048551	2	2	975	0	0	
+PMC12321583	41593_2025_2006_MOESM6_ESM.xlsx	Figure 1H	window-columns	431	16372	ok	398	400	5	4	0	0	0	
+PMC12321583	41593_2025_2006_MOESM6_ESM.xlsx	Figure 2E	window-columns	430	16367	ok	27	30	29	28	0	0	0	
+PMC12321583	41593_2025_2006_MOESM6_ESM.xlsx	Figure 2K, 2L	window-columns	52	16371	ok	50	52	13	10	0	0	0	
+PMC12321583	41593_2025_2006_MOESM6_ESM.xlsx	Figure 6N	window-columns	431	16372	ok	338	340	29	5	0	0	0	
+PMC12329018	42003_2025_8504_MOESM3_ESM.xlsx	Fig. 3	window-columns	36	16366	ok	35	36	55	53	0	0	0	
+PMC12333276	13023_2025_3938_MOESM1_ESM.xlsx	Suppl Table 9	window-columns	67	16326	ok	67	67	45	45	0	0	0	
+PMC12356973	41467_2025_62832_MOESM6_ESM.xlsx	Source Data Figure 2	rows	1048576	14	ok	1048576	1048576	14	11	1000	1	0	to classify
+PMC12368121	41467_2025_63134_MOESM7_ESM.xlsx	Fig. 6d	rows	1048576	21	ok	1048576	1048576	21	21	1000	10	0	to classify
+PMC12373254	pone.0329760.s001.xlsx	A1	window-columns	120	16383	ok	118	120	10	10	0	0	0	
+PMC12373254	pone.0329760.s001.xlsx	A2	window-columns	113	16383	ok	111	113	10	10	0	0	0	
+PMC12373254	pone.0329760.s001.xlsx	A3	window-columns	122	16383	ok	120	122	10	10	0	0	0	
+PMC12373254	pone.0329760.s001.xlsx	A4	window-columns	111	16383	ok	109	111	10	10	0	0	0	
+PMC12373254	pone.0329760.s001.xlsx	A5	window-columns	136	16383	ok	134	136	10	10	0	0	0	
+PMC12373254	pone.0329760.s001.xlsx	A6	window-columns	138	16383	ok	136	138	10	10	0	0	0	
+PMC12373254	pone.0329760.s001.xlsx	B1	window-columns	104	16383	ok	102	104	10	10	0	0	0	
+PMC12373254	pone.0329760.s001.xlsx	B2	window-columns	91	16383	ok	89	91	10	10	0	0	0	
+PMC12373254	pone.0329760.s001.xlsx	B3	window-columns	114	16383	ok	112	114	10	10	0	0	0	
+PMC12373254	pone.0329760.s001.xlsx	B4	window-columns	110	16383	ok	108	110	10	10	0	0	0	
+PMC12373254	pone.0329760.s001.xlsx	B5	window-columns	118	16383	ok	116	118	10	10	0	0	0	
+PMC12373254	pone.0329760.s001.xlsx	B6	window-columns	117	16383	ok	115	117	10	10	0	0	0	
+PMC12373254	pone.0329760.s001.xlsx	C1	window-columns	113	16383	ok	111	113	10	10	0	0	0	
+PMC12373254	pone.0329760.s001.xlsx	C2	window-columns	110	16383	ok	108	110	10	10	0	0	0	
+PMC12373254	pone.0329760.s001.xlsx	C3	window-columns	122	16383	ok	120	122	10	10	0	0	0	
+PMC12373254	pone.0329760.s001.xlsx	C4	window-columns	130	16383	ok	128	130	10	10	0	0	0	
+PMC12373254	pone.0329760.s001.xlsx	C5	window-columns	129	16383	ok	127	129	10	10	0	0	0	
+PMC12373254	pone.0329760.s001.xlsx	C6	window-columns	138	16383	ok	136	138	10	10	0	0	0	
+PMC12373912	41419_2025_7963_MOESM6_ESM.xlsx	NoStats	window-columns	99	16373	ok	98	99	8	7	0	0	0	
+PMC12377564	pone.0330556.s001.xlsx	Dry Superpremium Light	window-columns	24	16380	ok	23	23	16380	7	0	0	0	
+PMC12378709	Table_4.XLSX	Phosphorus	window-rows	1048575	2	ok	68	68	2	2	0	0	0	
+PMC12378709	Table_4.XLSX	Potassium	window-rows	1048575	2	ok	68	68	2	2	0	0	0	
+PMC12394436	41467_2025_63313_MOESM5_ESM.xlsx	Fig. S20	rows	1048576	10	ok	1048576	1048576	10	10	1000	3	0	to classify
+PMC12394436	41467_2025_63313_MOESM5_ESM.xlsx	Fig. S24	rows	1048576	8	ok	1048576	1048576	8	8	1000	3	0	to classify
+PMC12396646	pone.0330637.s001.xlsx	Data	window-rows	1048544	39	ok	14893	14893	39	39	0	0	0	
+PMC12398606	42003_2025_8775_MOESM3_ESM.xlsx	Figure 4	window-rows	1048573	13	ok	23	26	6	6	0	0	0	
+PMC12402274	43856_2025_1112_MOESM11_ESM.xlsx	FigS8	window-rows	1048575	6	ok	194	194	6	6	0	0	0	
+PMC12402274	43856_2025_1112_MOESM12_ESM.xlsx	Fig6d	window-rows	1048575	9	ok	2370	2370	9	9	0	0	0	
+PMC12415419	PCE-48-7107-s004.xlsx	B	window-columns	40	16381	ok	35	38	14	14	0	0	0	
+PMC12432038	277_2025_6453_MOESM2_ESM.xlsx	Table S10	window-rows	1048575	5	ok	272	272	5	5	0	0	0	
+PMC12446992	DataSheet2.xlsx	Additional File S2	rows	1048576	4	ok	1048576	1048576	4	4	1000	1	0	to classify
+PMC12501371	41398_2025_3562_MOESM3_ESM.xlsx	Aligned aliases	window-rows	1048575	4	ok	1045464	1048575	4	4	999	0	0	
+PMC12504893	medinform_v13i1e73495_app1.xlsx	Groupings and Exclusions	window-columns	307	16383	ok	270	303	8	6	0	0	0	
+PMC12528544	EVA-18-e70163-s002.xlsx	TableS1_CompPhylo	window-rows	1048529	13	ok	909	1048529	13	13	1	0	0	
+PMC12545759	mmc2.xlsx	Supplemental Table 7	window-columns	28	16383	ok	27	28	3	3	0	0	0	
+PMC12547926	mmc3.xlsx	S.Table 11	window-rows	1048572	20	ok	22	22	15	15	0	0	0	
+PMC12548136	12870_2025_7527_MOESM2_ESM.xlsx	Table S8	window-columns	53	16378	ok	52	52	4	4	0	0	0	
+PMC12552899	ALZ-21-e70814-s003.xlsx	First screening	window-columns	186	16373	ok	185	186	20	20	0	0	0	
+PMC12578634	41564_2025_2148_MOESM4_ESM.xlsx	Supplementary Table S10a	columns	17	16384	ok	17	17	16384	16384	0	0	1	to classify
+PMC12589105	41586_2025_9503_MOESM16_ESM.xlsx	ExtDataFig2a	window-columns	75	16381	ok	69	75	3	3	0	0	0	
+PMC12589105	41586_2025_9503_MOESM20_ESM.xlsx	ExtFig9a	window-columns	43	16381	ok	38	42	3	3	0	0	0	
+PMC12612108	41467_2025_64894_MOESM6_ESM.xlsx	unseen environment	rows	1048576	2	ok	1048576	1048576	2	2	1000	2	0	to classify
+PMC12618699	41467_2025_66170_MOESM3_ESM.xlsx	Oligo sequence	columns	468	16384	ok	468	468	16384	16268	0	0	8	to classify
+PMC12631621	Table_1.xlsx	Before Imputation 	window-columns	289	16381	ok	289	289	31	31	0	0	0	
+PMC12631621	Table_1.xlsx	data	window-columns	577	16381	ok	577	577	31	31	0	0	0	
+PMC12634281	mmc2.xlsx	Table S26	window-columns	58	16382	ok	31	31	6	6	0	0	0	
+PMC12634442	41375_2025_2774_MOESM2_ESM.xlsx	S1 - Cohort, patients	window-rows	1048575	16	ok	160	160	16	16	0	0	0	
+PMC12634442	41375_2025_2774_MOESM2_ESM.xlsx	S3 - SNVs, small INDELS	window-columns	367	16336	ok	366	367	13	13	0	0	0	
+PMC12638248	41929_2025_1436_MOESM5_ESM.xlsx	Supplementary Fig.5a	rows	1048576	4	ok	1048576	1048576	4	2	1000	2	0	to classify
+PMC12644875	42003_2025_9033_MOESM2_ESM.xlsx	Fig. 7 Luminex (AF)	window-columns	19	16358	ok	18	19	16358	16358	0	0	0	
+PMC12686410	41598_2025_27368_MOESM4_ESM.xlsx	Supplementary Table S2	window-rows	1048561	10	ok	2477	2477	4	4	0	0	0	
+PMC12686410	41598_2025_27368_MOESM4_ESM.xlsx	Supplementary Table S3	window-rows	1048561	10	ok	753	753	4	4	0	0	0	
+PMC12686569	MPP-26-e70186-s005.xlsx	Table S3	window-rows	1048561	9	ok	48	49	4	4	0	0	0	
+PMC12686622	mmc1.xlsx	Table S1	window-columns	444	16381	ok	82	82	4	4	0	0	0	
+PMC12704753	pnas.2518507122.sd02.xlsx	Diff only in cKO - Volcano	rows	1048576	7	ok	1048576	1048576	7	5	1000	1	0	to classify
+PMC12704753	pnas.2518507122.sd03.xlsx	ER NEARBY gene binding peaks	window-rows	1048514	16	ok	1048403	1048514	9	9	938	0	0	
+PMC12704753	pnas.2518507122.sd03.xlsx	SMAD4 NEARBY gene binding peaks	window-rows	1048566	13	ok	1048566	1048566	13	13	990	0	0	
+PMC12709904	mmc11.xlsx	Supplemental Table S10_Correlat	rows	1048576	5	ok	1048576	1048576	5	5	1000	5	0	to classify
+PMC12709904	mmc7.xlsx	Pearson	window-rows	1048555	57	ok	22	22	57	57	0	0	0	
+PMC12715192	42003_2025_9276_MOESM3_ESM.xlsx	djr_prophage_segments	window-columns	12447	16383	ok	12447	12447	16	16	0	0	0	
+PMC12715192	42003_2025_9276_MOESM3_ESM.xlsx	inovirus_prophage_segments	window-columns	26665	16376	ok	26665	26665	16	16	0	0	0	
+PMC12715192	42003_2025_9276_MOESM5_ESM.xlsx	CTX–I_pHVRs	window-rows	1048555	12	ok	1066	1066	10	10	0	0	0	
+PMC12715192	42003_2025_9276_MOESM5_ESM.xlsx	DJR_phage_pHVRs	window-rows	1048570	12	ok	575	575	10	10	0	0	0	
+PMC12722440	10753_2025_2305_MOESM2_ESM.xlsx	Supplementary Table 4	window-columns	12	16381	ok	8	8	9	9	0	0	0	
+PMC12756381	Table5.xlsx	Sheet1	window-rows	1048575	3	ok	1669	1669	3	3	0	0	0	
+PMC12756850	ac5c05220_si_003.xlsx	Secretome	window-columns	84	16382	ok	72	84	8	8	0	0	0	
+PMC12765898	41422_2025_1206_MOESM11_ESM.xlsx	Sheet1	window-rows	1048552	6	ok	176	176	6	6	0	0	0	
+PMC12781259	13075_2025_3707_MOESM3_ESM.xlsx	Table S2	window-columns	64844	16383	ok	64844	64844	31	28	0	0	0	
+PMC12801802	12913_2025_13888_MOESM1_ESM.xlsx	Deployment	window-columns	12	16383	ok	6	11	15	15	0	0	0	
+PMC12801802	12913_2025_13888_MOESM1_ESM.xlsx	Matrix Design	window-columns	44	16383	ok	0	0	0	0	0	0	0	
+PMC12802560	OMCL-2026-9967028-s001.xlsx	syrcle	window-columns	91	16380	ok	58	59	13	13	0	0	0	
+PMC12813672	joces-138-264444-TableS2.xlsx	T12_GO_down	rows	1048576	12	ok	1048576	1048576	12	12	1000	1	0	to classify
+PMC12813672	joces-138-264444-TableS2.xlsx	T12_GO_up	rows	1048576	12	ok	1048576	1048576	12	12	1000	1	0	to classify
+PMC12856230	BRB3-16-e71205-s001.xlsx	Data	window-columns	61	16380	ok	60	61	7	7	0	0	0	
+PMC12877158	41467_2025_68131_MOESM6_ESM.xlsx	Supplementary Fig. 20	window-rows	1048571	4	ok	1048571	1048571	4	4	995	0	0	
+PMC12877158	41467_2025_68131_MOESM7_ESM.xlsx	Sheet1	rows	1048576	28	ok	1048576	1048576	28	28	1000	22	0	to classify
+PMC12877234	mmc2.xlsx	S3	window-columns	89	16381	ok	47	47	27	27	0	0	0	
+PMC12878762	ao5c06286_si_001.xlsx	4	window-columns	30	16379	ok	30	30	14	12	0	0	0	
+PMC12886546	mmc2.xlsx	Deworming data_2024 overview	window-rows	1048575	6	ok	121	121	6	6	0	0	0	
+PMC12893602	pone.0340798.s005.csv		rows			ok	135995	271989	3	3	0	0	0	size record only
+PMC12893602	pone.0340798.s006.csv		rows			ok	11964	23927	3	3	0	0	0	size record only
+PMC12903521	12889_2026_26299_MOESM2_ESM.xlsx	AAoun_Supplementary Material 4	window-columns	19	16349	ok	18	19	90	85	0	0	0	
+PMC12903679	12920_2025_2305_MOESM2_ESM.xlsx	Mean_depth	columns	289	16384	ok	289	289	16384	16295	0	0	1	to classify
+PMC12912326	44325_2024_13_MOESM2_ESM.xlsx	Supplementary Data 2	window-columns	97	16381	ok	97	97	12	12	0	0	0	
+PMC12916306	41586_2025_9893_MOESM3_ESM.xlsx	Group1 + 2	window-columns	68	16365	ok	22	47	16365	9	0	0	0	
+PMC12924275	13293_2026_828_MOESM3_ESM.xlsx	details	window-rows	1048559	15	ok	214	214	15	15	0	0	0	
+PMC12952649	pone.0343502.s001.xlsx	Form Responses 1	window-columns	1616	16383	ok	1616	1616	16383	16383	0	0	0	
+PMC12956098	pgen.1011860.s002.xlsx	Figure 9C	rows	1048576	13	ok	40	1048576	13	13	1	2	0	not filled to the limit
+PMC12996463	13619_2026_282_MOESM4_ESM.xlsx	shee1 	window-columns	51	16382	ok	49	50	15	15	0	0	0	
+PMC13009706	TPG2-19-e70221-s007.xlsx	LTR-annotation_final-version	rows	1048576	9	ok	1048576	1048576	9	9	1000	9	0	to classify
+PMC13040777	40246_2026_935_MOESM2_ESM.xlsx	Table 1	window-columns	54	16353	ok	48	54	15	15	0	0	0	
+PMC13041278	12933_2026_3101_MOESM9_ESM.csv		rows			ok	1048576	1048576	19	19	1000	19	0	to classify
+PMC13042138	media-1.xlsx	Supplementary Table 3	columns	42	16384	ok	30	30	16384	16384	0	0	1	to classify
+PMC13043309	41586_2025_10071_MOESM4_ESM.xlsx	Enriched-Phospho(STY)P	columns	7	16384	ok	7	7	16384	16384	0	0	1	to classify
+PMC13043736	41467_2026_69763_MOESM4_ESM.xlsx	figs25	rows	1048576	5	ok	1048576	1048576	5	4	1000	1	0	to classify
+PMC13110157	PBI-24-2876-s001.xlsx	Table S3	window-columns	1809	16379	ok	1805	1809	10	10	0	0	0	
+PMC13135462	41586_2026_10354_MOESM3_ESM.xlsx	EDFs	columns	58	16384	ok	57	58	16384	8	0	0	1	not filled to the limit
+PMC13148994	41586_2026_10157_MOESM5_ESM.xlsx	EDF 2l	rows	1048576	16	ok	26	1048576	8	8	1	1	0	not filled to the limit
+PMC13184332	41467_2026_70847_MOESM5_ESM.xlsx	a. Significant_DEGs	window-rows	1048519	12	ok	73	73	12	12	0	0	0	
+PMC13198564	42995_2025_305_MOESM2_ESM.xlsx	Supplementary Table 2	window-columns	1259	16382	ok	1254	1254	7	7	0	0	0	
+PMC13212896	41467_2026_70492_MOESM4_ESM.xlsx	ND-HFD	window-columns	160	16346	ok	160	160	25	25	0	0	0	
+PMC13219462	44172_2026_653_MOESM8_ESM.xlsx	Figure 5c	rows	1048576	3	ok	1048576	1048576	3	3	1000	3	0	to classify
+PMC13221002	pone.0350046.s002.xlsx	Sheet1	rows	1048576	13	ok	15	1048576	13	13	1	1	0	not filled to the limit
+PMC13221002	pone.0350046.s002.xlsx	Sheet2	rows	1048576	1	ok	1	1048576	1	1	1	1	0	not filled to the limit
+PMC13261675	mmc2.xlsx	Supplemental Table 5 Log2FC ex	window-columns	30	16382	ok	30	30	13	13	0	0	0	
+PMC13279281	41556_2026_1960_MOESM7_ESM.xlsx	4G	window-rows	1048562	11	ok	4	4	11	11	0	0	0	
+PMC13279281	41556_2026_1960_MOESM7_ESM.xlsx	4I	window-rows	1048559	11	ok	3	3	11	11	0	0	0	
+PMC13284368	41598_2026_50036_MOESM1_ESM.xlsx	Information	columns	19	16384	ok	18	19	16384	16383	0	0	1	to classify
+PMC13303191	Table4.xlsx	重新定义诊断	rows	1048576	47	ok	1048576	1048576	34	34	1000	3	0	to classify
+PMC13328643	41467_2026_72320_MOESM3_ESM.csv		rows			ok	1048576	1048576	4	4	1000	4	0	to classify
+PMC13345169	media-9.xlsx	sheet1	window-rows	1048480	13	ok	208	208	13	13	0	0	0	
+PMC13349113	FSN3-14-e72100-s002.xlsx	Hallmark_GSEA	columns	287	16384	ok	286	287	16384	16384	0	0	2	to classify
+PMC13354942	CNS-32-e71014-s002.xlsx	Supplementary B Table 2	window-columns	1534	16380	ok	1534	1534	40	40	0	0	0	
+PMC13357564	41598_2026_51506_MOESM2_ESM.xlsx	Supplementary Table 21	window-columns	63	16383	ok	62	63	12	12	0	0	0	
+PMC13368468	DataSheet1.xlsx	RuvB, polC, EXC43_RS01335	window-rows	1048548	152	ok	160	162	152	152	0	0	0	
+PMC13376429	41467_2026_72973_MOESM4_ESM.xlsx	Figure 3	window-columns	113	16381	ok	97	113	49	49	0	0	0	
+PMC13392392	41467_2026_73768_MOESM4_ESM.xlsx	All - By lay date (2)	window-rows	1048574	16	ok	193	193	16	10	0	0	0	
+PMC13396240	41467_2026_74016_MOESM5_ESM.xlsx	Compare Table without ZIKV 	rows	1048576	50	ok	5702	1048576	50	49	1	1	0	not filled to the limit
+PMC13396449	41467_2026_74035_MOESM10_ESM.xlsx	Fig. S14	rows	1048576	3	ok	1048576	1048576	3	3	1000	2	0	to classify
+PMC13402624	41598_2026_54350_MOESM3_ESM.xlsx	cyp2c9	window-columns	110	16382	ok	110	110	7	7	0	0	0	
+PMC13402624	41598_2026_54350_MOESM3_ESM.xlsx	cyp2d6	window-columns	110	16382	ok	110	110	7	7	0	0	0	
+PMC13402624	41598_2026_54350_MOESM3_ESM.xlsx	cyp4f2	window-columns	110	16382	ok	110	110	6	6	0	0	0	
+PMC13402624	41598_2026_54350_MOESM3_ESM.xlsx	ugt1a1	window-columns	110	16382	ok	110	110	7	7	0	0	0	
+PMC13448494	41467_2026_73463_MOESM4_ESM.xlsx	Supplementary figure 29b	rows	1048576	2	ok	1048576	1048576	2	2	1000	2	0	to classify
+PMC13473538	41467_2026_73278_MOESM6_ESM.xlsx	Figure 7d	window-columns	6	16383	ok	4	6	8	8	0	0	0	
+PMC13473634	41467_2026_76659_MOESM5_ESM.xlsx	Fig. 2a	rows	1048576	24	ok	1048576	1048576	18	14	1000	2	0	to classify
+PMC13473634	41467_2026_76659_MOESM5_ESM.xlsx	Fig. S26	rows	1048576	25	ok	1048576	1048576	15	12	1000	4	0	to classify
+PMC13486688	41467_2026_75396_MOESM5_ESM.xlsx	Fig.6	window-rows	1048574	65	ok	1048574	1048574	65	51	998	0	0	
+PMC13490552	41467_2026_75684_MOESM5_ESM.xlsx	Fig. S11a	columns	84	16384	ok	84	84	16384	16384	0	0	1	to classify
+PMC13490552	41467_2026_75684_MOESM5_ESM.xlsx	Fig. S11b	columns	84	16384	ok	84	84	16384	16384	0	0	1	to classify
+PMC13490552	41467_2026_75684_MOESM5_ESM.xlsx	Fig. S11c	columns	84	16384	ok	84	84	16384	16384	0	0	1	to classify
+PMC13490552	41467_2026_75684_MOESM5_ESM.xlsx	Fig. S11d	columns	84	16384	ok	84	84	16384	16384	0	0	1	to classify
+PMC13490552	41467_2026_75684_MOESM5_ESM.xlsx	Fig. S7 a	columns	84	16384	ok	84	84	16384	16384	0	0	1	to classify
+PMC13490552	41467_2026_75684_MOESM5_ESM.xlsx	Fig. S7 b	columns	84	16384	ok	84	84	16384	16384	0	0	1	to classify
+PMC13490552	41467_2026_75684_MOESM5_ESM.xlsx	Fig. S7c	columns	84	16384	ok	84	84	16384	16384	0	0	1	to classify
+PMC13490552	41467_2026_75684_MOESM5_ESM.xlsx	Fig. S7d	columns	84	16384	ok	84	84	16384	16384	0	0	1	to classify
+PMC13492147	jb.00029-26-s0006.xlsx	Supp Table S5	window-columns	464	16381	ok	464	464	22	22	0	0	0	
+PMC13492628	TPG2-19-e70257-s005.xlsx	Table S8	window-columns	544	16383	ok	544	544	6	6	0	0	0	
+PMC13541722	Table1.xlsx	S6	window-columns	546	16375	ok	545	546	16	16	0	0	0	
+PMC13612219	41375_2026_3064_MOESM2_ESM.xlsx	Primers	window-columns	34	16383	ok	34	34	3	3	0	0	0	
+PMC13612227	41589_2025_2135_MOESM3_ESM.xlsx	NLS_3 repeats	rows	1048576	23	ok	1048576	1048576	7	6	1000	4	0	to classify
+PMC13626959	41586_2026_10922_MOESM6_ESM.xlsx	Fig 1f	rows	1048576	11	ok	1048576	1048576	11	11	1000	11	0	to classify
+PMC13631278	42003_2026_10451_MOESM4_ESM.xlsx	Calc. mNG Averages0111	window-columns	566	16377	ok	200	364	5635	5635	0	0	0	
+PMC13631278	42003_2026_10451_MOESM4_ESM.xlsx	Fig S6_S8_KO Single C0111	window-columns	435	16382	ok	389	401	9666	9665	0	0	0	
+PMC13650980	Table_1.XLSX	Human Clinical MRSA CC5-SDR 	window-rows	1048572	90	ok	115	116	90	90	0	0	0	
+PMC13651104	Table1.xlsx	Table S3	window-columns	5	16381	ok	5	5	7	7	0	0	0	
+PMC13660387	ew6c00580_si_004.xlsx	MBR	window-columns	937	16383	ok	923	937	16383	8194	0	0	0	
+PMC13676981	mmc5.xlsx	Table S4	window-columns	17	16383	ok	17	17	10	10	0	0	0	
+PMC13679124	12962_2026_802_MOESM2_ESM.xlsx	Active	window-columns	45	16382	ok	43	45	25	25	0	0	0	
+PMC13680489	41467_2026_77650_MOESM5_ESM.xlsx	Fig S59	rows	1048576	6	ok	1048576	1048576	6	6	1000	2	0	to classify
+PMC13690245	pone.0360501.s003.xlsx	Dictionary	window-columns	25	16383	ok	22	22	2	2	0	0	0	
+PMC13691100	41467_2026_78036_MOESM7_ESM.xlsx	Fig. SB-E	window-rows	1048541	15	ok	106	106	12	9	0	0	0	
+PMC13717096	mmc1.xlsx	Comuna 3 Ento	columns	1000	16384	ok	149	149	16384	16384	0	0	1	to classify
+PMC13748595	43856_2026_1803_MOESM2_ESM.xlsx	Sheet1	window-rows	1048525	16	ok	228	228	16	15	0	0	0	
+PMC13754096	pone.0362133.s001.xlsx	Sheet1	window-columns	76	16378	ok	62	76	16	16	0	0	0	
+PMC13772676	DataSheet3.xlsx	Supplementary _Tables _S30	window-columns	191	16381	ok	191	191	18	18	0	0	0	
+PMC13772676	DataSheet3.xlsx	Supplementary _Tables _S33	window-columns	353	16381	ok	174	174	18	18	0	0	0	
+PMC13772676	Table1.xlsx	Supplementary _Tables _S30	window-columns	191	16381	ok	191	191	18	18	0	0	0	
+PMC13772676	Table1.xlsx	Supplementary _Tables _S33	window-columns	353	16381	ok	174	174	18	18	0	0	0	
+PMC13796900	41467_2026_79285_MOESM6_ESM.xlsx	Fig. 2C + Fig. 2D +  Fig. S4	rows	1048576	9	ok	1048576	1048576	9	9	1000	9	0	to classify
+PMC13798441	12894_2026_2341_MOESM1_ESM.xlsx	Sayfa1	columns	22	16384	ok	22	22	16384	16384	0	0	1	to classify
+PMC13799230	12870_2026_9796_MOESM2_ESM.xlsx	TabS4	window-columns	1048576	16381	ok	952	952	21	21	0	0	0	
+PMC13811822	41564_2026_2426_MOESM3_ESM.xlsx	Pre-INT Raw PVL (Fig 1b-1c)	window-rows	1048573	90	ok	34	34	36	36	0	0	0	
+PMC13811822	41564_2026_2426_MOESM5_ESM.xlsx	Post-ATI PVL Data (Fig 3a-c)	window-rows	1048492	90	ok	30	30	36	36	0	0	0	
+PMC13814907	41467_2026_79822_MOESM22_ESM.xlsx	Fig. 4f	window-rows	1048501	15	ok	61	61	15	14	0	0	0	
+PMC3418253	pone.0043091.s001.xlsx	Sheet1	window-rows	1048500	10	ok	3551	3551	4	4	0	0	0	
+PMC3760888	pone.0072579.s002.xlsx	Dataset	rows	1048576	28	ok	288	1048576	8	8	1	1	0	not filled to the limit
+PMC3916653	supp_M113.034058_mcp.M113.034058-4.xlsx	Table S4	window-columns	22	16378	ok	22	22	17	17	0	0	0	
+PMC4280105	pbio.1002029.s017.xlsx	Figure 1B	window-columns	236	16382	ok	224	225	30	21	0	0	0	
+PMC4322811	12885_2015_1021_MOESM7_ESM.xlsx	Mutations	window-columns	282	16377	ok	282	282	3	3	0	0	0	
+PMC4501690	pbio.1002210.s024.xlsx	Read %	window-columns	164	16373	ok	15	15	23	21	0	0	0	
+PMC4501690	pbio.1002210.s024.xlsx	Read numbers	window-columns	165	16373	ok	16	16	23	22	0	0	0	
+PMC4762906	tpj20154x3.xlsx	Sheet1	window-rows	1048568	13	ok	116	120	12	12	0	0	0	
+PMC4762906	tpj20154x7.xlsx	Sheet1	window-rows	1048568	13	ok	116	120	12	12	0	0	0	
+PMC4762906	tpj20154x8.xlsx	Sheet1	window-rows	1048566	13	ok	116	120	12	12	0	0	0	
+PMC4762906	tpj20154x9.xlsx	Sheet1	window-rows	1048572	14	ok	116	120	12	12	0	0	0	
+PMC4835091	pone.0153337.s008.xlsx	Gamma	rows	1048576	9	ok	2006	1048576	8	8	1000	2	0	not filled to the limit
+PMC4854468	pone.0154235.s003.xlsx	Sheet2	window-columns	436	16383	ok	436	436	30	30	0	0	0	
+PMC4924284	12864_2016_2833_MOESM4_ESM.xlsx	down	window-rows	1048565	11	ok	356	356	9	9	0	0	0	
+PMC4924284	12864_2016_2833_MOESM4_ESM.xlsx	up	window-rows	1048574	11	ok	94	94	9	9	0	0	0	
+PMC4924284	12864_2016_2833_MOESM6_ESM.xlsx	37 DEG up only  in LC	window-rows	1048570	9	ok	39	39	9	9	0	0	0	
+PMC5021332	pntd.0004994.s001.xlsx	Table 1A. Survival in FBS	window-rows	1048535	13	ok	44	48	12	12	0	0	0	
+PMC5040644	NIHMS814508-supplement-supp_table4.xlsx	Sheet1	window-columns	65	16383	ok	65	65	4	4	0	0	0	
+PMC5056950	251_2016_945_MOESM7_ESM.xlsx	For3Rev1	window-columns	97	16365	ok	97	97	16364	8164	0	0	0	
+PMC5088599	supp_gr.201160.115_Supplemental_Tables_S1-S7.xlsx	S1_Summary of Libraries	window-columns	306	16383	ok	302	306	8	8	0	0	0	
+PMC5089741	pmed.1002160.s005.xlsx	Sheet1	window-columns	280	16382	ok	280	280	42	42	0	0	0	
+PMC5328592	elife-21887-supp2.xlsx	Machine Learning	window-rows	1048562	14	ok	14	1048562	14	14	1	0	0	
+PMC5333951	elife-21083-supp1.xlsx	Quantitative Stats	window-rows	1048574	14	ok	332	332	14	14	0	0	0	
+PMC5361813	13073_2017_412_MOESM1_ESM.xlsx	Sheet1	window-columns	76	16351	ok	76	76	4	4	0	0	0	
+PMC5374041	NIHMS846201-supplement-2.xlsx	Table S12	window-columns	235	16366	ok	154	154	14	14	0	0	0	
+PMC5379071	ncomms14864-s6.xlsx	Column_description_for_S5	columns	38	16384	ok	37	38	16384	16384	0	0	1	to classify
+PMC5437562	12864_2017_3754_MOESM1_ESM.xlsx	Hereford_ADG	window-columns	114	16372	ok	114	114	10	10	0	0	0	
+PMC5446987	Appendix_S1.xlsx	CIPK-studies	window-rows	1048551	148	ok	129	129	144	144	0	0	0	
+PMC5492659	Table_1.xlsx	Table S10	window-columns	65	16375	ok	65	65	3	3	0	0	0	
+PMC5492659	Table_1.xlsx	Table S8	window-columns	101	16380	ok	101	101	2	2	0	0	0	
+PMC5526929	Table1.XLSX	Table S1	window-columns	1002	16383	ok	1001	1002	41	40	0	0	0	
+PMC5583961	12913_2017_2570_MOESM2_ESM.xlsx	model selection	window-columns	44	16375	ok	36	42	5	5	0	0	0	
+PMC5590967	pone.0184470.s013.xlsx	S5 Table	window-columns	111	16368	ok	93	109	122	122	0	0	0	
+PMC5633553	CAM4-6-2321-s005.xlsx	GSE50760	window-columns	1682	16383	ok	1682	1682	11	10	0	0	0	
+PMC5712186	12014_2017_9174_MOESM2_ESM.xlsx	Sheet1	rows	1048576	4	ok	8674	1048576	4	4	1	1	0	not filled to the limit
+PMC5733573	supp_062927.117_Supplemental_Table_2_All_Y2H_Interactions.xlsx	Sheet1	window-rows	1048575	11	ok	1703	1703	9	9	0	0	0	
+PMC5746242	pone.0189857.s006.xlsx	Sheet B	window-rows	1048571	6	ok	81	1048571	4	4	1	0	0	
+PMC5764274	pone.0189827.s012.xlsx	S6	window-columns	27	16354	ok	26	27	16354	35	0	0	0	
+PMC5778074	41467_2017_2380_MOESM8_ESM.xlsx	Suppl Data5	window-columns	8518	16376	ok	8514	8518	30	30	0	0	0	
+PMC5830407	41438_2018_20_MOESM12_ESM.xlsx	AP2_ERF	window-rows	1048575	18	ok	132	140	18	17	0	0	0	
+PMC5830407	41438_2018_20_MOESM13_ESM.xlsx	Sugar-Gal	window-columns	373	16379	ok	340	372	12	11	0	0	0	
+PMC5834199	pntd.0006285.s004.xlsx	Inclusion	window-rows	1048551	14	ok	537	1048551	14	14	1	0	0	
+PMC5853561	erx183_suppl_supplementary_tables_s1_s10.xlsx	Table S4	window-columns	2015	16358	ok	2014	2015	188	188	0	0	0	
+PMC5870212	12864_2018_4602_MOESM5_ESM.xlsx	MU_MSGvsWT_MSG	window-columns	579	16382	ok	579	579	5	5	0	0	0	
+PMC5880896	data_sheet_4.xlsx	liver	window-columns	42	16383	ok	42	42	8	8	0	0	0	
+PMC5928203	Table_2.XLSX	(B) TFBS data	window-columns	400	16382	ok	296	312	9	9	0	0	0	
+PMC5943338	41419_2018_561_MOESM3_ESM.xlsx	iASPP complex	columns	44	16384	ok	43	44	16384	16358	0	0	1	to classify
+PMC5983878	pr8b00108_si_002.xlsx	b. Table Headers	columns	53	16384	ok	53	53	16384	16384	0	0	1	to classify
+PMC5999780	Data_Sheet_1.XLSX	Table S4+S5	columns	25	16384	ok	24	25	16384	8	0	0	1	not filled to the limit
+PMC6011603	12870_2018_1350_MOESM8_ESM.xlsx	S7f 72pairs	window-rows	1048525	20	ok	73	73	20	20	0	0	0	
+PMC6038984	pone.0198698.s008.xlsx	FMC OWERRI	rows	1048576	24	ok	763	1048576	24	24	1	2	0	not filled to the limit
+PMC6090974	13058_2018_1018_MOESM6_ESM.xlsx	Supplementary Table 1-2	window-rows	1048544	18	ok	96	96	6	6	0	0	0	
+PMC6091082	13068_2018_1215_MOESM1_ESM.xlsx	Table S5	window-columns	25	16367	ok	25	25	15	15	0	0	0	
+PMC6091082	13068_2018_1215_MOESM1_ESM.xlsx	Table S6	window-columns	65	16367	ok	53	53	10	10	0	0	0	
+PMC6109063	41467_2018_5683_MOESM8_ESM.xlsx	Interaction proteins	window-columns	437	16380	ok	437	437	3	3	0	0	0	
+PMC6119600	peerj-06-5469-s002.xlsx	Imaging, Fig. 2B	window-columns	52	16383	ok	37	50	11	10	0	0	0	
+PMC6199332	41467_2018_6694_MOESM5_ESM.xlsx	SuppData2	rows	1048576	7	ok	1048576	1048576	7	7	1000	7	0	to classify
+PMC6200251	pone.0206121.s001.xlsx	Sheet1	window-rows	1048502	9	ok	92	92	9	9	0	0	0	
+PMC6238598	LSA-2018-00124_TableS5.xlsx	Sheet1	window-columns	257	16379	ok	257	257	2	2	0	0	0	
+PMC6238974	oncotarget-09-35528-s002.xlsx	Table S1B LUAD diagnostic	window-columns	620	16354	ok	24	613	16354	511	0	0	0	
+PMC6258294	12864_2018_5227_MOESM10_ESM.xlsx	Prediction set	window-rows	1048504	2	ok	170	170	2	2	0	0	0	
+PMC6350333	12864_2019_5435_MOESM1_ESM.xlsx	93-11ck-vs-93-11e.DEP	window-rows	1048541	37	ok	124	124	37	37	0	0	0	
+PMC6387948	Table_1.XLSX	susceptibility genes	window-columns	85	16381	ok	85	85	16	16	0	0	0	
+PMC6418138	41598_2019_40632_MOESM5_ESM.xlsx	PBMC_QuantSheets_proteins	window-columns	661	16354	ok	661	661	18	18	0	0	0	
+PMC6467950	Table_1.XLSX	R.conorii vs Uninfected	window-rows	1048575	6	ok	471	471	6	6	0	0	0	
+PMC6467950	Table_2.XLSX	R. montanensis vs uninfected	window-rows	1048575	6	ok	87	87	6	6	0	0	0	
+PMC6510537	elife-44235-supp1.xlsx	Sheet1	window-columns	162	16382	ok	156	162	16	16	0	0	0	
+PMC6533147	NIHMS1521381-supplement-Supplementary_Table_1.xlsx	Main figures	window-columns	344	16363	ok	238	240	8	8	0	0	0	
+PMC6541637	41467_2019_10010_MOESM5_ESM.xlsx	Fig.2a	rows	1048576	11	ok	95	1048576	11	11	1	1	0	not filled to the limit
+PMC6554672	EMMM-11-e9711-s002.xlsx	Fig 1A 	window-rows	1048573	20	ok	551	552	20	20	0	0	0	
+PMC6585875	SC-010-C9SC01360A-s004.xlsx	A549 Cell Line	window-rows	1048575	21	ok	573	576	15	15	0	0	0	
+PMC6588344	elife-45946-fig9-data1.xlsx	Fig 7	window-columns	56	16380	ok	48	56	8	7	0	0	0	
+PMC6588704	41467_2019_10682_MOESM3_ESM.xlsx	Figure 1c	rows	1048576	3	ok	1048576	1048576	3	3	1000	2	0	to classify
+PMC6597070	pone.0218553.s005.xlsx	PPA (Reliability)	window-columns	31	16314	ok	31	31	104	104	0	0	0	
+PMC6640164	Table_5.XLSX	Tabelle1	window-columns	26544	16383	ok	26539	26544	9	9	0	0	0	
+PMC6658230	mhealth_v7i4e10967_app2.xlsx	Tabelle2	window-columns	963	16356	ok	962	962	16356	4	0	0	0	
+PMC6660535	12284_2019_311_MOESM1_ESM.xlsx	Supplementary File 1	window-rows	1048537	9	ok	943	944	9	9	0	0	0	
+PMC6671963	41598_2019_47637_MOESM1_ESM.xlsx	Genus	columns	977	16384	ok	977	977	16384	16384	0	0	1	to classify
+PMC6720383	12863_2019_772_MOESM1_ESM.xlsx	Sheet1	window-columns	57	16383	ok	57	57	3	3	0	0	0	
+PMC6737019	PBI-17-1954-s002.xlsx	Table S1	window-columns	424	16378	ok	422	424	15	15	0	0	0	
+PMC6748166	Table_3.XLSX	Sheet1	columns	1503	16384	ok	1503	1503	16384	16383	0	0	1	to classify
+PMC6748166	Table_4.XLSX	Sheet1	columns	1068	16384	ok	1068	1068	16384	16384	0	0	1	to classify
+PMC6748166	Table_5.XLSX	Sheet1	window-columns	1068	16318	ok	1068	1068	16318	16318	0	0	0	
+PMC6748166	Table_6.XLSX	Sheet1	window-columns	1068	16324	ok	1068	1068	16324	16324	0	0	0	
+PMC6748166	Table_7.XLSX	Sheet1	window-columns	1068	16322	ok	1068	1068	16322	16322	0	0	0	
+PMC6753138	41467_2019_12131_MOESM11_ESM.xlsx	Sheet1	window-columns	68	16381	ok	68	68	6	6	0	0	0	
+PMC6764689	pone.0222854.s004.xlsx	deg24hall	window-columns	34699	16342	ok	4802	34699	16342	7	0	0	0	
+PMC6764689	pone.0222854.s005.xlsx	deg24hall	window-columns	33664	16340	ok	3767	33664	16340	5	0	0	0	
+PMC6765407	NIHMS1536533-supplement-4.xlsx	Sheet1	rows	1048576	4	ok	1048576	1048576	4	4	1000	4	0	to classify
+PMC6765407	NIHMS1536533-supplement-6.xlsx	Suptable11	rows	1048576	6	ok	1048576	1048576	6	6	1000	6	0	to classify
+PMC6788685	pmed.1002931.s009.xlsx	Supplementary Table 6.	window-rows	1048575	8	ok	1275	1277	7	7	0	0	0	
+PMC6831746	Table_2.xlsx	HAUvsIE DAP localisation	window-rows	1048534	43	ok	39	39	42	42	0	0	0	
+PMC6856076	Table_1.xlsx	Table S4	window-columns	76	16382	ok	76	76	3	3	0	0	0	
+PMC6875390	peerj-07-8090-s001.xlsx	Sheet1	window-columns	526	16368	ok	461	461	39	39	0	0	0	
+PMC6879126	pone.0225307.s001.xlsx	AP Data	window-rows	1048574	8	ok	1456	1462	8	8	0	0	0	
+PMC6879126	pone.0225307.s002.xlsx	Sheet1	window-rows	1048551	6	ok	1462	1462	6	6	0	0	0	
+PMC6938364	pone.0226684.s004.xlsx	ENCODE_COR_INCOR	window-columns	42	16383	ok	41	42	10	10	0	0	0	
+PMC6950803	12864_2019_6442_MOESM2_ESM.xlsx	raw data	window-rows	1048575	26	ok	87	87	26	26	0	0	0	
+PMC6962202	41522_2019_112_MOESM2_ESM.xlsx	Expanded Leyend	window-columns	70	16383	ok	49	49	16383	16355	0	0	0	
+PMC6981137	41467_2019_14039_MOESM7_ESM.xlsx	Figu. 6 Immunostaining	window-columns	95	16366	ok	74	76	12	12	0	0	0	
+PMC6995271	peerj-08-8258-s008.xlsx	DT	window-columns	76	16373	ok	74	74	3	3	0	0	0	
+PMC7004909	PBI-18-707-s018.xlsx	Table S13	window-columns	159	16354	ok	159	159	4	4	0	0	0	
+PMC7004909	PBI-18-707-s019.xlsx	Table S14	window-columns	159	16353	ok	159	159	4	4	0	0	0	
+PMC7013043	Table_8.xlsx	sheet 4	window-columns	12053	16383	ok	12053	12053	27	27	0	0	0	
+PMC7013043	Table_9.xlsx	Sheet3	window-columns	39	16383	ok	38	38	28	28	0	0	0	
+PMC7026138	41598_2020_59516_MOESM3_ESM.xlsx	S2D - 2 fold diff	columns	10671	16384	ok	10671	10671	16384	16384	0	0	1	to classify
+PMC7061455	NIHMS1541314-supplement-1541314_SourceDataExtFig3.xlsx	Extended_Data_Fig_3c-d	rows	1048576	7	ok	1048576	1048576	7	7	1000	7	0	to classify
+PMC7162483	pone.0231461.s002.xlsx	PATIENT 40	window-rows	1048540	12	ok	4	5	11	10	0	0	0	
+PMC7162483	pone.0231461.s003.xlsx	Sheet1	window-rows	1048567	12	ok	27	27	12	10	0	0	0	
+PMC7181842	41467_2020_15716_MOESM5_ESM.xlsx	Exclusively Enriched DS D2R	rows	1048576	7	ok	1046529	1048576	5	5	999	5	0	to classify
+PMC7192461	pone.0232046.s007.xlsx	Sheet1	rows	1048576	32	ok	16	1048576	32	11	1	1	0	not filled to the limit
+PMC7202060	EMBR-21-e49248-s006.xlsx	Description	window-rows	1048573	8	ok	60	61	8	7	0	0	0	
+PMC7222471	12967_2020_2360_MOESM3_ESM.xlsx	sheet 1	window-columns	540	16328	ok	415	415	10	10	0	0	0	
+PMC7235421	Data_Sheet_1.xlsx	Table S7	window-columns	44	16383	ok	43	44	7	7	0	0	0	
+PMC7248171	Table_3.XLSX	Sheet1	window-columns	2815	16378	ok	2812	2812	18	18	0	0	0	
+PMC7272582	Table_1.XLSX	Sheet1	window-columns	500	16379	ok	470	496	8	8	0	0	0	
+PMC7272582	Table_2.XLSX	Sheet1	window-columns	70	16383	ok	46	61	8	8	0	0	0	
+PMC7334024	elife-57028-table2-data1.xlsx	energy and water balance	columns	31	16384	ok	22	26	16384	8	0	0	1	not filled to the limit
+PMC7334024	elife-57028-table3-data1.xlsx	T1 energy and water balance	window-columns	35	16383	ok	25	35	16383	7	0	0	0	
+PMC7343390	elife-55279-supp2.xlsx	Sheet1	window-columns	101	16306	ok	101	101	8	8	0	0	0	
+PMC7343390	elife-55279-supp3.xlsx	Sheet1	window-columns	101	16306	ok	55	55	8	8	0	0	0	
+PMC7360023	pbio.3000410.s003.xlsx	4. Feedback Round 1	window-columns	184	16383	ok	161	184	4	3	0	0	0	
+PMC7378163	41598_2020_69258_MOESM1_ESM.xlsx	Historic loss &2100 Predictions	window-rows	1048573	19	ok	21	28	15	15	0	0	0	
+PMC7392268	pone.0236829.s007.xlsx	Table S1	window-rows	1048544	19	ok	91	91	19	19	0	0	0	
+PMC7392268	pone.0236829.s008.xlsx	Table S2	window-rows	1048490	19	ok	37	37	19	19	0	0	0	
+PMC7392268	pone.0236829.s009.xlsx	Table S3	window-rows	1048515	6	ok	62	62	6	6	0	0	0	
+PMC7402584	12920_2018_437_MOESM1_ESM.xlsx	Table S7	columns	39	16384	ok	39	39	16384	16384	0	0	1	to classify
+PMC7462313	pone.0238374.s001.xlsx	Controlled Studies	columns	23	16384	ok	22	23	16384	16384	0	0	1	to classify
+PMC7462313	pone.0238374.s001.xlsx	Pre-Post Tests	window-columns	21	16381	ok	20	21	16381	16381	0	0	0	
+PMC7463018	41467_2020_17801_MOESM7_ESM.xlsx	4.2 Y EXAFS KRRreal Standards	window-rows	1048574	37	ok	335	338	35	33	0	0	0	
+PMC7477550	41467_2020_18200_MOESM3_ESM.xlsx	Figure 1c	window-columns	54	16382	ok	53	54	12	11	0	0	0	
+PMC7492812	mmc1.xlsx	List	window-columns	74	16382	ok	70	74	16382	16285	0	0	0	
+PMC7519138	41467_2020_18661_MOESM4_ESM.xlsx	datasetlist	window-rows	1048543	9	ok	26	26	9	9	0	0	0	
+PMC7526925	pone.0239402.s001.xlsx	Coding guidelines	window-columns	85	16379	ok	79	85	24	10	0	0	0	
+PMC7560736	41598_2020_74049_MOESM8_ESM.xlsx	Up in Rhizomes	window-columns	238	16368	ok	236	238	27	27	0	0	0	
+PMC7569777	plants-09-01181-s001.xlsx	Table S1	window-columns	170	16342	ok	121	121	19	19	0	0	0	
+PMC7577445	pone.0239326.s001.xlsx	updatedsfacilitycoordinatenew3	rows	1048576	27	ok	1048445	1048576	27	27	1000	1	0	to classify
+PMC7580914	pone.0240605.s003.xlsx	Duration	window-columns	226	16353	ok	226	226	16353	37	0	0	0	
+PMC7580914	pone.0240605.s003.xlsx	Frequency	window-columns	226	16353	ok	226	226	16353	38	0	0	0	
+PMC7595161	41467_2020_19229_MOESM3_ESM.xlsx	Fig. 1e	window-columns	6	16383	ok	6	6	9	8	0	0	0	
+PMC7604621	EMBJ-39-e106003-s006.xlsx	Sheet1	window-columns	51	16379	ok	50	51	41	28	0	0	0	
+PMC7610790	EMS117985-supplement-Table_S5.xlsx	Supplementary Table 5	window-rows	1048574	5	ok	162	164	5	4	0	0	0	
+PMC7667684	thnov10p11892s1.xlsx	Table S5	window-columns	892	16381	ok	891	892	148	148	0	0	0	
+PMC7685450	pbio.3000917.s022.xlsx	AlignmentTimes	window-columns	31	16383	ok	31	31	2	2	0	0	0	
+PMC7695718	41467_2020_19821_MOESM3_ESM.xlsx	Fig3a and Supp Fig4	window-columns	816	16383	ok	751	779	67	67	0	0	0	
+PMC7744095	elife-61920-fig3-data1.xlsx	Sheet1	window-columns	41319	16339	ok	41319	41319	29	27	0	0	0	
+PMC7744636	Table_3.XLSX	Sheet2	window-columns	59	16383	ok	59	59	3	3	0	0	0	
+PMC7746169	pone.0243488.s004.xlsx	Mindfulness Group	window-columns	1253	16333	ok	120	122	16333	11	0	0	0	
+PMC7796664	peerj-09-10572-s004.xlsx	Sheet1	rows	1048576	31	ok	90	1048576	31	31	1	1	0	not filled to the limit
+PMC7808137	ao0c05408_si_002.xlsx	Table S3	window-rows	1048575	11	ok	5530	5530	11	11	0	0	0	
+PMC7814062	41467_2020_20684_MOESM3_ESM.xlsx	Supplementary Figure 16.	window-columns	3607	16379	ok	3604	3607	21	14	0	0	0	
+PMC7814062	41467_2020_20684_MOESM3_ESM.xlsx	Supplementary Figure 18.	window-columns	5417	16372	ok	5414	5417	18	12	0	0	0	
+PMC7814062	41467_2020_20684_MOESM3_ESM.xlsx	Supplementary Figure 19.	window-columns	3607	16358	ok	3604	3607	18	12	0	0	0	
+PMC7814062	41467_2020_20684_MOESM3_ESM.xlsx	Supplementary Figure 20.	window-columns	3607	16360	ok	3604	3607	21	14	0	0	0	
+PMC7844295	41598_2021_82016_MOESM1_ESM.xlsx	Carbohydrate metabolism	window-columns	122	16382	ok	112	121	11	11	0	0	0	
+PMC7872254	ppat.1009254.s025.xlsx	Y C6	window-columns	74	16355	ok	74	74	10	10	0	0	0	
+PMC7925997	Table_2.XLSX	Dataset LIST	window-columns	29	16375	ok	23	25	9	9	0	0	0	
+PMC7940635	41467_2021_21765_MOESM8_ESM.xlsx	Supplementary Fig. 5b	rows	1048576	9	ok	1048576	1048576	9	9	1000	9	0	to classify
+PMC7952507	12896_2021_680_MOESM5_ESM.xlsx	PPI_module_6	window-rows	1048575	3	ok	17	17	3	3	0	0	0	
+PMC7987145	pone.0248957.s004.xlsx	 no fibrosis 45cases	window-columns	46	16379	ok	46	46	38	38	0	0	0	
+PMC7987145	pone.0248957.s004.xlsx	pulmonary fibrosis 239 cases	window-columns	241	16379	ok	240	240	37	37	0	0	0	
+PMC7997662	elife-63886-supp3.xlsx	Sheet1	window-rows	1048575	4	ok	1070	1070	4	4	0	0	0	
+PMC8007473	41564_2020_861_MOESM12_ESM.xlsx	1_Pellets_PS_Consortia_G10	window-columns	656	16382	ok	654	656	24	24	0	0	0	
+PMC8007473	41564_2020_861_MOESM16_ESM.xlsx	JGI_Project_IDs	columns	58	16384	ok	56	58	16384	16384	0	0	1	to classify
+PMC8028124	12864_2021_7547_MOESM5_ESM.xlsx	Venn Results	columns	10123	16384	ok	10123	10123	16384	11	0	0	1	not filled to the limit
+PMC8028124	12864_2021_7547_MOESM6_ESM.xlsx	Venn Results	columns	6026	16384	ok	6026	6026	16384	4	0	0	1	not filled to the limit
+PMC8048545	NPH-230-1142-s002.xlsx	S6	window-rows	1048550	11	ok	34	34	11	11	0	0	0	
+PMC8062137	elife-63713-supp5.xlsx	supplementary file 5	window-rows	1048573	6	ok	87	88	6	6	0	0	0	
+PMC8106910	peerj-09-11345-s004.xlsx	Sheet2	window-columns	92	16355	ok	92	92	10	6	0	0	0	
+PMC8208692	mgen-7-477-s001.xlsx	Table S1	window-columns	698	16379	ok	677	678	14	13	0	0	0	
+PMC8282010	pone.0254711.s007.xlsx	Sheet1	window-columns	23	16377	ok	23	23	14	14	0	0	0	
+PMC8321402	pgen.1009682.s012.xlsx	Sheet1	window-rows	1048575	61	ok	18	18	61	61	0	0	0	
+PMC8346474	41467_2021_24776_MOESM8_ESM.xlsx	Figure 7 Area_summary	columns	13	16384	ok	13	13	16384	16384	0	0	1	to classify
+PMC8349172	peerj-09-11838-s001.xlsx	Table S1	window-columns	885	16346	ok	883	883	14	14	0	0	0	
+PMC8357631	41586_2021_3781_MOESM6_ESM.xlsx	GOBP downregulated Ub-peptides	window-columns	414	16383	ok	412	412	7	7	0	0	0	
+PMC8358113	Data_Sheet_2.XLSX	B	columns	168	16384	ok	158	168	16384	16328	0	0	1	to classify
+PMC8359335	JVP-44-423-s006.xlsx	BFS_All	window-rows	1048566	43	ok	132	146	43	38	0	0	0	
+PMC8360512	pone.0255165.s008.xlsx	S1_Table	window-columns	48	16375	ok	46	48	11	10	0	0	0	
+PMC8369265	Table_10.XLSX	GO  enrichment	window-columns	474	16381	ok	474	474	7	7	0	0	0	
+PMC8385107	41467_2021_25354_MOESM11_ESM.xlsx	Fig5	window-columns	76	16376	ok	31	39	27	27	0	0	0	
+PMC8429844	Data_Sheet_1.xlsx	TableS2.TissueEnrichment	columns	163	16384	ok	163	163	16384	16384	0	0	1	to classify
+PMC8440578	41467_2021_25250_MOESM10_ESM.xlsx	Fig. 4	window-columns	110	16366	ok	75	80	30	29	0	0	0	
+PMC8445014	41416_2021_1541_MOESM1_ESM.xlsx	Lung cumulative	window-columns	89	16367	ok	47	53	4	4	0	0	0	
+PMC8494108	Table_5.XLSX	Sheet1	window-columns	34	16382	ok	33	34	4	4	0	0	0	
+PMC8535380	pmed.1003822.s002.xlsx	Interventions	window-rows	1048566	16384	ok	76	76	17	17	0	0	0	
+PMC8553175	pgen.1009792.s008.xlsx	TPM values of X linked genes	window-columns	60	16373	ok	58	60	22	22	0	0	0	
+PMC8556341	41598_2021_706_MOESM3_ESM.xlsx	Table S2A	window-columns	48	16383	ok	48	48	5	5	0	0	0	
+PMC8556341	41598_2021_706_MOESM3_ESM.xlsx	Table S2D	window-columns	439	16383	ok	101	101	5	5	0	0	0	
+PMC8573921	12957_2021_2416_MOESM1_ESM.xlsx	1transperitoneal 	window-rows	1048555	15	ok	25	81	15	15	0	0	0	
+PMC8580507	Table_1.xlsx	Sheet1	window-columns	126	16360	ok	126	126	30	30	0	0	0	
+PMC8581230	Table_1.XLSX	TableS6	window-columns	80	16383	ok	80	80	5	5	0	0	0	
+PMC8597110	PPL-173-920-s002.xlsx	miRNA-Seq data	columns	157	16384	ok	130	130	16384	18	0	0	1	not filled to the limit
+PMC8598071	pone.0259883.s003.xlsx	Sheet1	window-columns	101	16366	ok	101	101	16366	16366	0	0	0	
+PMC8656685	Table_1.XLSX	GPS	rows	1048576	19	ok	72	1048576	19	18	1	1	0	not filled to the limit
+PMC8710833	PBI-20-211-s002.xlsx	Dataset S26	window-rows	1048512	12	ok	81	81	9	9	0	0	0	
+PMC8742419	12935_2021_2368_MOESM4_ESM.xlsx	详细信息	window-columns	96	16372	ok	74	74	39	38	0	0	0	
+PMC8743013	MPP-23-159-s008.xlsx	TS3-1, Transport 	window-columns	57	16383	ok	56	57	9	9	0	0	0	
+PMC8764290	Table3.XLSX	Sheet1	window-columns	10	16383	ok	7	7	3	3	0	0	0	
+PMC8776956	42003_2022_3003_MOESM6_ESM.xlsx	SuppData4	window-rows	1048575	7	ok	513	513	6	6	0	0	0	
+PMC8782335	pone.0259958.s001.csv		rows			ok	1048576	1048576	30	30	1000	30	0	to classify
+PMC8782335	pone.0259958.s002.csv		rows			ok	1048576	1048576	30	30	1000	30	0	to classify
+PMC8850420	41398_2022_1831_MOESM2_ESM.xlsx	ST 4 BMI PGS linear severity	window-columns	125	16376	ok	73	73	16376	1046	0	0	0	
+PMC8850420	41398_2022_1831_MOESM2_ESM.xlsx	ST 5 AN PGS logistic SEED	window-columns	62	16381	ok	62	62	16366	1044	0	0	0	
+PMC8850420	41398_2022_1831_MOESM2_ESM.xlsx	ST 7 SCZ PGS logistic SEED	window-columns	64	16381	ok	62	62	16366	1044	0	0	0	
+PMC8850420	41398_2022_1831_MOESM2_ESM.xlsx	ST 8 BMI PGS logistic SEED	window-columns	62	16381	ok	62	62	16366	1044	0	0	0	
+PMC8861177	Table_1.XLSX	Sheet1	window-columns	243	16329	ok	242	242	29	29	0	0	0	
+PMC8884505	pone.0264528.s003.xlsx	Sample60	columns	42	16384	ok	42	42	16384	16384	0	0	1	to classify
+PMC8926401	elife-75658-supp2.xlsx	qPCR primers	window-columns	149	16383	ok	149	149	3	3	0	0	0	
+PMC8926401	elife-75658-supp5.xlsx	qPCR primers	window-columns	147	16383	ok	67	67	5	4	0	0	0	
+PMC8928439	Table_1.XLSX	Table S9	window-columns	31	16359	ok	30	31	11	11	0	0	0	
+PMC8982382	erac001_suppl_supplementary_table_s5.xlsx	Jun-Sep	window-rows	1048573	20	ok	179	186	13	13	0	0	0	
+PMC9007320	Table_1.XLSX	Sequence Data	window-columns	1434	16382	ok	1254	1434	81	81	0	0	0	
+PMC9043569	mmc9.xlsx	Drugs by Target	columns	501	16384	ok	166	166	16384	16384	0	0	166	to classify
+PMC9043857	Table_1.XLSX	S9 down biological process 	window-columns	45	16374	ok	44	44	11	11	0	0	0	
+PMC9060526	pnas.2121822119.sd04.xlsx	Sheet1	columns	762	16384	ok	762	762	16384	16384	0	0	1	to classify
+PMC9067404	supp_gad.349319.121_Supplementary_Table3.xlsx	Literature domains	window-columns	168	16383	ok	168	168	8	8	0	0	0	
+PMC9088039	40168_2022_1263_MOESM3_ESM.xlsx	Table S7 Degradation pathways 	window-columns	139	16376	ok	121	139	21	21	0	0	0	
+PMC9092267	mmc2.xlsx	Whole transcriptome P<0.05	window-columns	6501	16381	ok	6501	6501	15	15	0	0	0	
+PMC9109409	13059_2022_2676_MOESM4_ESM.xlsx	Nanopore.genomic	rows	1048576	9	ok	1048576	1048576	9	9	1000	8	0	to classify
+PMC9123090	mmc2.xlsx	AHQU cohort	window-columns	98	16382	ok	98	98	20	20	0	0	0	
+PMC9132268	pone.0268657.s013.xlsx	Table_S6	window-columns	70	16382	ok	70	70	8	8	0	0	0	
+PMC9132268	pone.0268657.s018.xlsx	Table_S11	window-columns	8	16382	ok	8	8	7	7	0	0	0	
+PMC9145465	12870_2022_3651_MOESM10_ESM.xlsx	MEgrey60	window-columns	112	16383	ok	112	112	13	13	0	0	0	
+PMC9174102	mmc1.xlsx	Sheet1	window-columns	219	16381	ok	217	219	11	11	0	0	0	
+PMC9202105	12915_2022_1346_MOESM3_ESM.xlsx	Blastocladiomycota	columns	31	16384	ok	31	31	16384	16384	0	0	1	to classify
+PMC9202592	Data_Sheet_2.xlsx	Table S3	window-rows	1048517	18	ok	28	28	16	16	0	0	0	
+PMC9202592	Data_Sheet_2.xlsx	Table S4	window-rows	1048539	16	ok	43	43	15	15	0	0	0	
+PMC9212170	pgen.1009798.s006.xlsx	S1 Fig	window-columns	118	16378	ok	112	112	153	153	0	0	0	
+PMC9234493	Data_Sheet_2.xlsx	Table S5	window-columns	160	16376	ok	160	160	4	4	0	0	0	
+PMC9237092	41467_2022_31466_MOESM3_ESM.xlsx	Figure 2d,e	window-columns	140	16344	ok	136	140	63	43	0	0	0	
+PMC9240286	DataSheet_1.xlsx	Journal 	rows	1048576	5	ok	1038	1048576	5	5	1	1	0	not filled to the limit
+PMC9310788	Data_Sheet_1.xlsx	Table S3	window-columns	512	16383	ok	511	511	13	13	0	0	0	
+PMC9339633	Table_1.XLSX	keywords related to etiology	window-rows	1048571	16	ok	72	1048571	16	16	1	0	0	
+PMC9355227	pone.0271759.s001.xlsx	完成	window-columns	533	16309	ok	533	533	67	67	0	0	0	
+PMC9433092	elife-77825-supp4.xlsx	Sheet2	window-columns	97	16383	ok	66	73	5	5	0	0	0	
+PMC9445988	Table_1.XLSX	all_DEGs	window-columns	57331	16380	ok	57331	57331	6	6	0	0	0	
+PMC9478202	Table_1.xlsx	Sheet1	window-columns	52	16378	ok	33	33	7	7	0	0	0	
+PMC9478202	Table_2.xlsx	Sheet1	window-columns	16	16380	ok	12	13	9	9	0	0	0	
+PMC9489019	ERR-0354-2020.supplementary_tables_and_appendices.xlsx	Table S5	window-columns	897	16383	ok	114	127	9	9	0	0	0	
+PMC9510856	mmc2.xlsx	H3K9me3	window-columns	491	16378	ok	491	491	21	21	0	0	0	
+PMC9534447	pone.0275566.s005.xlsx	Sheet1	window-columns	290	16375	ok	290	290	12	12	0	0	0	
+PMC9537519	42003_2022_3978_MOESM4_ESM.xlsx	Supplementary Data Index	window-columns	17	16383	ok	17	17	2	2	0	0	0	
+PMC9542071	TPJ-111-567-s001.xlsx	peroxisomal PTS proteins	window-columns	9808	16377	ok	9808	9808	13	11	0	0	0	
+PMC9542071	TPJ-111-567-s006.xlsx	Best-match data set of proteins	window-columns	1048576	16375	ok	552	552	10	10	0	0	0	
+PMC9550863	41467_2022_33605_MOESM4_ESM.xlsx	S-Fig. 8b	columns	39	16384	ok	38	39	16384	16	0	0	1	not filled to the limit
+PMC9561606	ccr-22-0568_supplementary_tables_s1-5_suppts1-5.xlsx	T S5_REVEALER AZD6738	window-rows	1048574	56	ok	36	36	56	56	0	0	0	
+PMC9565660	DataSheet_1.xlsx	Summary_table_sheet	window-rows	1048574	2	ok	12	12	2	2	0	0	0	
+PMC9574487	CTM2-12-e1086-s010.xlsx	Table S3	window-rows	1048532	8	ok	46	46	6	6	0	0	0	
+PMC9640557	41467_2022_34284_MOESM4_ESM.xlsx	FRET - hOCT3 3mut	window-rows	1048573	29	ok	50	51	20	17	0	0	0	
+PMC9671439	pone.0277273.s001.xlsx	All DM patients	window-rows	1048574	61	ok	241	241	22	22	0	0	0	
+PMC9671439	pone.0277273.s001.xlsx	DM + normal or increased IgA	window-rows	1048574	37	ok	229	229	22	22	0	0	0	
+PMC9707278	41598_2022_25165_MOESM3_ESM.xlsx	Results of Babesia detection	window-columns	32	16351	ok	32	32	12	12	0	0	0	
+PMC9714821	Table_1.xlsx	 	window-rows	1048575	16384	ok	79	82	2	2	0	0	0	
+PMC9714821	Table_2.xlsx	 	window-rows	1048500	2	ok	1462	1471	1	1	0	0	0	
+PMC9724235	Table_6.xlsx	DOWN RG_RC	window-rows	1048522	5	ok	14	14	5	5	0	0	0	
+PMC9734127	41467_2022_35415_MOESM2_ESM.xlsx	Fig. 2d	rows	1048576	6	ok	1048575	1048576	6	6	1000	2	0	to classify
+PMC9768202	41467_2022_35085_MOESM5_ESM.xlsx	CLIMBER paleoclimate Air T(°C)	window-columns	34	16373	ok	14	15	23	23	0	0	0	
+PMC9813851	Data_Sheet_2.xlsx	Supplementary Table S05.	window-columns	1248	16382	ok	1247	1248	12	12	0	0	0	
+PMC9829901	41467_2022_35584_MOESM4_ESM.xlsx	IRE1a_KOvWT_KOUp	window-rows	1048575	12	ok	1048575	1048575	12	12	999	0	0	
+PMC9868253	Table4.XLSX	Sheet1	rows	1048576	1	ok	427	1048576	1	1	40	1	0	not filled to the limit
+PMC9882055	media-5.xlsx	Table S5A. CRISPR gRNAs	window-rows	1048562	6	ok	18	18	6	6	0	0	0	
+PMC9882055	media-5.xlsx	Table S5B. CRISPRi gRNAs	window-rows	1048562	4	ok	7	7	4	4	0	0	0	
+PMC9884568	ECE3-13-e9759-s002.xlsx	Datafile	window-rows	1048497	15	ok	46	1048497	12	11	1	0	0	
+PMC9886494	DataSheet_1.xlsx	Supplementary Table 1	window-columns	33	16382	ok	28	30	25	20	0	0	0	
+PMC9886494	DataSheet_1.xlsx	Supplementary Table 3	window-columns	30	16382	ok	28	30	7	6	0	0	0	
+PMC9886494	DataSheet_1.xlsx	Supplementary Table 4	window-columns	30	16382	ok	28	30	7	6	0	0	0	
+PMC9888728	ppat.1010842.s008.xlsx	off target eve	window-columns	107	16383	ok	106	107	13	13	0	0	0	
+PMC9894549	pbio.3001978.s008.xlsx	Figure 6M F Function	rows	1048576	10	ok	1048576	1048576	10	2	1000	1	0	to classify
+PMC9894549	pbio.3001978.s008.xlsx	Figure 6P F Function	rows	1048576	9	ok	1048576	1048576	9	2	1000	1	0	to classify
+PMC9894549	pbio.3001978.s008.xlsx	Figure S5E	rows	1048576	9	ok	1048576	1048576	9	2	1000	1	0	to classify
+PMC9894549	pbio.3001978.s008.xlsx	Figure S5F	rows	1048576	10	ok	1048576	1048576	10	2	1000	1	0	to classify
+PMC9908912	41467_2023_36139_MOESM8_ESM.xlsx	Sheet1	window-columns	3348	16383	ok	3347	3348	23	23	0	0	0	
+PMC9926114	mmc6.xlsx	Allele validation (per sample)	window-columns	850	16377	ok	850	850	18	18	0	0	0	
+PMC9939643	Table_1.xlsx	Table S14	window-columns	399	16382	ok	350	399	28	26	0	0	0	
+PMC9948093	DataSheet2.xlsx	Supplementary Table S3	window-columns	11698	16367	ok	11697	11697	14	14	0	0	0	
+PMC9949665	pone.0282098.s010.xlsx	Sheet1	columns	63	16384	ok	60	63	16384	12	0	0	1	not filled to the limit
+PMC9957804	NIHMS1841897-supplement-SM2_tables.xlsx	SuppTable4	window-columns	459	16381	ok	459	459	43	43	0	0	0	
+PMC9974483	41589_2022_1154_MOESM5_ESM.xlsx	Fig.3j	window-rows	1048574	27	ok	5243	5245	12	8	0	0	0	
+PMC9977146	supp_gr.276683.122_Supplemental_Table_S2.xlsx	Sheet 1	columns	51	16384	ok	51	51	16384	16384	0	0	51	to classify
