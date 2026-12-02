@@ -9,6 +9,7 @@ import tempfile
 from urllib.parse import unquote, urlsplit
 
 from analyze import build
+from check_extents import compare
 from common import LOSS, PROV, ROOT, rows
 
 DRAW_SHA = "837ba1adbea5a74e3163a8ab1d85057a932f43448ce02a23478bcf6a00c8c80f"
@@ -89,6 +90,11 @@ def evidence_coverage(articles):
     check({(r["pmcid"],r["file"]) for r in remeasured} == measured_files, "Remeasurement file set")
     check(all(int(r["last_row"]) > 0 and (not r["sheet"] or int(r["last_column"]) > 0) for r in remeasured),
           "Empty measured boundary file")
+    with tempfile.TemporaryDirectory() as work:
+        compare(remeasured, Path(work))
+        for name in ("extent-agreement.tsv","extent-differences.tsv"):
+            check((Path(work) / name).read_bytes() == (ROOT / "analysis" / name).read_bytes(),
+                  "Mismatch in the frozen coordinate comparison: " + name)
     readers = ROOT / "review"
     check(digest(readers / "independent-read.tsv") == "8d958f3173fd462ecac458f1cd2e9db895f3de22a9edad22a1d76fb506c16a52",
           "Frozen additional model verdicts")

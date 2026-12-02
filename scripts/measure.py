@@ -1,6 +1,6 @@
 """Independently measure the boundary worksheets of every primary probable-loss article."""
 import argparse
-from concurrent.futures import ProcessPoolExecutor
+from concurrent.futures import as_completed, ProcessPoolExecutor, ThreadPoolExecutor
 from collections import defaultdict
 import hashlib
 import json
@@ -12,6 +12,7 @@ import tempfile
 import xml.etree.ElementTree as ET
 import zipfile
 from common import boundary_sheets, decisions, LOSS, PROV, ROOT, rows, save
+from fetch_evidence import fetch
 
 
 def measure(job):
@@ -71,12 +72,19 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("cache",type=Path)
     parser.add_argument("--jobs",type=int,default=2)
+    parser.add_argument("--download",action="store_true",help="Fetch the versioned attachments in the frozen manifest")
     args=parser.parse_args()
     loss={p for (p,k),d in decisions().items() if d["first"]==LOSS}
     groups=defaultdict(set)
     for p,k,f,s in boundary_sheets():
         if p in loss: groups[p,f].add((k,s))
     receipts={(r["pmcid"],r["file"]):r for r in rows(PROV/"files.tsv")}
+    if args.download:
+        def retrieve(key):
+            p,f=key
+            fetch(receipts[key]["url"], args.cache/"files"/p/f)
+        with ThreadPoolExecutor(4) as downloads:
+            list(downloads.map(retrieve, sorted(groups)))
     with tempfile.TemporaryDirectory() as tmp:
         exe=Path(tmp)/"xlsx_extent"
         subprocess.run([os.getenv("CC","cc"),"-O2",str(ROOT/"scripts/xlsx_extent.c"),"-lexpat","-o",str(exe)],check=True)
@@ -97,7 +105,6 @@ def main():
                     output.extend(json.loads(receipt.read_text()))
                 else:
                     pending[pool.submit(measure, job)] = receipt
-            from concurrent.futures import as_completed
             for future in as_completed(pending):
                 records = future.result()
                 receipt = pending[future]

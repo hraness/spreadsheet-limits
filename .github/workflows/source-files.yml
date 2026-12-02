@@ -1,0 +1,39 @@
+name: Independent file measurements
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - '.github/workflows/source-files.yml'
+      - 'scripts/measure.py'
+      - 'scripts/xlsx_extent.c'
+      - 'scripts/check_extents.py'
+      - 'scripts/common.py'
+      - 'data/provenance/files.tsv'
+      - 'data/provenance/remeasurements.tsv'
+      - 'data/screen/**'
+permissions:
+  contents: read
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install xlrd==2.0.1
+      - name: Retrieve, hash and independently parse every first-reader case file
+        run: python scripts/measure.py "$RUNNER_TEMP/source-cache" --download --jobs 2
+      - run: python scripts/check_extents.py
+      - name: Publish the machine-readable measurement receipts
+        uses: actions/upload-artifact@v4
+        with:
+          name: worksheet-measurements
+          path: |
+            data/provenance/remeasurements.tsv
+            analysis/extent-agreement.tsv
+            analysis/extent-differences.tsv
+      - name: Compare with the versioned release receipts
+        run: git diff --exit-code -- data/provenance/remeasurements.tsv analysis/extent-agreement.tsv analysis/extent-differences.tsv
+

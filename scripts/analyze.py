@@ -62,7 +62,8 @@ def build(output=ROOT):
     def reader_order(pair):
         return hashlib.sha256(("20261202|"+pair[0]+"|"+pair[1]).encode()).digest()
     save(output/"review/human-worksheet.tsv", (
-        dict(packet=f"R{i:03d}",limit=k,files_and_sheets=json.dumps(packets[p,k],ensure_ascii=False),
+        dict(packet=f"R{i:03d}",limit=k,attachment_manifest=f"https://pmc-oa-opendata.s3.amazonaws.com/metadata/{p}.{art[p]['version']}.json",
+             files_and_sheets=json.dumps(packets[p,k],ensure_ascii=False),
              decision="",record_unit="",evidence="",alternative="")
         for i,(p,k) in enumerate(sorted(packets,key=reader_order),1)))
     save(output/"data/worksheets.tsv",(dict(pmcid=p,check=k,file=f,sheet=s) for p,k,f,s in cells))
