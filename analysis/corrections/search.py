@@ -117,7 +117,7 @@ def main(cache, output):
         if not file.exists():
             data = fetch(url)
             file.write_bytes(data)
-            if "eutils.ncbi.nlm.nih.gov" in url:
+            if query["service"] in ("PubMed", "PMC"):
                 time.sleep(0.38)
         raw = file.read_bytes()
         receipts.append(
