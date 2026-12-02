@@ -1,0 +1,281 @@
+{
+  "retrieved_utc": "2026-12-02T18:05:48+00:00",
+  "searches": [
+    {
+      "query": "dataset licensing attribution AI",
+      "url": "https://api.openalex.org/works?search=dataset+licensing+attribution+AI&filter=from_publication_date%3A2023-01-01%2Cto_publication_date%3A2025-12-31&sort=relevance_score%3Adesc&per_page=8&select=id%2Cdisplay_name%2Cdoi%2Ccited_by_count",
+      "match_count": 45351,
+      "first_eight": [
+        {
+          "id": "https://openalex.org/W4402057292",
+          "display_name": "A large-scale audit of dataset licensing and attribution in AI",
+          "doi": "https://doi.org/10.1038/s42256-024-00878-8",
+          "cited_by_count": 331
+        },
+        {
+          "id": "https://openalex.org/W4385474629",
+          "display_name": "HAGRID: A Human-LLM Collaborative Dataset for Generative Information-Seeking with Attribution",
+          "doi": "https://doi.org/10.48550/arxiv.2307.16883",
+          "cited_by_count": 146
+        },
+        {
+          "id": "https://openalex.org/W7125417140",
+          "display_name": "From Reproduction to Licensing: Applying Article 15 CDSMD to the Process of Generative AI Training",
+          "doi": "https://doi.org/10.53292/c31b2d64.c30366a4",
+          "cited_by_count": 0
+        },
+        {
+          "id": "https://openalex.org/W7134965909",
+          "display_name": "Attribution Quality in AI-Generated Content: Benchmarking Style Embeddings and LLM Judges",
+          "doi": "https://doi.org/10.1109/icdmw69685.2025.00205",
+          "cited_by_count": 2
+        },
+        {
+          "id": "https://openalex.org/W4415075872",
+          "display_name": "Do Not Trust Licenses You See: Dataset Compliance Requires Massive-Scale AI-Powered Lifecycle Tracing",
+          "doi": "https://doi.org/10.48550/arxiv.2503.02784",
+          "cited_by_count": 11
+        },
+        {
+          "id": "https://openalex.org/W7133196894",
+          "display_name": "DICES Dataset: Diversity in Conversational AI Evaluation for Safety",
+          "doi": "https://doi.org/10.52202/075280-2321",
+          "cited_by_count": 170
+        },
+        {
+          "id": "https://openalex.org/W4410925370",
+          "display_name": "Licensing of Text for Generative AI: Learnings from Non-AI Licensing Practices",
+          "doi": "https://doi.org/10.52214/jla.v48i4.13926",
+          "cited_by_count": 3
+        },
+        {
+          "id": "https://openalex.org/W7115574069",
+          "display_name": "Image Dataset: A generative AI framework enables disease-specific tissue bioengineering",
+          "doi": "https://doi.org/10.5281/zenodo.17280674",
+          "cited_by_count": 0
+        }
+      ]
+    },
+    {
+      "query": "harmonized single-cell perturbation data",
+      "url": "https://api.openalex.org/works?search=harmonized+single-cell+perturbation+data&filter=from_publication_date%3A2023-01-01%2Cto_publication_date%3A2025-12-31&sort=relevance_score%3Adesc&per_page=8&select=id%2Cdisplay_name%2Cdoi%2Ccited_by_count",
+      "match_count": 5446,
+      "first_eight": [
+        {
+          "id": "https://openalex.org/W4391262585",
+          "display_name": "scPerturb: harmonized single-cell perturbation data",
+          "doi": "https://doi.org/10.1038/s41592-023-02144-y",
+          "cited_by_count": 306
+        },
+        {
+          "id": "https://openalex.org/W4410384017",
+          "display_name": "PerturbSeq.db: An Integrated Repository for Comprehensive Analysis of Single-cell Perturbation Data",
+          "doi": "https://doi.org/10.1016/j.jmb.2025.169209",
+          "cited_by_count": 6
+        },
+        {
+          "id": "https://openalex.org/W4403216706",
+          "display_name": "PerturBase: a comprehensive database for single-cell perturbation data analysis and visualization",
+          "doi": "https://doi.org/10.1093/nar/gkae858",
+          "cited_by_count": 43
+        },
+        {
+          "id": "https://openalex.org/W4414257997",
+          "display_name": "Advances in single-cell perturbation modeling",
+          "doi": "https://doi.org/10.1360/csb-2025-0682",
+          "cited_by_count": 1
+        },
+        {
+          "id": "https://openalex.org/W4387130479",
+          "display_name": "Learning single-cell perturbation responses using neural optimal transport",
+          "doi": "https://doi.org/10.1038/s41592-023-01969-x",
+          "cited_by_count": 467
+        },
+        {
+          "id": "https://openalex.org/W4408327225",
+          "display_name": "A large-scale benchmark for network inference from single-cell perturbation data",
+          "doi": "https://doi.org/10.1038/s42003-025-07764-y",
+          "cited_by_count": 83
+        },
+        {
+          "id": "https://openalex.org/W4409199145",
+          "display_name": "Explainable modeling of single-cell perturbation data using attention and sparse dictionary learning",
+          "doi": "https://doi.org/10.1016/j.cels.2025.101245",
+          "cited_by_count": 17
+        },
+        {
+          "id": "https://openalex.org/W7117666630",
+          "display_name": "Pertpy: an end-to-end framework for perturbation analysis",
+          "doi": "https://doi.org/10.1038/s41592-025-02909-7",
+          "cited_by_count": 112
+        }
+      ]
+    },
+    {
+      "query": "multimodal dataset curation DataComp",
+      "url": "https://api.openalex.org/works?search=multimodal+dataset+curation+DataComp&filter=from_publication_date%3A2023-01-01%2Cto_publication_date%3A2025-12-31&sort=relevance_score%3Adesc&per_page=8&select=id%2Cdisplay_name%2Cdoi%2Ccited_by_count",
+      "match_count": 457,
+      "first_eight": [
+        {
+          "id": "https://openalex.org/W7133195915",
+          "display_name": "DataComp: In search of the next generation of multimodal datasets",
+          "doi": "https://doi.org/10.52202/075280-1179",
+          "cited_by_count": 998
+        },
+        {
+          "id": "https://openalex.org/W7133243546",
+          "display_name": "Improving multimodal datasets with image captioning",
+          "doi": "https://doi.org/10.52202/075280-0967",
+          "cited_by_count": 180
+        },
+        {
+          "id": "https://openalex.org/W4412731235",
+          "display_name": "Mitigating Distribution Bias in Multimodal Datasets via Clustering-Based Curation",
+          "doi": "https://doi.org/10.1007/978-3-031-99565-1_35",
+          "cited_by_count": 0
+        },
+        {
+          "id": "https://openalex.org/W4403681535",
+          "display_name": "Who's in and who's out? A case study of multimodal CLIP-filtering in DataComp",
+          "doi": "https://doi.org/10.1145/3689904.3694702",
+          "cited_by_count": 44
+        },
+        {
+          "id": "https://openalex.org/W4409363160",
+          "display_name": "Quality over Quantity: Boosting Data Efficiency Through Ensembled Multimodal Data Curation",
+          "doi": "https://doi.org/10.1609/aaai.v39i20.35481",
+          "cited_by_count": 11
+        },
+        {
+          "id": "https://openalex.org/W4392487779",
+          "display_name": "ICC: Quantifying Image Caption Concreteness for Multimodal Dataset Curation",
+          "doi": "https://doi.org/10.48550/arxiv.2403.01306",
+          "cited_by_count": 2
+        },
+        {
+          "id": "https://openalex.org/W4384392955",
+          "display_name": "InternVid: A Large-scale Video-Text Dataset for Multimodal Understanding and Generation",
+          "doi": "https://doi.org/10.48550/arxiv.2307.06942",
+          "cited_by_count": 718
+        },
+        {
+          "id": "https://openalex.org/W4402703549",
+          "display_name": "xGen-MM (BLIP-3): A Family of Open Large Multimodal Models",
+          "doi": "https://doi.org/10.48550/arxiv.2408.08872",
+          "cited_by_count": 266
+        }
+      ]
+    },
+    {
+      "query": "software engineering GitHub issues language model benchmark",
+      "url": "https://api.openalex.org/works?search=software+engineering+GitHub+issues+language+model+benchmark&filter=from_publication_date%3A2023-01-01%2Cto_publication_date%3A2025-12-31&sort=relevance_score%3Adesc&per_page=8&select=id%2Cdisplay_name%2Cdoi%2Ccited_by_count",
+      "match_count": 17778,
+      "first_eight": [
+        {
+          "id": "https://openalex.org/W4387561453",
+          "display_name": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+          "doi": "https://doi.org/10.48550/arxiv.2310.06770",
+          "cited_by_count": 2859
+        },
+        {
+          "id": "https://openalex.org/W4402702510",
+          "display_name": "SWE-bench-java: A GitHub Issue Resolving Benchmark for Java",
+          "doi": "https://doi.org/10.48550/arxiv.2408.14354",
+          "cited_by_count": 62
+        },
+        {
+          "id": "https://openalex.org/W4416037879",
+          "display_name": "SWE-MERA: A Dynamic Benchmark for Agenticly Evaluating Large Language Models on Software Engineering Tasks",
+          "doi": "https://doi.org/10.18653/v1/2025.emnlp-demos.30",
+          "cited_by_count": 17
+        },
+        {
+          "id": "https://openalex.org/W4392414327",
+          "display_name": "Large Language Models for Software Engineering: Survey and Open Problems",
+          "doi": "https://doi.org/10.1109/icse-fose59343.2023.00008",
+          "cited_by_count": 1307
+        },
+        {
+          "id": "https://openalex.org/W4411523044",
+          "display_name": "SWE-GPT: A Process-Centric Language Model for Automated Software Improvement",
+          "doi": "https://doi.org/10.1145/3728981",
+          "cited_by_count": 110
+        },
+        {
+          "id": "https://openalex.org/W7106852193",
+          "display_name": "SWE-MERA: A Dynamic Benchmark for Agenticly Evaluating Large Language Models on Software Engineering Tasks",
+          "doi": "https://doi.org/10.48448/k8mg-8q47",
+          "cited_by_count": 0
+        },
+        {
+          "id": "https://openalex.org/W4402665833",
+          "display_name": "Large Language Models for Software Engineering: A Systematic Literature Review",
+          "doi": "https://doi.org/10.1145/3695988",
+          "cited_by_count": 2554
+        },
+        {
+          "id": "https://openalex.org/W4411523013",
+          "display_name": "OmniGIRL: A Multilingual and Multimodal Benchmark for GitHub Issue Resolution",
+          "doi": "https://doi.org/10.1145/3728871",
+          "cited_by_count": 41
+        }
+      ]
+    },
+    {
+      "query": "single-cell analysis open problems benchmarking",
+      "url": "https://api.openalex.org/works?search=single-cell+analysis+open+problems+benchmarking&filter=from_publication_date%3A2023-01-01%2Cto_publication_date%3A2025-12-31&sort=relevance_score%3Adesc&per_page=8&select=id%2Cdisplay_name%2Cdoi%2Ccited_by_count",
+      "match_count": 88613,
+      "first_eight": [
+        {
+          "id": "https://openalex.org/W4411900437",
+          "display_name": "Defining and benchmarking open problems in single-cell analysis",
+          "doi": "https://doi.org/10.1038/s41587-025-02694-w",
+          "cited_by_count": 109
+        },
+        {
+          "id": "https://openalex.org/W4322766315",
+          "display_name": "Initial recommendations for performing, benchmarking and reporting single-cell proteomics experiments",
+          "doi": "https://doi.org/10.1038/s41592-023-01785-3",
+          "cited_by_count": 209
+        },
+        {
+          "id": "https://openalex.org/W4412152249",
+          "display_name": "Benchmarking single-cell multi-modal data integrations",
+          "doi": "https://doi.org/10.1038/s41592-025-02737-9",
+          "cited_by_count": 67
+        },
+        {
+          "id": "https://openalex.org/W4392960849",
+          "display_name": "DANCE: a deep learning library and benchmark platform for single-cell analysis",
+          "doi": "https://doi.org/10.1186/s13059-024-03211-z",
+          "cited_by_count": 18
+        },
+        {
+          "id": "https://openalex.org/W4415678031",
+          "display_name": "Benchmarking large-scale single-cell RNA-seq analysis",
+          "doi": "https://doi.org/10.1101/2025.10.28.681564",
+          "cited_by_count": 3
+        },
+        {
+          "id": "https://openalex.org/W4377019739",
+          "display_name": "The Cell Tracking Challenge: 10 years of objective benchmarking",
+          "doi": "https://doi.org/10.1038/s41592-023-01879-y",
+          "cited_by_count": 309
+        },
+        {
+          "id": "https://openalex.org/W4319159750",
+          "display_name": "Benchmarking solutions to the T-cell receptor epitope prediction problem: IMMREP22 workshop report",
+          "doi": "https://doi.org/10.1016/j.immuno.2023.100024",
+          "cited_by_count": 125
+        },
+        {
+          "id": "https://openalex.org/W4412759856",
+          "display_name": "Shortcomings of silhouette in single-cell integration benchmarking",
+          "doi": "https://doi.org/10.1038/s41587-025-02743-4",
+          "cited_by_count": 58
+        }
+      ],
+      "retrieved_utc": "2026-12-02T18:07:50+00:00"
+    }
+  ]
+}

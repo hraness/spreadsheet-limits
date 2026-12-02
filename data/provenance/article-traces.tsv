@@ -1,0 +1,245 @@
+pmcid	xml_found	file_anchors	citing_section_anchors	availability_anchors	availability_accessions	body_code_links
+PMC10026849	True	d64e1083 | SD3	S5 | S20	S12 | S15	GSE217356	
+PMC10076407	True	MOESM2	Sec12			
+PMC10154325	True	MOESM3 | App1				
+PMC10187272	True	d64e2141 | SD3	S3	S56	GSE149871 | GSE214922 | GSE102556 | GSE139684	
+PMC10214605	True	MOESM10	Sec10 | Sec18			
+PMC10268361	True	MOESM3	Sec22		GSE221146	
+PMC10372478	True	ec0005		da0005	PXD040371	
+PMC10404696	True	mmc4		sec6		
+PMC10442230	True	MOESM5 | App1	Sec3 | Sec4 | Sec5 | Sec6		GSE203653 | EGAS00001007112	http://github.com/crueckle/Rueckle_et_al_2023
+PMC10503962	True	pntd.0011205.s005	sec012			
+PMC10529557	True	pone.0291311.s011	sec020			
+PMC10533544	True	MOESM9	Sec3		PRJNA1014337	https://github.com/kaixinbei132/Marine-temperate-viruses
+PMC10533998	True	SM1 | SM2 | SM3 | SM4 | SM7		s6		
+PMC10556017	True	MOESM6				
+PMC10630373	True	MOESM6			PRJNA1013697 | PRJNA1018990	https://github.com/kcarbeck/SOSP_body_size | https://github.com/simonhmartin/genomics_general | https://github.com/speciationgenomics/scripts/blob/master/ldPruning.sh
+PMC10632143	True	MOESM4	Sec2 | Sec3 | Sec4 | Sec5 | Sec13		EGAS00001004882	https://github.com/PoisonAlien/TCGAmutations | https://github.com/Solafsson/somaticPsoriasis | https://github.com/Solafsson/somaticPsoriasis. | https://github.com/cancerit/cgpPindel | https://github.com/VanLoo-lab/ascat | https://github.com/nicolaroberts/hdp | https://github.com/im3sanger/dndscv
+PMC10632474	True	MOESM4	Sec3 | Sec4 | Sec5 | Sec6 | Sec7 | Sec23 | Sec24			https://github.com/dmoypal/TraDIS_in_P.limnophila | https://github.com/dmoypal/TraDIS_in_P.limnophila.
+PMC10703412	True	pgen.1011065.s022	sec005		PRJNA985064	
+PMC10730090	True					
+PMC10766531	True	MOESM11	Sec4			https://github.com/cabooster/SRDTrans/tree/main/datasets | https://github.com/cabooster/SRDTrans
+PMC10804787	True	MOESM1 | MOESM9	Sec11 | Sec15			https://github.com/jstjohn/SeqPrep | https://github.com/najoshi/sickle
+PMC10821934	True	MOESM3				
+PMC10895040	True	TS1	S2.SS3 | S3.SS1 | S3.SS2 | S3.SS3	S5		
+PMC10905538	True	btm210628-supitem-0002	btm210628-sec-0009	btm210628-sec-0033	GSE117872	
+PMC10988632	True	d66e4529 | SD8	S19 | S20 | S70 | S71 | S72 | S74	S27 | S30		https://github.com/ding-lab/BICSEQ2 | https://github.com/ding-lab/BICSEQ2. | https://github.com/WangLab-MSSM/DreamAI | https://github.com/ding-lab/msisensor
+PMC11009300	True	MOESM27	Sec22		GSE214390	
+PMC11035633	True	MOESM6	Sec3 | Sec4 | Sec5 | Sec6			https://github.com/marmosetbrainmapping/codes_Fei2024 | https://github.com/marmosetbrainmapping/codes_Fei2024.
+PMC11131991	True	d66e769 | SD2				
+PMC11136657	True	MOESM5	Sec1			
+PMC11211554	True	mmc2		sec3.6	PRJNA1077795	
+PMC11236120	True	pone.0306766.s001				
+PMC11271586	True	MOESM4				https://github.com/Jeneen/ReproductivePotential
+PMC11272161	True	d67e2867 | supp5	s2-2 | s2-4	s7	GSE246295	
+PMC11289481	True	MOESM5	Sec4		GSE267015 | GSE268136 | GSE5998313 | GSE5878512 | GSE8698130	https://github.com/snakemake-workflows/dna-seq-varlociraptor
+PMC11298519	True	MOESM4			PRJNA1099160	
+PMC11315184	True	mmc1		sec9		
+PMC11408514	True	MOESM4	Sec14		PRJNA1128239	https://github.com/proychou/TargetedMutagenesis | https://github.com/singingstars/lab-program/blob/master/imagej.macro/batch.nd2.to.tiff.ijm
+PMC11528065	True	MOESM5	Sec2			https://github.com/GiuseppeNicosia1/MinimalNetwork_CompleteCode | https://github.com/GiuseppeNicosia1/MinimalNetwork_CompleteCode/blob/main/escher-metabolic-maps.zip | https://github.com/GiuseppeNicosia1/MinimalNetwork_CompleteCode.
+PMC11533341	True	MOESM2	Sec2 | Sec903			
+PMC11551428	True			s17	GSE271203	
+PMC11558093	True	advs9525-supitem-0002 | advs9525-supitem-0005		advs9525-sec-0230		
+PMC11604517	True	mmc2	sec2.5 | sec8.3.22	sec4 | sec4.3	GSE238189	https://bitbucket.org/bereste/bar-seq2 | https://github.com/10XGenomics/cellranger
+PMC11693435	True	tab3-2	s3C | s3G	s5	EGAS50000000132	https://github.com/christine-liu/SQANTI3/tree/SQANTICL | https://github.com/christine-liu/SQANTI3 | https://github.com/christine-liu/isoSeQL | https://github.com/urmi-21/orfipy
+PMC11732490	True	mmc6		sec4	PXD021093 | GSE160733 | GSE281881	https://github.com/vastgroup/vast-tools
+PMC11733543	True	d67e464 | S1				
+PMC11771906	True	pone.0317236.s003	sec012			
+PMC11773152	True	mmc4		sec4	PXD054488 | PXD016165	https://github.com/yanisZirem/Spatial_multi-omics_guided_by_SVD_kmeans_clustering_and_statistical_estimation_of_heterogeneity.git
+PMC11886895	True	SM1		s5		
+PMC11953374	True	MOESM12		Sec20	PRJNA1074843	
+PMC11976380	True	MOESM2 | MOESM4 | MOESM6	Sec9 | Sec10		PRJEB55112	https://github.com/bbuchfink/diamond
+PMC12144090	True	MOESM4				https://github.com/jho323/NCOMMS-24-17835B | https://github.com/jho323/NCOMMS-24
+PMC12170858	True	MOESM4			PRJNA1134786	https://github.com/BostonGene/Somatic_reference_standards/ | https://github.com/BostonGene/Somatic_reference_standards | https://github.com/BostonGene/Somatic_reference_standards/tree/main
+PMC12172227	True	MOESM4	Sec22			
+PMC12209463	True	MOESM4	Sec3 | Sec22		GSE280430 | GSE280432	
+PMC12216265	True	MOESM2	Sec4			
+PMC12216998	True	MOESM7				
+PMC12220940	True	d67e786 | SD2				
+PMC12240986	True	SM1	s2_1 | s2_6 | s2_15 | s3_1 | s3_5 | s3_10	s6	E-MTAB-1980	https://github.com/junjunlab/ClusterGVis
+PMC12277360	True	SM9		s2_10 | s5	EGAS00001007334	https://github.com/HuNBiome/KSC-Microbiome-2023 | https://github.com/HuNBiome/KSC-Microbiome-2023. | https://github.com/Zymo-Research/figaro | https://github.com/taiyun/corrplot
+PMC12356973	True	MOESM6			PXD060605	
+PMC12366265	True	febs70025-supitem-0004	febs70025-sec-0006	febs70025-sec-0028	PXD053747 | GSE271695	https://github.com/arq5x/bedtools2
+PMC12368121	True	MOESM7				
+PMC12381054	True	MOESM3				
+PMC12394436	True	MOESM5				
+PMC12398958	True	MOESM4	Sec17			
+PMC12446992	True	SM2	s3_5	s6		
+PMC12465550	True	MOESM1				
+PMC12500167	True	pcbi.1013525.s002 | pcbi.1013525.s003	sec011 | sec012		GSE84133 | GSE85241 | GSE83139 | E-MTAB-5061	https://github.com/SindiLab/ACTIVA | https://github.com/sevgiturgut/Comparison-Generative-Models | https://github.com/sevgiturgut/Comparison-Generative-Models.
+PMC12574892	True	pone.0329770.s001 | pone.0329770.s002				
+PMC12578634	True	MOESM4	Sec3 | Sec5 | Sec6 | Sec11		PRJNA1267293 | PRJNA1267715 | PRJNA1268489 | PRJNA1186942 | GSE282586 | GSE282587	
+PMC12612108	True	MOESM6				https://github.com/wangfanfff/RiboDecode | https://github.com/gterai/CDSfold | https://github.com/Sanofi-Public/CodonBERT
+PMC12618699	True	MOESM3	Sec4 | Sec14 | Sec16 | Sec19 | Sec21 | Sec22 | Sec24	Sec5	GSE291155 | GSE299388 | GSE306401 | GSE111586 | SRP167062	https://github.com/pengweixing/scFFPE
+PMC12638248	True	MOESM5				https://github.com/ikalvet/denovo_metathase_design | https://github.com/ikalvet/denovo_metathase_design.
+PMC12704753	True			s18	GSE301156	
+PMC12709904	True	mmc11		sec6	PRJNA1108420	
+PMC12813672	True					
+PMC12856063	True	emi470253-supitem-0002	emi470253-sec-0004 | emi470253-sec-0010	emi470253-sec-0023		
+PMC12877158	True	MOESM7				
+PMC12903679	True	MOESM2			PRJEB90249	
+PMC12989543	True	SM3	s3_2	s5		
+PMC13009706	True	tpg270221-supitem-0006		tpg270221-sec-0510	PRJNA1050616	
+PMC13041278	True	MOESM9	Sec15 | Sec18			https://github.com/AlvaroTorresMartos/EWAS_IR | https://github.com/AlvaroTorresMartos/EWAS_IR.
+PMC13042138	True	d67e804 | SD1	S8 | S13	S17		
+PMC13043309	True	MOESM4	Sec8		PXD070991	https://github.com/TanenbaumLab/SingleObjectGrid | https://github.com/UU-cellbiology/ComDet
+PMC13043736	True	MOESM4				
+PMC13066389	True	MOESM5				
+PMC13087317	True	MOESM3				
+PMC13101470	True	SuF3	s3-2-5 | s3-2-6 | s3-2-7 | s3-2-8 | s3-3-2 | s3-3-3 | s3-3-4 | s3-3-5 | s4-4	s5-1	PRJNA1200004	
+PMC13219462	True	MOESM8				
+PMC13254488	True	mbo370323-suppl-0001	mbo370323-sec-0060 | mbo370323-sec-0150	mbo370323-sec-0250		
+PMC13284368	True	MOESM1				
+PMC13303191	True	ST4		s5		
+PMC13318110	True	d69e1348 | SD3				
+PMC13328643	True	MOESM3				
+PMC13349113	True	fsn372100-supitem-0003	fsn372100-sec-0017	fsn372100-sec-0026		
+PMC13396449	True	MOESM10				
+PMC13415555	True	MOESM3				
+PMC13448494	True	MOESM4				
+PMC13473634	True	MOESM5				
+PMC13482877	True	MOESM4				
+PMC13490552	True	MOESM5	Sec3 | Sec4 | Sec5 | Sec6 | Sec7 | Sec8			
+PMC13507257	True	MOESM25	Sec3 | Sec4 | Sec5 | Sec6 | Sec7 | Sec8			
+PMC13538543	True	MOESM5				
+PMC13602260	True	mmc4	sec2.3	sec4 | sec4.3	PRJNA1088276 | PRJNA1217611	https://github.com/InvertCoding/Ojap_DwarfMale
+PMC13612227	True	MOESM3	Sec3 | Sec4 | Sec33			https://github.com/comprna/SUPPA
+PMC13612576	True	MOESM9				
+PMC13626959	True	MOESM6	Sec2 | Sec3 | Sec4 | Sec7 | Sec8		PRJNA1468137	https://github.com/GRONINGEN-MICROBIOME-CENTRE/LLNEXT_MOM_MATTERS/blob/main/Data_access_EGA.md | https://github.com/GRONINGEN-MICROBIOME-CENTRE/LLNEXT_MOM_MATTERS | https://github.com/GRONINGEN-MICROBIOME-CENTRE/gmc-mgs-pipeline
+PMC13680489	True	MOESM5				
+PMC13691067	True	MOESM4				
+PMC13717096	True	mmc1	sec3	da0010		
+PMC13796900	True	MOESM6				https://github.com/gabrieleghiotto/paper_NewLinearComplete/tree/main | https://github.com/gabrieleghiotto/paper_NewLinearComplete
+PMC13798441	True	MOESM1				
+PMC1386695	True	S5				
+PMC2664332	True	pgen.1000457.s026	s2e			
+PMC2685141	True	S1 | S2 | S3				
+PMC2695482	True	S1				
+PMC2702342	True	S2				
+PMC2831895	True	S1 | S2 | S3 | S5 | S6 | S7 | S8				
+PMC2854141	True	pone.0010153.s003	s2e | s2f | s4c			
+PMC2892140	True	PMC_1				
+PMC2970587	True	S2				
+PMC2990642	True	d35e32				
+PMC3032688	True	S1				
+PMC3037315	True	S3				
+PMC3086830	True	S2				
+PMC3261714	True	d35e32			E-MTAB-823	
+PMC3261715	True	d35e38 | d35e44				
+PMC3284880	True	S1				
+PMC3309015	True	pone.0033759.s004 | pone.0033759.s005 | pone.0033759.s006 | pone.0033759.s007 | pone.0033759.s008	s2a | s3b			
+PMC3325236	True	pone.0033575.s008	s3a			
+PMC3359783	True	f1				
+PMC3406098	True	pone.0041790.s003	s2b			
+PMC3547057	True	pone.0053915.s001 | pone.0053915.s002	s3b | s3d			
+PMC3562153	True	S3				
+PMC3597546	True	pcbi.1002968.s014				
+PMC3650076	True	pone.0064146.s001 | pone.0064146.s002	s3 | s3a			
+PMC3724711	True	S1 | S2				
+PMC3826839	True	S2				
+PMC3861526	True	pone.0083530.s014	s3h			
+PMC4105591	True	MOESM3				
+PMC4106866	True	pone.0103030.s007	s3a | s5			
+PMC4231058	True	pone.0112487.s003	s3b | s3c		SRP043444	
+PMC4359163	True	pcbi.1004050.s011	sec025			
+PMC4382108	True	pone.0121961.s008	sec008			
+PMC4397815	True	MOESM4 | App1	Sec11	Sec18	PRJNA266623	
+PMC4408573	True	MOESM2 | App1	Sec4	Sec17	SRP056280	
+PMC4432871	True	d33e39				
+PMC4458020	True	MOESM9 | App1	Sec7	Sec19		
+PMC4462102	True	SM5	s3			
+PMC4466345	True	pone.0129318.s006	sec015 | sec016		PRJEB5169	
+PMC4583400	True	pone.0138993.s004	sec004			
+PMC4619461	True	MOESM1				
+PMC4623813	True	d33e49				
+PMC4802306	True	d33e35 | d33e38 | d33e41				
+PMC4807923	True	pone.0151722.s018				http://github.com/ebogart/fluxtools
+PMC4817710	True	xob6				https://github.com/meren/illumina-utils
+PMC4819189	True	d33e25				
+PMC4917969	True	d33e24			EGAS00001001018	https://github.com/PeterUlz/FocalAmplifications/tree/master/Focal_amplifications_in_R.ipynb | https://github.com/PeterUlz/FocalAmplifications | https://github.com/PeterUlz/FocalAmplifications/blob/master/FocalAmplifications_Prostate_methods.ipynb
+PMC4970709	True	pone.0160279.s001	sec010		PRJNA326184	
+PMC4979022	True	d33e35				
+PMC5059678	True	d33e34 | d33e37 | d33e40				
+PMC5080608	True	d33e46 | d33e49				
+PMC5114649	True	d33e37				
+PMC5120355	True	xob9 | xob10				
+PMC5327384	True	d32e36				https://github.com/fvandin/ExaLT | https://github.com/vtrevino/valorate
+PMC5327544	True	MOESM5 | App1	Sec27	FPar2		
+PMC5376707	True	d35e2161 | SD11				
+PMC5379071	True	d32e48				https://github.com/ding-lab/VirusScan
+PMC5453694	True	pone.0178424.s004	sec011			
+PMC5485032	True	nph14557-sup-0007	nph14557-sec-0017			
+PMC5508533	True	d36e1645 | SD14				
+PMC5524700	True	MOESM4 | MOESM5	Sec9			
+PMC5615131	True	dataS1	s1.1			
+PMC5805174	True	pone.0191544.s002				
+PMC5842258	True	MOESM2	Sec9 | Sec19			
+PMC5943338	True	MOESM3	Sec3 | Sec9			
+PMC5983878	True	sifile2				
+PMC5988280	True	pone.0198116.s002	sec009			
+PMC59991	True	S9 | S10 | S11 | S12 | S13 | S14 | S15				
+PMC6122351	True	d35e1465 | SD2	s1 | s2_2 | s2_4 | s2_6 | s2_7 | s2_9 | s3 | s4_5			
+PMC6193659	True	pone.0205689.s002				
+PMC6199332	True	MOESM5	Sec4	Sec23	PRJEB20654	https://github.com/gymreklab/snpstr-imputation | https://github.com/gymreklab/snpstr-imputation. | https://github.com/tfwillems/HipSTR | https://github.com/jamescasbon/PyVCF
+PMC6218444	True	MOESM10	Sec4	Sec31	GSE80481	https://github.com/scottzijiezhang/m6Amonster
+PMC6327427	True	MOESM3	Sec13 | Sec15	FPar3	E-MTAB-7069	
+PMC6445088	True	MOESM2			PRJEB28572	
+PMC6458308	True	MOESM4	Sec3		GSE85003 | GSE84852	
+PMC6474588	True	pone.0214843.s004	sec012 | sec020 | sec023			
+PMC6506828	True	mmc4	sec2.2 | sec2.4 | sec2.5 | sec3.1 | sec3.2 | sec3.4	sec4.6	GSE90561	https://github.com/cheehongsg/CPU | https://github.com/cheehongsg/ChiaSigScaled
+PMC6586793	True	MOESM3				
+PMC6588704	True	MOESM3				https://github.com/Pussinboots123/Orthologous-identification
+PMC6671963	True	MOESM1				
+PMC6748166	True	SM3 | SM4	s3	s5	E-MTAB-8289	
+PMC6765407	True	d36e1538 | SD11 | d36e1583 | SD9	S17			https://github.com/linnarsson-lab/loompy | https://github.com/Michorlab/tnbc_scrnaseq/blob/master/data/cell_types_tab_S9.txt
+PMC6854694	True	MOESM11	Sec16		PRJNA526387	
+PMC6918511	True	SM6 | SM8				
+PMC6947992	True	MOESM4	Sec7			
+PMC6964824	True	pone.0227180.s002	sec013 | sec014			
+PMC7026138	True	MOESM3	Sec3			https://github.com/sonali-bioc/UncertaintyRNA | https://github.com/sonali-bioc/UncertaintyRNA. | https://github.com/broadinstitute/gtex-pipeline
+PMC7061455	True	d36e2293 | SD10		S29	EGAS00001003755	https://github.com/ndbrown6/MSK-GRAIL-TECHVAL | https://github.com/ndbrown6/MSK-GRAIL-TECHVAL.
+PMC7170895	True	MOESM13				
+PMC7181842	True	MOESM5	Sec3 | Sec4 | Sec5		GSE94145	
+PMC7272653	True	MOESM9 | App1				
+PMC7402584	True	MOESM1	Sec3 | Sec4 | Sec6 | Sec10 | Sec15 | Sec17	FPar2		
+PMC7441920	True	supp-2				
+PMC7462313	True	pone.0238374.s001				
+PMC7540743	True	d38e1426 | SD6		s6		
+PMC7577445	True	pone.0239326.s001				
+PMC7603341	True	MOESM7	Sec4		PRJNA547717	
+PMC7769233	True	pbi13446-sup-0001	pbi13446-sec-0003 | pbi13446-sec-0005 | pbi13446-sec-0006 | pbi13446-sec-0007 | pbi13446-sec-0008 | pbi13446-sec-0010 | pbi13446-sec-0012 | pbi13446-sec-0015 | pbi13446-sec-0016 | pbi13446-sec-0017 | pbi13446-sec-0019 | pbi13446-sec-0020 | pbi13446-sec-0027	pbi13446-sec-0027	PRJNA389777 | PRJNA431876 | PRJNA509318	
+PMC7940635	True	MOESM8 | App1	Sec3 | Sec4 | Sec6		GSE74912 | GSE147113 | GSE123581 | GSE145194 | GSE96772	https://github.com/GreenleafLab/chromVARmotifs | https://github.com/zchiang/atacworks_analysis | https://github.com/GreenleafLab/chromVARmotifs. | https://github.com/zchiang/atacworks_analysis. | https://github.com/clara-parabricks/AtacWorks | https://github.com/clara-parabricks/AtacWorks12. | https://github.com/zchiang/atacworks_analysis44. | https://github.com/GreenleafLab/motifmatchr
+PMC7969266	True	d39e1381 | SD1				
+PMC7970897	True	MOESM2 | MOESM3				https://github.com/mematt/ml4RadLexCAD/ | https://github.com/mematt/ml4RadLexCAD | https://github.com/mematt/ml4RadLexCAD/data | https://github.com/facebookresearch/fastText/tree/master/python | https://github.com/mematt/ml4RadLexCAD/tree/master/calibrationplots
+PMC8007473	True	MOESM16	Sec17		PRJNA530070 | prjna530070	
+PMC8253743	True	MOESM11			PRJNA694037	
+PMC8313278	True	mbt213842-sup-0002	mbt213842-sec-0003 | mbt213842-sec-0007 | mbt213842-sec-0008 | mbt213842-sec-0011			
+PMC8346474	True	MOESM8 | App1				https://github.com/vals/umis
+PMC8358113	True	DS2		S5		
+PMC8429844	True	DS1	S2.SS1 | S2.SS2 | S2.SS3 | S2.SS4 | S2.SS5 | S2.SS6 | S2.SS8 | S5.SS1 | S5.SS4 | S6	S6		https://github.com/czbiohub/covid19-transcriptomics-pathogenesis-diagnostics-results
+PMC8446415	True	cam44189-sup-0004	cam44189-sec-0004	cam44189-sec-0024		
+PMC8484522	True	SM9		s6		
+PMC8555629	True	SM1 | SM2 | SM3 | SM4 | SM5 | SM6		s5		
+PMC8634728	True	SM5		s6		
+PMC8756151	True	d64e1767 | S5				
+PMC8782335	True	pone.0259958.s001 | pone.0259958.s002				https://github.com/kernelprieto/COVID_MEX2 | https://github.com/kernelprieto/COVID_MEX1 | https://github.com/kernelprieto/COVID-19_Comorbidities
+PMC8880850	True	pone.0264612.s002				
+PMC8884505	True	pone.0264528.s003				
+PMC8886902	True	MOESM3	Sec3 | Sec15		PRJNA797778	https://github.com/ravel-lab/MTMG_longitudinal
+PMC8893721	True	d64e1276 | fig8sdata1 | fig8	s2-10	s7	GSE180243 | GSE193897	
+PMC9033840	True	MOESM4	Sec3 | Sec4 | Sec5			
+PMC9043569	True	mmc9		sec4	GSE185224	
+PMC9060526	True	d64e1917		s16	PRJNA783778	
+PMC9107348	True	MOESM6				https://github.com/mg859337/WFDC2_TCGA_Analysis
+PMC9109409	True	MOESM4	Sec7		SRP179955 | SRP182709 | SRP166020 | SRP132322	https://github.com/dieterich-lab/JACUSA2 | https://github.com/dieterich-lab/JACUSA2helper
+PMC9170612	True	mmc3		sec3		
+PMC9202105	True	MOESM3	Sec3			
+PMC9363027	True	TS1		S6	PRJNA808648	
+PMC9531780	True	SM5		s22 | s30	GSE198063	https://github.com/susannebauer/familialPrD | https://github.com/susannebauer/familialPrD.
+PMC9531894	True	d64e373 | SD1	S15			
+PMC9589229	True	SM1	sec21	sec21		
+PMC9734127	True	MOESM2 | App1				
+PMC9868253	True	SM8		s5		
+PMC9882958	True	pbio.3001956.s001	sec003 | sec004 | sec006 | sec007 | sec030		E-MTAB-11580	https://github.com/ManchesterBioinference/GP_Transcription_Dynamics | https://github.com/j-c-love/PLOSBiology_ForbesBeadle_Love_et.al_2022 | https://github.com/ManchesterBioinference/GP_Transcription_Dynamics. | https://github.com/j-c-love/PLOSBiology_ForbesBeadle_Love_et.al_2022.
+PMC9894549	True	pbio.3001978.s008	sec006 | sec007 | sec011 | sec012 | sec026 | sec027 | sec029 | sec031			
+PMC9977146	True	PMC_1				

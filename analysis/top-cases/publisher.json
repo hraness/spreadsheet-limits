@@ -1,0 +1,32 @@
+[
+  {
+    "label": "Supplementary Table 4",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-019-0548-y/MediaObjects/41592_2019_548_MOESM6_ESM.xlsx",
+    "size": 28765008,
+    "sha256": "d51b3eff8a7136203f053d79b6f104ffde2380f991f072fd36cc733a2ed41c18"
+  },
+  {
+    "label": "Supplementary Table 5",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-019-0548-y/MediaObjects/41592_2019_548_MOESM7_ESM.xlsx",
+    "size": 4828091,
+    "sha256": "2bb2b616cc96481240a3615445a3dab57231ca2e78941d709019041dadf75205"
+  },
+  {
+    "label": "Supplementary Table 6",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41592-019-0548-y/MediaObjects/41592_2019_548_MOESM8_ESM.xlsx",
+    "size": 39210868,
+    "sha256": "7c49493577af20329a28ee1e91e8bec4911a7b76d858ef3780825b5cbfaca3fd"
+  },
+  {
+    "label": "Source Data Extended Data Fig. 3",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41591-019-0652-7/MediaObjects/41591_2019_652_MOESM11_ESM.xlsx",
+    "size": 50519333,
+    "sha256": "7e88a7f13aacd91840862008a1bb2b3dc7510348be94aaa12c579ddcec36694f"
+  },
+  {
+    "label": "Supplementary Table S3",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fismej.2014.195/MediaObjects/41396_2015_BFismej2014195_MOESM40_ESM.xls",
+    "size": 8017408,
+    "sha256": "0aec3170fdd262dc8b3b87f417a7da4346c79ff825dab6319f82d46cbe6d6366"
+  }
+]

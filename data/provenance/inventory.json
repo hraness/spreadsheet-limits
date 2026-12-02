@@ -1,0 +1,53 @@
+{
+  "sourceBucket" : "pmc-oa-opendata",
+  "destinationBucket" : "arn:aws:s3:::pmc-oa-opendata",
+  "version" : "2016-11-30",
+  "creationTimestamp" : "1796000400000",
+  "fileFormat" : "CSV",
+  "fileSchema" : "Bucket, Key, LastModifiedDate, ETag",
+  "files" : [ {
+    "key" : "inventory-reports/pmc-oa-opendata/metadata/data/955b499e-cf8d-47f9-8aea-9f1f45c6b0d0.csv.gz",
+    "size" : 22336692,
+    "MD5checksum" : "56308942871de298090bc937afb4c4d8"
+  }, {
+    "key" : "inventory-reports/pmc-oa-opendata/metadata/data/888381f2-1d31-4b62-b30f-fec860f9a3b8.csv.gz",
+    "size" : 19058589,
+    "MD5checksum" : "a152f9672f6a1cb3f742a39d6e0a4e1d"
+  }, {
+    "key" : "inventory-reports/pmc-oa-opendata/metadata/data/ff3fddc6-e887-4d88-8943-98d8159c08d1.csv.gz",
+    "size" : 25272123,
+    "MD5checksum" : "d268d9c2467db0e87259dd36726a2090"
+  }, {
+    "key" : "inventory-reports/pmc-oa-opendata/metadata/data/1e621450-db20-42b0-87ed-28b025731ab6.csv.gz",
+    "size" : 24556229,
+    "MD5checksum" : "7cfc6ca6c0d9dae73854a08d5df1183e"
+  }, {
+    "key" : "inventory-reports/pmc-oa-opendata/metadata/data/de0142ad-275f-472a-8e60-735c7e6461b9.csv.gz",
+    "size" : 24555145,
+    "MD5checksum" : "572f4b9d75e3218371f913f6e8f042b0"
+  }, {
+    "key" : "inventory-reports/pmc-oa-opendata/metadata/data/24ba4617-94c7-4829-be97-32dc9af02fc8.csv.gz",
+    "size" : 30381592,
+    "MD5checksum" : "b19b96abd101c1751b28265b1d4995e2"
+  }, {
+    "key" : "inventory-reports/pmc-oa-opendata/metadata/data/9012b550-24da-4637-933e-d0fc10b46ed4.csv.gz",
+    "size" : 20675782,
+    "MD5checksum" : "a72803283e70a4451500093cd160eab9"
+  }, {
+    "key" : "inventory-reports/pmc-oa-opendata/metadata/data/17513ab3-3b30-43ae-ac7d-77bdfdc4fc9c.csv.gz",
+    "size" : 22557894,
+    "MD5checksum" : "66a473d2db6dfb6b767ca6a88534a41a"
+  }, {
+    "key" : "inventory-reports/pmc-oa-opendata/metadata/data/2d683cc4-7153-4b73-837d-cda54944c02d.csv.gz",
+    "size" : 25349246,
+    "MD5checksum" : "dfb1391f5ec5c2dff92fc05f38674db0"
+  }, {
+    "key" : "inventory-reports/pmc-oa-opendata/metadata/data/81ff54be-5a5e-4d39-970f-f5049a5d0ec3.csv.gz",
+    "size" : 23670432,
+    "MD5checksum" : "15f1b93be84c9c398b075a95b09b585c"
+  }, {
+    "key" : "inventory-reports/pmc-oa-opendata/metadata/data/ca34c092-bc2a-434a-9fae-06e44739aac6.csv.gz",
+    "size" : 20274620,
+    "MD5checksum" : "90f3d6f229fca0d4686cd4cc9e822bcf"
+  } ]
+}

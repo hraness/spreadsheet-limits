@@ -1,0 +1,111 @@
+{
+  "PMC12170858": {
+    "all_missing_symbols_sort_after_last_exported_symbol": true,
+    "companion_sheets": 4,
+    "distinct_companion_genes": 20060,
+    "distinct_genes": 16381,
+    "last_column": 16384,
+    "missing_distinct_genes": 3679
+  },
+  "PMC12574892": {
+    "schools": {
+      "country_codes": 64,
+      "records": 16383,
+      "width": 256
+    },
+    "students": {
+      "country_codes": 3,
+      "records": 16383,
+      "records_per_country_code": {
+        "ALB": 6129,
+        "ARG": 2534,
+        "QAZ": 7720
+      },
+      "width": 256
+    },
+    "table_2_cognitive_performance_n": {
+      "OECD": 186869,
+      "non_OECD": 180006
+    }
+  },
+  "PMC13041278": {
+    "contrasts": 9,
+    "data_records": 1048575,
+    "distinct_control_significant_sites": 35,
+    "out_of_range_p_values": 7,
+    "q_times_rank_over_p_rounded": {
+      "10": 7284429,
+      "100": 7284429
+    },
+    "remaining_distinct_sites_after_authors_control_rule": 120,
+    "stored_q_below_0_05_associations": 162,
+    "truncated_family_bh_rejections_before_control_filter": 107516,
+    "valid_p_values": 1048568
+  },
+  "PMC4767136": {
+    "archive_total": 327668,
+    "per_sheet": {
+      "Forehead": {
+        "archived_numeric_records": 65532,
+        "publisher_numeric_records": 82510
+      },
+      "Left Forearm": {
+        "archived_numeric_records": 65534,
+        "publisher_numeric_records": 117032
+      },
+      "Left Palm": {
+        "archived_numeric_records": 65534,
+        "publisher_numeric_records": 69772
+      },
+      "Right Forearm": {
+        "archived_numeric_records": 65534,
+        "publisher_numeric_records": 87532
+      },
+      "Right Palm": {
+        "archived_numeric_records": 65534,
+        "publisher_numeric_records": 56154
+      }
+    },
+    "publisher_total": 413000
+  },
+  "PMC5120355": {
+    "companion_family_totals_matching_table_2b": 19,
+    "companion_marker_counts_differing_from_table_2b": {
+      "12_N": {
+        "article": 6237,
+        "companion_file": 6222
+      },
+      "JoPr": {
+        "article": 8454,
+        "companion_file": 8418
+      }
+    },
+    "families_in_table_2b": 21,
+    "families_visible_in_each": 6,
+    "integrated_map_sheets": 17,
+    "lg15_expected_position_rows": 302,
+    "lg15_observed_position_columns": 252,
+    "lg15_rows_with_visible_counts_below_1000": 50,
+    "matches_among_families_missing_from_integrated_file": 13,
+    "maternal_columns_in_each": 254,
+    "tebr_companion_markers": 7918
+  },
+  "PMC6445088": {
+    "ena_distinct_runs": 714,
+    "ena_distinct_samples": 714,
+    "ena_people_with_nine_labelled_visits": 75,
+    "people_in_workbook": 69,
+    "sample_columns": 255,
+    "samples_by_timepoint": {
+      "1": 69,
+      "2": 69,
+      "3": 48,
+      "9": 69
+    },
+    "workbook_pairs_matching_ena_aliases": 253,
+    "workbook_people_with_nine_ena_aliases": 65
+  },
+  "PMC9090916": {
+    "corrected_sheet_rows_with_a_first_column_value_including_heading": 122339
+  }
+}

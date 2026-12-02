@@ -1,0 +1,15 @@
+quantity	count
+articles with metadata	999994
+articles missing metadata	6
+articles listing an eligible table file	51948
+text files ok	12631
+text files skipped_large	8
+xls files error	949
+xls files ok	14002
+xlsx files error	165
+xlsx files ok	114063
+xlsx files skipped_large	23
+text worksheets or text tables measured	12631
+xls worksheets or text tables measured	35526
+xlsx worksheets or text tables measured	445264
+articles with a measured table	51669

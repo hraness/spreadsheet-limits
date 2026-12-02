@@ -1,0 +1,125 @@
+{
+  "image_sha256": "1e1f2a61db33ea803eea9f8e47cf0418f29da85728c89b57f2e407e80013f26e",
+  "image_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7061455.1/nihms-1541314-f0008.jpg",
+  "panel": "Extended Data Figure 3c",
+  "tick_zero_y_px": 197.6,
+  "tick_eight_y_px": 17.6,
+  "default_colour_threshold": 33,
+  "marker_centres_x_px": [
+    603,
+    620,
+    637,
+    654,
+    671,
+    688,
+    705,
+    722,
+    739,
+    755,
+    772,
+    789
+  ],
+  "count_exceeding_pixel_tolerance_by_colour_threshold": {
+    "25": {
+      "9": 5,
+      "10": 5,
+      "11": 5
+    },
+    "33": {
+      "9": 5,
+      "10": 5,
+      "11": 4
+    },
+    "40": {
+      "9": 5,
+      "10": 5,
+      "11": 4
+    }
+  },
+  "categories": [
+    {
+      "category_left_to_right": 1,
+      "marker_centre_y_px": 174.0,
+      "digitized_posterior_mean_x100000": 1.049,
+      "workbook_posterior_mean_x100000": 1.293,
+      "discrepancy_px": 5.48
+    },
+    {
+      "category_left_to_right": 2,
+      "marker_centre_y_px": 163,
+      "digitized_posterior_mean_x100000": 1.538,
+      "workbook_posterior_mean_x100000": 1.261,
+      "discrepancy_px": 6.22
+    },
+    {
+      "category_left_to_right": 3,
+      "marker_centre_y_px": 167,
+      "digitized_posterior_mean_x100000": 1.36,
+      "workbook_posterior_mean_x100000": 1.532,
+      "discrepancy_px": 3.87
+    },
+    {
+      "category_left_to_right": 4,
+      "marker_centre_y_px": 168,
+      "digitized_posterior_mean_x100000": 1.316,
+      "workbook_posterior_mean_x100000": 1.142,
+      "discrepancy_px": 3.91
+    },
+    {
+      "category_left_to_right": 5,
+      "marker_centre_y_px": 149.0,
+      "digitized_posterior_mean_x100000": 2.16,
+      "workbook_posterior_mean_x100000": 1.378,
+      "discrepancy_px": 17.6
+    },
+    {
+      "category_left_to_right": 6,
+      "marker_centre_y_px": 173,
+      "digitized_posterior_mean_x100000": 1.093,
+      "workbook_posterior_mean_x100000": 0.374,
+      "discrepancy_px": 16.18
+    },
+    {
+      "category_left_to_right": 7,
+      "marker_centre_y_px": 78,
+      "digitized_posterior_mean_x100000": 5.316,
+      "workbook_posterior_mean_x100000": 4.258,
+      "discrepancy_px": 23.8
+    },
+    {
+      "category_left_to_right": 8,
+      "marker_centre_y_px": 168,
+      "digitized_posterior_mean_x100000": 1.316,
+      "workbook_posterior_mean_x100000": 1.494,
+      "discrepancy_px": 4.02
+    },
+    {
+      "category_left_to_right": 9,
+      "marker_centre_y_px": 163.5,
+      "digitized_posterior_mean_x100000": 1.516,
+      "workbook_posterior_mean_x100000": 1.621,
+      "discrepancy_px": 2.37
+    },
+    {
+      "category_left_to_right": 10,
+      "marker_centre_y_px": 147.0,
+      "digitized_posterior_mean_x100000": 2.249,
+      "workbook_posterior_mean_x100000": 2.723,
+      "discrepancy_px": 10.67
+    },
+    {
+      "category_left_to_right": 11,
+      "marker_centre_y_px": 178,
+      "digitized_posterior_mean_x100000": 0.871,
+      "workbook_posterior_mean_x100000": 0.949,
+      "discrepancy_px": 1.75
+    },
+    {
+      "category_left_to_right": 12,
+      "marker_centre_y_px": 82.0,
+      "digitized_posterior_mean_x100000": 5.138,
+      "workbook_posterior_mean_x100000": 4.558,
+      "discrepancy_px": 13.04
+    }
+  ]
+}

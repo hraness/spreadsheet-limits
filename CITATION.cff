@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite the versioned working paper when using this audit."
+title: "When published data stop at a spreadsheet limit"
+type: software
+authors:
+  - name: "Hraness"
+version: 0.1.0
+date-released: 2026-12-02
+url: "https://hraness.github.io/spreadsheet-limits/"
+repository-code: "https://github.com/hraness/spreadsheet-limits"
+license: MIT
+keywords:
+  - research integrity
+  - supplementary data
+  - spreadsheet
+  - computational reproducibility
+preferred-citation:
+  type: report
+  title: "When published data stop at a spreadsheet limit: An audit of supplementary tables in a random sample of one million PubMed Central articles"
+  authors:
+    - name: "Hraness"
+  year: 2026
+  date-published: 2026-12-02
+  version: "0.1.0"
+  institution:
+    name: "Hraness"
+  url: "https://github.com/hraness/spreadsheet-limits/releases/tag/v0.1.0"

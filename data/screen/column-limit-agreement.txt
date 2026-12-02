@@ -1,0 +1,20 @@
+articles read by both: 49
+first reader (rows) by second reader (columns): probable silent loss, undetermined, full-row fill, continued elsewhere
+  probable silent loss: 20, 0, 0, 0
+  undetermined: 4, 16, 0, 0
+  full-row fill: 0, 0, 7, 0
+  continued elsewhere: 2, 0, 0, 0
+four classes: agree on 43 of 49 (0.88); Cohen's kappa 0.81
+loss or not: agree on 43 of 49 (0.88); Cohen's kappa 0.76; both call a loss: 20 [1, 2, 4, 5, 8, 9, 14, 17, 18, 20, 24, 26, 27, 28, 30, 36, 39, 40, 42, 46]
+without the 7 articles the design describes: four classes agree on 36 of 42 (0.86); Cohen's kappa 0.78
+  loss or not: Cohen's kappa 0.70; both call a loss: 13
+  differs: article 11 (PMC6918511): first undetermined; second probable silent loss [a]
+  differs: article 16 (PMC10372478): first undetermined; second probable silent loss [b]
+  differs: article 25 (PMC8634728): first undetermined; second probable silent loss [f]
+  differs: article 34 (PMC4359163): first continued elsewhere; second probable silent loss [e;f]
+  differs: article 44 (PMC2702342): first continued elsewhere; second probable silent loss [f]
+  differs: article 47 (PMC9589229): first undetermined; second probable silent loss [b]
+20 articles -> archive 188 (95% 115 to 290)
+22 articles -> archive 207 (95% 129 to 313)
+24 articles -> archive 225 (95% 144 to 335)
+.xlsx worksheets with a recorded width: 445243; at 255: 73; at 256: 176 in 94 articles; at 257: 32; mean per width 156-255: 25.16; ratio at 256: 7.0

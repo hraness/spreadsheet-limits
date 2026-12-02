@@ -1,0 +1,85 @@
+pmcid	file	sheet	class	evidence_type	evidence
+PMC2685141	1755-8794-2-22-S1.xls	Table S1.1	probable silent loss	order	Genome names in alphabetical order; 65,533 data rows; ends partway through Arabidopsis thaliana chromosome 3 (1,258 rows against 8,561 and 5,668 for chromosomes 1 and 2). The next part (S1.2) starts at Chromobacterium, so every genome named between them is absent.
+PMC2685141	1755-8794-2-22-S2.xls	Table S1.2	probable silent loss	order	Alphabetical, 65,533 data rows, Chromobacterium to Halobacterium; the next part (S1.3) starts at Pseudomonas aeruginosa.
+PMC2685141	1755-8794-2-22-S3.xls	Table S1.3	probable silent loss	order	Alphabetical, 65,533 data rows, Pseudomonas aeruginosa to Rhodopseudomonas palustris HaA2; no further part among the article's files.
+PMC2831895	1757-2215-3-4-S6.XLS	additional file 7	undetermined	none	65,536 rows by 256 columns with no order found; similar tables in files S1-S3 hold 28,000-30,000 rows.
+PMC2831895	1757-2215-3-4-S7.XLS	additional file 8	undetermined	none	As additional file 7.
+PMC2831895	1757-2215-3-4-S8.XLS	additional file 9	undetermined	none	As additional file 7.
+PMC2892140	erq113_00045856-file003.xls	Control vs ambient dry 6h	full-column fill	fill	Data end near row 6,509; a ratio formula copied down the column shows #DIV/0! to the last row.
+PMC2892140	erq113_00045856-file003.xls	Control vs dry cold+24h refresh	full-column fill	fill	Data end near row 6,509; a ratio formula copied down the column shows #DIV/0! to the last row.
+PMC2892140	erq113_00045856-file003.xls	Control vs dry cold+3h refresh	full-column fill	fill	Data end near row 6,509; a ratio formula copied down the column shows #DIV/0! to the last row.
+PMC2892140	erq113_00045856-file003.xls	S0 vs S2	full-column fill	fill	Data end near row 6,509; a ratio formula copied down the column shows #DIV/0! to the last row.
+PMC2892140	erq113_00045856-file003.xls	S0 vs S5	full-column fill	fill	Data end near row 6,509; a ratio formula copied down the column shows #DIV/0! to the last row.
+PMC2990642	msb201080-s2.xls	Dataset 2 (Drosophila)	probable silent loss	order	UniProt accessions in ascending text order from A0ANL0 to Q95029; none of the Q9V or Q9W accessions that would follow.
+PMC3037315	1752-0509-5-13-S3.XLS	FULL	probable silent loss	internal count	Title row: 'the full dataset of 70,874 human protein-protein interactions'; 65,533 data rows held.
+PMC3086830	1752-0509-5-49-S2.XLSX	STRING_PPI_MMOB.txt	full-column fill	fill	About 46,100 closing rows repeat one pair (MMOB6320, MMOB6310). The 19,424 distinct pairs are all symmetric (no pair lacks its reverse), so the real list appears complete.
+PMC3261714	msb201181-s2.xls	peptides	undetermined	none	Peptide export with no order found.
+PMC3261715	msb201184-s3.xls	IMR90 Mix1	undetermined	none	Proteome Discoverer export with no order found.
+PMC3261715	msb201184-s3.xls	IMR90 Mix2	undetermined	none	Proteome Discoverer export with no order found.
+PMC3261715	msb201184-s4.xls	4Skin Mix1	undetermined	none	As s3.
+PMC3261715	msb201184-s4.xls	4Skin Mix2	undetermined	none	As s3.
+PMC3309015	pone.0033759.s004.xls	NC_003197	probable silent loss	blocks	Rows sorted by strand then position; the minus-strand block spans the genome but the plus-strand block stops at 84% of that span; the two blocks fill the sheet exactly.
+PMC3309015	pone.0033759.s004.xls	NC_003198	probable silent loss	blocks	Rows sorted by strand then position; the minus-strand block spans the genome but the plus-strand block stops at 98% of that span; the two blocks fill the sheet exactly.
+PMC3309015	pone.0033759.s005.xls	NC_004631	probable silent loss	blocks	Rows sorted by strand then position; the minus-strand block spans the genome but the plus-strand block stops at 82% of that span; the two blocks fill the sheet exactly.
+PMC3309015	pone.0033759.s005.xls	NC_006511	probable silent loss	blocks	Rows sorted by strand then position; the minus-strand block spans the genome but the plus-strand block stops at 93% of that span; the two blocks fill the sheet exactly.
+PMC3309015	pone.0033759.s006.xls	NC_006905	probable silent loss	blocks	Rows sorted by strand then position; the minus-strand block spans the genome but the plus-strand block stops at 92% of that span; the two blocks fill the sheet exactly.
+PMC3309015	pone.0033759.s006.xls	NC_010102	probable silent loss	blocks	Rows sorted by strand then position; the minus-strand block spans the genome but the plus-strand block stops at 90% of that span; the two blocks fill the sheet exactly.
+PMC3309015	pone.0033759.s007.xls	NC_010067	probable silent loss	blocks	Rows sorted by strand then position; the minus-strand block spans the genome but the plus-strand block stops at 56% of that span; the two blocks fill the sheet exactly.
+PMC3309015	pone.0033759.s007.xls	NC_011147	probable silent loss	blocks	Rows sorted by strand then position; the minus-strand block spans the genome but the plus-strand block stops at 96% of that span; the two blocks fill the sheet exactly.
+PMC3309015	pone.0033759.s008.xls	NC_012125	probable silent loss	blocks	Rows sorted by strand then position; the minus-strand block spans the genome but the plus-strand block stops at 89% of that span; the two blocks fill the sheet exactly.
+PMC3547057	pone.0053915.s001.xls	Annotation-all	probable silent loss	order (identifier coverage)	Identifiers in text order to Unigene68984_All. Of numbers 1-68,984, all 65,535 that sort before the last row are present and none of the 3,449 that sort after it.
+PMC3547057	pone.0053915.s002.xls	FuXingXianZuZhi-vs-JingChaoZuZh	probable silent loss	value sort	Sorted by log2 ratio, descending from 19.86 to 0.82; no negative ratios and no round cut-off at the end.
+PMC3562153	1471-2164-13-700-S3.xls	annotation	probable silent loss	order (identifier coverage)	35,200 CL contig rows, then Unigene rows in text order to Unigene6525_Mpfb2. Of numbers 1-34,194, all 30,333 that sort before the last row are present and none of the 3,861 after it.
+PMC3597546	pcbi.1002968.s014.xls	Sheet1	continued elsewhere	wrap	Columns D-F continue the list (chr14:92,970,400 to chrY, 18,047 rows) where columns A-C stop (chr14:92,961,700).
+PMC3724711	1471-2105-14-229-S1.xls	id_sl_allSL	probable silent loss	order	Swiss-Prot entry names in alphabetical order stop at ECOT_PSEP1.
+PMC3724711	1471-2105-14-229-S2.xls	id_sl_allSL-uniSL	probable silent loss	order	Swiss-Prot entry names in alphabetical order stop at EIF3F_BOMMO.
+PMC3826839	1745-6150-8-28-S2.xls	decoys-drug-like	probable silent loss	order	Decoys grouped by target in alphabetical order from ace to pdgfrb: 30 of the 40 targets of the public DUD benchmark; the 10 that follow (pnp to vegfr2) are absent; no other files.
+PMC3861526	pone.0083530.s014.xlsx	Table S14	probable silent loss	internal count	The 'Annotation statistics' sheet gives gene numbers and percentages implying 90,935 annotated genes (30,324 = 33.35%); 65,535 rows held, sorted by length from 300 to 1,408 bp.
+PMC4231058	pone.0112487.s003.xls	Table S1	undetermined	consecutive identifiers	Quercus_contig_1 to Quercus_contig_65535 with none missing; the files do not say how many contigs exist.
+PMC4382108	pone.0121961.s008.xls	Union_Annotated	probable silent loss	blocks	A maker block (26,144 rows) then an EVM block (39,389 rows), each sorted by scaffold number; maker reaches the highest scaffold (448,814,658) but EVM stops at 448,128,961.
+PMC4432871	srep09729-s3.xls	SuppleTableS2_RPKM	probable silent loss	order (identifier coverage)	Identifiers in text order to c84000. Of numbers 1-84,000 that sort before the last row 66.5% are present; of the 1,774 that sort after it, none (about 1,180 expected).
+PMC4458020	12870_2015_521_MOESM9_ESM.xls	Tsh	probable silent loss	blocks	Chromosome blocks run ch00 to ch04 and stop 5.2 Mb into chromosome 4; sheet 'C' of the same file covers ch00 to ch12 (to 65.4 Mb).
+PMC4802306	srep23440-s2.xls	cor rxn gene pairs	probable silent loss	order	Rows in alphabetical order by reaction stop at MCBTS3 and FACOAL80; the negative-correlation sheets (12,264 and 8,264 rows) end normally.
+PMC4802306	srep23440-s2.xls	cor rxns PCC 0.5	probable silent loss	order	Rows in alphabetical order by reaction stop at MCBTS3 and FACOAL80; the negative-correlation sheets (12,264 and 8,264 rows) end normally.
+PMC4802306	srep23440-s3.xls	Positive Corr Rxns	probable silent loss	order	Alphabetical by reaction, stops at ACChex.
+PMC4802306	srep23440-s4.xls	Positive cor rxn	probable silent loss	order	Alphabetical by reaction, stops at ACChex.
+PMC4807923	pone.0151722.s018.xlsx	Sheet3	probable silent loss	pair count	Bundle-sheath (bs_) and mesophyll (ms_) rows interleaved without order. Other sheets pair every gene or reaction across both cell types (Sheets 5-6: 460 and 460). If Sheet1's 39,634 genes each had both rows, a cut at the limit would leave about 27,090 with both, 11,350 with one and 1,190 with none; observed 27,157, 11,222 and 1,255.
+PMC4807923	pone.0151722.s018.xlsx	Sheet4	probable silent loss	pair count	Bundle-sheath (bs_) and mesophyll (ms_) rows interleaved without order. Other sheets pair every gene or reaction across both cell types (Sheets 5-6: 460 and 460). If Sheet1's 39,634 genes each had both rows, a cut at the limit would leave about 27,090 with both, 11,350 with one and 1,190 with none; observed 27,157, 11,222 and 1,255.
+PMC4819189	srep24069-s2.xls	Pm	probable silent loss	value sort	Sorted by FPKM, descending to 0.92, below the usual 1.0 cut-off; component numbers reach 1,459,869. Weaker evidence.
+PMC4970709	pone.0160279.s001.xlsx	unigene_anot	probable silent loss	order (identifier coverage)	Identifiers in text order to c9835_g1_i1. Of numbers 1-66,474 that sort before the last row 89.7% are present; of the 184 after it, none (about 165 expected).
+PMC4979022	srep31109-s2.xls	Table S3a_GBS SNPs_RS numbers	probable silent loss	blocks	Chromosomes 1-12 in order; chromosome 12 holds 780 rows against 4,048-7,001 for the others.
+PMC4979022	srep31109-s2.xls	Table S3b_GBS SNPs_SS numbers	probable silent loss	blocks	Chromosomes 1-5 in order; chromosome 5 holds 2,695 rows against about 15,000 for the others and ends at 31.25 Mb.
+PMC5059678	srep35151-s1.xls	Spectrum A larva	undetermined	none	Mass spectrum with no header; m/z 660-2,189.
+PMC5059678	srep35151-s2.xls	Spectrum B adult	undetermined	none	Mass spectrum; m/z 700-1,152, narrower than spectrum A, acquisition range not stated in the files.
+PMC5059678	srep35151-s3.xls	Spectrum C aMan-Ia RNAi adult	undetermined	none	As spectrum B.
+PMC5080608	srep35903-s7.xls	Supplementary Table 3	probable silent loss	internal count	Title promises low-methylated (LMR) and unmethylated (UMR) regions; all 65,534 rows are LMRs, sorted by length descending to 66 bp.
+PMC5080608	srep35903-s8.xls	Supplementary Table 4	probable silent loss	internal count	As s7; LMRs only, sorted by length descending to 37 bp.
+PMC5327384	srep43350-s3.xls	Gene Estimations	probable silent loss	internal count	The summary file s2 lists 164,151 genes used across 62 cancer cohorts; the table holds 65,535 rows, and cohorts with thousands of genes used (COAD 11,812; MELA-AU 8,465) have none. Rows are sorted by q-value ascending to 0.98776, above the largest two-sided p-value held (0.98692), which a step-up false discovery rate cannot produce unless larger p-values existed.
+PMC5327544	12864_2017_3596_MOESM5_ESM.xls	1C 2C	probable silent loss	value sort	edgeR results sorted by p-value ascending, ending at 0.56 and 0.78 rather than near 1.
+PMC5327544	12864_2017_3596_MOESM5_ESM.xls	IT2T	probable silent loss	value sort	edgeR results sorted by p-value ascending, ending at 0.56 and 0.78 rather than near 1.
+PMC5453694	pone.0178424.s004.xls	Table S1	undetermined	none	Unigenes in ascending number order to c33060, which is also the largest number; the files do not show whether more existed.
+PMC5524700	41598_2017_6625_MOESM4_ESM.xls	Sheet1	probable silent loss	internal count	Descriptors sorted by r from 0.76 down to 0.33. The summary in MOESM5 gives 68,467 descriptors with r 0.3-0.4; 45,771 are held. Every higher band matches exactly (19, 346, 1,510, 17,889).
+PMC5524700	41598_2017_6625_MOESM5_ESM.xls	Sheet2	probable silent loss	internal count	Identical copy of MOESM4 Sheet1.
+PMC5615131	sph005172369sd4.xlsx	0518_Trinotate_report	undetermined	none	Transcripts in ascending component order to comp160156, which is also the largest number; the files do not show whether more existed.
+PMC5842258	11032_2018_781_MOESM2_ESM.xls	Sheet1	probable silent loss	internal count	Unigene positions sorted by A-genome order, then unplaced unigenes by C-genome order, stopping at C order 34,792 of at least 50,139. The expression matrix MOESM5 lists 94,558 unigenes; all 65,531 held here are among them and 29,027 are absent. MOESM5 and MOESM6 have different columns, so they do not continue the table.
+PMC4008256	12864_2013_7001_MOESM3_ESM.xlsx	A	size record only	re-measured	Size record says 65,536 rows; reading every cell finds the last value far earlier (see sheet-limit-true-rows.tsv).
+PMC4008256	12864_2013_7001_MOESM3_ESM.xlsx	B	size record only	re-measured	Size record says 65,536 rows; reading every cell finds the last value far earlier (see sheet-limit-true-rows.tsv).
+PMC4008256	12864_2013_7001_MOESM3_ESM.xlsx	C	size record only	re-measured	Size record says 65,536 rows; reading every cell finds the last value far earlier (see sheet-limit-true-rows.tsv).
+PMC4008256	12864_2013_7001_MOESM3_ESM.xlsx	D	size record only	re-measured	Size record says 65,536 rows; reading every cell finds the last value far earlier (see sheet-limit-true-rows.tsv).
+PMC4008256	12864_2013_7001_MOESM3_ESM.xlsx	E	size record only	re-measured	Size record says 65,536 rows; reading every cell finds the last value far earlier (see sheet-limit-true-rows.tsv).
+PMC4008256	12864_2013_7001_MOESM3_ESM.xlsx	F	size record only	re-measured	Size record says 65,536 rows; reading every cell finds the last value far earlier (see sheet-limit-true-rows.tsv).
+PMC4008256	12864_2013_7001_MOESM3_ESM.xlsx	G	size record only	re-measured	Size record says 65,536 rows; reading every cell finds the last value far earlier (see sheet-limit-true-rows.tsv).
+PMC4008256	12864_2013_7001_MOESM3_ESM.xlsx	H	size record only	re-measured	Size record says 65,536 rows; reading every cell finds the last value far earlier (see sheet-limit-true-rows.tsv).
+PMC4008256	12864_2013_7001_MOESM3_ESM.xlsx	Legend	size record only	re-measured	Size record says 65,536 rows; reading every cell finds the last value far earlier (see sheet-limit-true-rows.tsv).
+PMC4238357	supp_047225.114_SuppTable2_DiffExpressedCandidates.xlsx	Sheet1	size record only	re-measured	Size record says 65,536 rows; reading every cell finds the last value far earlier (see sheet-limit-true-rows.tsv).
+PMC4365504	ncomms7452-s2.xlsx	Sheet2	size record only	re-measured	Size record says 65,536 rows; reading every cell finds the last value far earlier (see sheet-limit-true-rows.tsv).
+PMC4417316	12870_2015_493_MOESM6_ESM.xlsx	Table 3	size record only	re-measured	Size record says 65,536 rows; reading every cell finds the last value far earlier (see sheet-limit-true-rows.tsv).
+PMC4417316	12870_2015_493_MOESM7_ESM.xlsx	Table 4	size record only	re-measured	Size record says 65,536 rows; reading every cell finds the last value far earlier (see sheet-limit-true-rows.tsv).
+PMC4417316	12870_2015_493_MOESM8_ESM.xlsx	Table S5	size record only	re-measured	Size record says 65,536 rows; reading every cell finds the last value far earlier (see sheet-limit-true-rows.tsv).
+PMC4903003	13073_2016_320_MOESM1_ESM.xlsx	Sample info	size record only	re-measured	Size record says 65,536 rows; reading every cell finds the last value far earlier (see sheet-limit-true-rows.tsv).
+PMC5103461	12864_2016_3244_MOESM4_ESM.xlsx	Mating	size record only	re-measured	Size record says 65,536 rows; reading every cell finds the last value far earlier (see sheet-limit-true-rows.tsv).
+PMC5404923	elife-22679-fig4-data3.xlsx	Hoja1	size record only	re-measured	Size record says 65,536 rows; reading every cell finds the last value far earlier (see sheet-limit-true-rows.tsv).
+PMC5595281	pone.0184056.s001.xlsx	VARIABLES MEANING	size record only	re-measured	Size record says 65,536 rows; reading every cell finds the last value far earlier (see sheet-limit-true-rows.tsv).
+PMC5677368	elife-29908-fig3-data1.xlsx	Sequence extracts	size record only	re-measured	Size record says 65,536 rows; reading every cell finds the last value far earlier (see sheet-limit-true-rows.tsv).
+PMC6035795	13100_2018_127_MOESM4_ESM.xlsx	Página1	size record only	re-measured	Size record says 65,536 rows; reading every cell finds the last value far earlier (see sheet-limit-true-rows.tsv).
+PMC6122137	pone.0202214.s003.xlsx	Sheet1	size record only	re-measured	Size record says 65,536 rows; reading every cell finds the last value far earlier (see sheet-limit-true-rows.tsv).

@@ -1,0 +1,27 @@
+{
+  "pmcid": "PMC6765407",
+  "sha256": {
+    "NIHMS1536533-supplement-4.xlsx": "d51b3eff8a7136203f053d79b6f104ffde2380f991f072fd36cc733a2ed41c18",
+    "NIHMS1536533-supplement-5.xlsx": "2bb2b616cc96481240a3615445a3dab57231ca2e78941d709019041dadf75205",
+    "NIHMS1536533-supplement-6.xlsx": "7c49493577af20329a28ee1e91e8bec4911a7b76d858ef3780825b5cbfaca3fd"
+  },
+  "results": {
+    "reference_classes_observed": 38,
+    "reference_classes_complete": 37,
+    "last_reference_class_rows": 12648,
+    "rows_per_complete_class": 27998,
+    "reference_data_rows": 1048574,
+    "reference_expected_rows": 1763874,
+    "reference_missing_rows": 715300,
+    "posterior_spot_block_sizes": {
+      "63": 16644,
+      "3": 1
+    },
+    "spot_blocks_with_exact_same_order_as_first": 16644,
+    "types_in_first_posterior_block": 63,
+    "types_missing_entirely_from_reference": 25,
+    "missing_reference_types_in_primary_output": 25,
+    "primary_assignments_to_those_types": 16632,
+    "primary_assignment_rows": 69143
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "after2022": 35,
+  "any_reader": 106,
+  "article_check_classes": {
+    "continued elsewhere": 11,
+    "deliberate fill": 60,
+    "probable silent loss": 93,
+    "undetermined": 84
+  },
+  "both": 80,
+  "first": 92,
+  "first_or_second": 104,
+  "hashed_files": 122,
+  "independent_agree": 12,
+  "judgments": 248,
+  "reviewed_articles": 244,
+  "roles": {
+    "ancillary": 1,
+    "core": 38,
+    "resource": 8,
+    "result": 45
+  },
+  "stages": {
+    "Broader analysis evidenced": 8,
+    "Broader source available": 1,
+    "Restricted analysis supported": 1,
+    "Unresolved": 82
+  }
+}

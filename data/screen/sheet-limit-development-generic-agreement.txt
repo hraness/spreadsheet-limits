@@ -1,0 +1,7 @@
+hand class -> generic suggestion: count
+  continued elsewhere -> continued elsewhere: 1
+  full-column fill -> full-column fill: 6
+  probable silent loss -> probable silent loss: 13
+  probable silent loss -> undetermined: 29
+  undetermined -> undetermined: 14
+agreement 34 of 63 tables

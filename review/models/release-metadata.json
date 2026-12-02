@@ -1,0 +1,168 @@
+{
+  "retrieved_utc": "2026-12-02T18:08:25+00:00",
+  "records": [
+    {
+      "project": "Data Provenance",
+      "index_url": "https://api.openalex.org/works/https://doi.org/10.1038/s42256-024-00878-8?select=id,doi,display_name,publication_year,type,cited_by_count",
+      "openalex_response": {
+        "id": "https://openalex.org/W4402057292",
+        "doi": "https://doi.org/10.1038/s42256-024-00878-8",
+        "display_name": "A large-scale audit of dataset licensing and attribution in AI",
+        "publication_year": 2024,
+        "type": "article",
+        "cited_by_count": 330
+      },
+      "github_api": "https://api.github.com/repos/Data-Provenance-Initiative/Data-Provenance-Collection",
+      "github_fields": {
+        "full_name": "Data-Provenance-Initiative/Data-Provenance-Collection",
+        "description": null,
+        "homepage": null,
+        "topics": [],
+        "default_branch": "main",
+        "has_pages": false,
+        "html_url": "https://github.com/Data-Provenance-Initiative/Data-Provenance-Collection"
+      },
+      "first_tag_returned": "v1.1.0",
+      "first_published_release_returned": {
+        "tag_name": "v1.1.0",
+        "published_at": "2024-06-11T23:05:03Z",
+        "html_url": "https://github.com/Data-Provenance-Initiative/Data-Provenance-Collection/releases/tag/v1.1.0"
+      },
+      "commit": "ce6662deccf011574427b6f112df479d261960b8",
+      "commit_date": "2025-03-26T02:46:12Z",
+      "readme_permalink": "https://github.com/Data-Provenance-Initiative/Data-Provenance-Collection/blob/ce6662deccf011574427b6f112df479d261960b8/README.md",
+      "readme_raw_sha256": "db4c35a5f4f2b17a14680fc1c6854a6f36f82a930c6dfffa4f0297b5ea7dd4f1"
+    },
+    {
+      "project": "scPerturb",
+      "index_url": "https://api.openalex.org/works/https://doi.org/10.1038/s41592-023-02144-y?select=id,doi,display_name,publication_year,type,cited_by_count",
+      "openalex_response": {
+        "id": "https://openalex.org/W4391262585",
+        "doi": "https://doi.org/10.1038/s41592-023-02144-y",
+        "display_name": "scPerturb: harmonized single-cell perturbation data",
+        "publication_year": 2024,
+        "type": "article",
+        "cited_by_count": 306
+      },
+      "github_api": "https://api.github.com/repos/sanderlab/scPerturb",
+      "github_fields": {
+        "full_name": "sanderlab/scPerturb",
+        "description": "scPerturb: A resource and a python/R tool for single-cell perturbation data",
+        "homepage": "http://www.sanderlab.org/scPerturb/",
+        "topics": [
+          "cite-seq",
+          "database",
+          "perturbation",
+          "python",
+          "r",
+          "scatac-seq",
+          "science",
+          "scrna-seq",
+          "single-cell",
+          "statistics"
+        ],
+        "default_branch": "master",
+        "has_pages": true,
+        "html_url": "https://github.com/sanderlab/scPerturb"
+      },
+      "first_tag_returned": "v0.1.0",
+      "first_published_release_returned": {
+        "tag_name": "v0.1.0",
+        "published_at": "2023-12-22T15:11:23Z",
+        "html_url": "https://github.com/sanderlab/scPerturb/releases/tag/v0.1.0"
+      },
+      "commit": "b69f72a070a92bcbaf41e7f9897b11598109ab48",
+      "commit_date": "2025-02-25T16:38:01Z",
+      "readme_permalink": "https://github.com/sanderlab/scPerturb/blob/b69f72a070a92bcbaf41e7f9897b11598109ab48/README.md",
+      "readme_raw_sha256": "24031469c70f41d540502026cd0e847accd3cee35eff367e3a0ed692f3b3a7e0"
+    },
+    {
+      "project": "Open Problems",
+      "index_url": "https://api.openalex.org/works/https://doi.org/10.1038/s41587-025-02694-w?select=id,doi,display_name,publication_year,type,cited_by_count",
+      "openalex_response": {
+        "id": "https://openalex.org/W4411900437",
+        "doi": "https://doi.org/10.1038/s41587-025-02694-w",
+        "display_name": "Defining and benchmarking open problems in single-cell analysis",
+        "publication_year": 2025,
+        "type": "article",
+        "cited_by_count": 109
+      },
+      "github_api": "https://api.github.com/repos/openproblems-bio/nbt2025-manuscript",
+      "github_fields": {
+        "full_name": "openproblems-bio/nbt2025-manuscript",
+        "description": null,
+        "homepage": null,
+        "topics": [],
+        "default_branch": "main",
+        "has_pages": false,
+        "html_url": "https://github.com/openproblems-bio/nbt2025-manuscript"
+      },
+      "first_tag_returned": null,
+      "first_published_release_returned": null,
+      "commit": "1a271f9180e90be846bb9bceb8534a2c5c47d6de",
+      "commit_date": "2025-06-26T09:46:48Z",
+      "readme_permalink": "https://github.com/openproblems-bio/nbt2025-manuscript/blob/1a271f9180e90be846bb9bceb8534a2c5c47d6de/README.md",
+      "readme_raw_sha256": "9c65fb94c4529156b8514c69259539802b8b5e8538f6e858c1072af558461755"
+    },
+    {
+      "project": "DataComp",
+      "index_url": "https://api.openalex.org/works/https://doi.org/10.52202/075280-1179?select=id,doi,display_name,publication_year,type,cited_by_count",
+      "openalex_response": {
+        "id": "https://openalex.org/W7133195915",
+        "doi": "https://doi.org/10.52202/075280-1179",
+        "display_name": "DataComp: In search of the next generation of multimodal datasets",
+        "publication_year": 2023,
+        "type": "conference-paper",
+        "cited_by_count": 998
+      },
+      "github_api": "https://api.github.com/repos/mlfoundations/datacomp",
+      "github_fields": {
+        "full_name": "mlfoundations/datacomp",
+        "description": "DataComp: In search of the next generation of multimodal datasets",
+        "homepage": "http://datacomp.ai/",
+        "topics": [],
+        "default_branch": "main",
+        "has_pages": false,
+        "html_url": "https://github.com/mlfoundations/datacomp"
+      },
+      "first_tag_returned": null,
+      "first_published_release_returned": null,
+      "commit": "4a8df1992566ef8334773f7152e1855b1f716162",
+      "commit_date": "2025-04-28T21:59:23Z",
+      "readme_permalink": "https://github.com/mlfoundations/datacomp/blob/4a8df1992566ef8334773f7152e1855b1f716162/README.md",
+      "readme_raw_sha256": "67a127bf3072e9d215cadf1dd9641092ce2d8402cb148ab100a9d94cba4bc336"
+    },
+    {
+      "project": "SWE-bench",
+      "index_url": "https://api.openalex.org/works/https://doi.org/10.48550/arxiv.2310.06770?select=id,doi,display_name,publication_year,type,cited_by_count",
+      "openalex_response": {
+        "id": "https://openalex.org/W4387561453",
+        "doi": "https://doi.org/10.48550/arxiv.2310.06770",
+        "display_name": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+        "publication_year": 2024,
+        "type": "conference-paper",
+        "cited_by_count": 2859
+      },
+      "github_api": "https://api.github.com/repos/SWE-bench/SWE-bench",
+      "github_fields": {
+        "full_name": "SWE-bench/SWE-bench",
+        "description": "SWE-bench: Can Language Models Resolve Real-world Github Issues?",
+        "homepage": "https://www.swebench.com",
+        "topics": [
+          "benchmark",
+          "language-model",
+          "software-engineering"
+        ],
+        "default_branch": "main",
+        "has_pages": true,
+        "html_url": "https://github.com/SWE-bench/SWE-bench"
+      },
+      "first_tag_returned": "v5.0.1",
+      "first_published_release_returned": null,
+      "commit": "02e7a74ffd0b707aab73d203fe87bdc7c76afc8e",
+      "commit_date": "2026-09-02T01:50:34Z",
+      "readme_permalink": "https://github.com/SWE-bench/SWE-bench/blob/02e7a74ffd0b707aab73d203fe87bdc7c76afc8e/README.md",
+      "readme_raw_sha256": "06841624d7b5130dfe3cc6714642e9a8fd2a608c95c66ae0180e409f12b73aaa"
+    }
+  ]
+}

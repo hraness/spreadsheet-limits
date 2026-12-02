@@ -1,0 +1,15 @@
+pmcid	class	note	evidence
+PMC6458308	probable silent loss		Five sheets of gene activity in alphabetical order, each stopping at the gene PRDM15; no gene name after P appears.
+PMC12398958	probable silent loss		A gene activity table in alphabetical order that stops at GNG3; no gene name after G appears.
+PMC12574892	probable silent loss		The student file lists students in country-number order and stops partway through Argentina, the third country; the school file stops in Serbia, in the same order.
+PMC9170612	probable silent loss		Genes in order of their database number stop at ENSG00000196860; human gene numbers run well past ENSG00000280000, and none of the mitochondrial genes appears. The file's second sheet, sorted by p-value, holds exactly the same 16,382 genes.
+PMC7170895	probable silent loss		A sheet named RMA_MES83_ALLdata, sorted by the size of one change, stops at a 1.04-fold change; every one of its 16,383 rows changes in the same direction in that comparison.
+PMC11733543	probable silent loss		A table of genes sorted by p-value stops at p = 0.73; p-values run to 1, and the table already includes many genes with no real change.
+PMC4105591	probable silent loss		A sheet named for a 63,000-marker cat DNA chip holds 16,383 markers; chromosomes 1 to 4 have 3,183 to 5,592 markers each, chromosomes 5 to 18 have 1 to 30 each.
+PMC6964824	probable silent loss		The table runs through every chromosome once, starts a second pass, and stops in the third chromosome of that pass.
+PMC4397815	undetermined	consistent with a cut; judging it needs outside knowledge	Two sheets of sea-anemone gene notes, each in numbered order, both stop at exactly 16,384 rows.
+PMC4408573	undetermined	consistent with a cut; judging it needs outside knowledge	Land-snail gene clusters stop at cluster 17,109, and none of the single genes that this naming scheme lists after the clusters appears.
+PMC13602260	undetermined	consistent with a cut; judging it needs outside knowledge	Six tables of genes from a newly assembled set of a worm's active genes, roughly in order of p-value, all stop at exactly 16,384 rows, among genes marked as not changed; the files do not say how many genes the set holds.
+PMC11131991	undetermined	could not be judged	
+PMC1386695	undetermined	could not be judged	
+PMC9868253	undetermined	could not be judged	

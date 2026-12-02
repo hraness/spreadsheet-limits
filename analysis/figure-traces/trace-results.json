@@ -1,0 +1,86 @@
+{
+  "PMC9107348": {
+    "release_genes": 19177,
+    "deposited_gene_labels_matching_release_prefix": 16383,
+    "matched_prefix_values_across_24_lines": 393192,
+    "max_source_abs_error": 4.999890279577812e-09,
+    "unique_profiles_reproduced": 500,
+    "max_profile_abs_error": 1.7819465717569733e-08,
+    "minimum_nonzero_lines_sensitivity": {
+      "0": {
+        "deposit": {
+          "eligible": 16383,
+          "matched_published_500": 500,
+          "selected_beyond_deposit": 0
+        },
+        "full_release": {
+          "eligible": 19177,
+          "matched_published_500": 444,
+          "selected_beyond_deposit": 56
+        }
+      },
+      "5": {
+        "deposit": {
+          "eligible": 14756,
+          "matched_published_500": 498,
+          "selected_beyond_deposit": 0
+        },
+        "full_release": {
+          "eligible": 16809,
+          "matched_published_500": 446,
+          "selected_beyond_deposit": 54
+        }
+      },
+      "6": {
+        "deposit": {
+          "eligible": 14403,
+          "matched_published_500": 489,
+          "selected_beyond_deposit": 0
+        },
+        "full_release": {
+          "eligible": 16347,
+          "matched_published_500": 446,
+          "selected_beyond_deposit": 54
+        }
+      }
+    }
+  },
+  "PMC12277360": {
+    "figure_sample_positions": {
+      "Young": 214,
+      "Aging I": 164,
+      "Old": 300
+    },
+    "appendix_sample_headers": {
+      "Young": 213,
+      "Aging I": 164,
+      "Old": 253
+    },
+    "figure_pathways": 60,
+    "appendix_distinct_pathways": 59,
+    "appendix_pathways_by_group": {
+      "Young": 5,
+      "Aging I": 21,
+      "Old": 33
+    },
+    "figure_only_pathways": [
+      "ko00620"
+    ],
+    "appendix_only_pathways": []
+  },
+  "PMC11271586": {
+    "model_draw_rows": 6532000,
+    "sheet_draw_rows": 1048575,
+    "absent_row_coordinates": 5483425,
+    "matching_cells_per_column": {
+      "LogBiomassKGMean": 1048575,
+      "LogFecunditySD": 1048575,
+      ".row": 1048575,
+      ".chain": 1048575,
+      ".iteration": 1048575,
+      ".draw": 1048575,
+      ".prediction": 0
+    },
+    "relative_and_absolute_tolerance": 1e-12
+  }
+}

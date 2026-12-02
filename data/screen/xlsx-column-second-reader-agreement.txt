@@ -1,0 +1,26 @@
+Second reader for the .xlsx tables cut at 256 columns: 24 articles (all of them)
+  four classes: agree on 22 of 24 (92%), Cohen's kappa 0.85
+  loss against the rest: agree on 23 of 24 (96%), Cohen's kappa 0.90
+  first reader's losses 8, second reader's 7, both 7
+  losses both readers call losses: 7 articles -> archive about 66 (95% interval 26 to 135)
+  of those, with a kind from (a) to (e) named by both readers: 3 articles -> archive about 28 (95% interval 6 to 82)
+  either reader's losses: 8 articles -> archive about 75 (95% interval 32 to 148)
+  first reader -> second reader (articles):
+    undetermined -> undetermined: 13
+    probable silent loss -> probable silent loss: 7
+    continued elsewhere -> continued elsewhere: 1
+    full-row fill -> full-row fill: 1
+    full-row fill -> undetermined: 1
+    probable silent loss -> undetermined: 1
+  every disagreement (second reader's order, PMC identifier, first class [kinds] -> second class [kinds]):
+    11 PMC3650076: full-row fill [] -> undetermined []
+       first reader: DV-IDENTITY-0 sheets: error values (#VALUE!, #REF!), zeros and text repeating every 10 columns.
+       second reader: Both worksheets at column 256, 'DV-IDENTITY-0' in pone.0064146.s001.xlsx and in pone.0064146.s002.xlsx (11 rows each, still ending at 256 in the new download), hold no labels, only #VALUE!, #REF!, 0 and a few base64-like tokens. Their fixed cell patterns (10 cells in s001, 18 in s002) run off column 256 and carry on at column 1 of the next row, with the phase shifted by exactly 256 mod the period (for example, s001 row 1 ends with 5 #VALUE! and row 2 starts with 3 #VALUE!, then #REF!, then a token). Some rows end early (columns 30 and 76; 7 and 88), so this is a stream wrapped at 256 by design: nothing is cut, it is not continued elsewhere (no shared labels) and not a single copied value, and none of (a) to (i) applies.
+    20 PMC5508533: probable silent loss [g] -> undetermined []
+       first reader: A gene-set table: four of the 18 rows that hold 254 genes out to column 256 are in alphabetical order and end before S (KRIVTSOV_HSC at DDX5, KRIVTSOV_SELF-RENEWAL at PTGS1, Somervaille.HIGHLSC_DN at MALT1, cell_cycle_Whitfield at FLJ20280). The longest rows that stop earlier hold 246, 249 and 251 genes.
+       second reader: supplement-5 Sheet1 (Supplementary Table 3, one gene set per row: set name, annotation, then genes across the row) has 18 of 111 rows reaching column 256 against 3 ending at 240-255, but no kind is shown: no numbered headers and no count column (B3 none), the only numbers in its text are the year 2010, the five 256-reaching rows in B4 (rows 3, 11, 13, 14, 26) are not alphabetical and the other 13 are not shown, and the rows follow no single internal order. The only other list of the same genes (row 7, MSI2_SHRNA_UP_FC0.8, 93 genes) lies wholly within rows 3-4, and supplement-6 and -15 column 1 are larger, unordered gene lists (50%, 48% same order) rather than the items of a cut row.
+  agreements on a loss with different kinds:
+    14 PMC12277360: first [f], second [d]
+    15 PMC9033840: first [d], second [d;f]
+    17 PMC10988632: first [f, g], second [d;f;g]
+    18 PMC12366265: first [b], second [b;d]
