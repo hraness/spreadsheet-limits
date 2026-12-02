@@ -29,15 +29,13 @@ We inspected the full texts of all 12 indexed records that cite James et al. The
 
 ## Reproduce the comparisons
 
-Retrieve the files in the [source manifest](sources.tsv). The [annotation analysis](annotation_replay.py) and its [source list](annotation-sources.tsv) examine how release and gene identifiers affect the result. The required libraries for the cluster replay are openpyxl 3.1.5, NumPy 2.3.5 and SciPy 1.16.3. The archived Bioconductor tarball contains `org.Hs.eg.db/inst/extdata/org.Hs.eg.sqlite`. From this directory, run the following command with the files at the indicated paths.
+Install openpyxl 3.1.5, NumPy 2.3.5, SciPy 1.16.3 and xlrd 2.0.1. From this directory, save the three [source files](sources.tsv) named S5.xlsx, S6.csv and CCLE_expression.csv under `inputs/` using the local names shown in the manifest. The helper downloads the remaining supplements and four historical Bioconductor databases, verifies their hashes and extracts the SQLite databases into the same directory. The [annotation source manifest](annotation-sources.tsv) identifies the archive member and the digest of each database.
 
 ```sh
-python replay_pathways.py S5.xlsx S6.csv CCLE_expression.csv S7.csv S8.csv org.Hs.eg.sqlite > reproduced.json
+python fetch_annotations.py inputs
+python replay_pathways.py inputs/S5.xlsx inputs/S6.csv inputs/CCLE_expression.csv inputs/S7.csv inputs/S8.csv inputs/DB3.11.4.sqlite > reproduced.json
 python -c 'import json; assert json.load(open("reproduced.json")) == json.load(open("results.json"))'
+python annotation_replay.py inputs/S5.xlsx inputs/S6.csv inputs/CCLE_expression.csv inputs/S7.csv inputs/S8.csv inputs/TCGA-S3.xls inputs/TCGA-S4.xls inputs/DB3.11.4.sqlite inputs/DB3.13.0.sqlite inputs/DB3.14.0.sqlite inputs/DB3.15.0.sqlite > annotation-check.json
 ```
 
-For the annotation check, retrieve the four versioned Bioconductor databases and the two tumor control spreadsheets in the annotation manifest. The helper `python fetch_annotations.py inputs` retrieves the verified annotation archives, S7, S8 and the two tumor control spreadsheets. Supply the extracted SQLite files in ascending version order. The control workbooks additionally require xlrd 2.0.1.
-
-```sh
-python annotation_replay.py S5.xlsx S6.csv CCLE_expression.csv S7.csv S8.csv TCGA-S3.xls TCGA-S4.xls DB3.11.4.sqlite DB3.13.0.sqlite DB3.14.0.sqlite DB3.15.0.sqlite > annotation-check.json
-```
+The [archived annotation calculations](annotation-results.json) report all 32 supplementary terms across all three filtering rules and identify the 15 displayed terms. Different BLAS or SciPy builds can differ at floating-point precision. The workflow compares adjusted probabilities within 1e-10. [Hosted calculation](https://github.com/hraness/spreadsheet-limits/actions/runs/46963593461)

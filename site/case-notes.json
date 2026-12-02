@@ -1,7 +1,7 @@
 {
   "PMC6765407": {
     "question": "Could the published spreadsheet account for the cell types used by SPARK-X?",
-    "answer": "Only 38 of the 63 reference cell types have any representation in Supplementary Table 4. In Zhu et al.’s archived SPARK-X input, 57,584 of 103,602 analyzed locations carry one of the other 25 labels. Replaying the two versions of the analysis recovers 36 and 66 significant genes, with 35 shared. These measurements identify a broader source of assignments for this later result.",
+    "answer": "Only 38 of the 63 reference cell types have any representation in Supplementary Table 4. In Zhu et al.’s archived SPARK-X input, 57,584 of 103,602 analyzed locations carry one of the other 25 labels. Recalculating discoveries from the archived model and permutation scores recovers 36 adjusted and 66 unadjusted calls, with 35 shared. These measurements identify a broader source of assignments for this later result.",
     "source": "https://doi.org/10.1186/s13059-021-02404-0",
     "sourceLabel": "Zhu et al., SPARK-X",
     "report": "spatial",
@@ -33,7 +33,7 @@
     "sourceLabel": "DepMap Public 21Q4",
     "report": "ovarian",
     "loss": "Table S5 stops at row 16,384 after a heading and 16,383 expression profiles. The upstream DepMap release contains 19,177 genes, placing 2,794 genes beyond the end of the shared table.",
-    "description": "James ovarian-cancer heatmap audit. Restoring 2,794 omitted genes replaces 56 of 500 profiles and changes two supplementary pathway significance decisions."
+    "description": "James ovarian-cancer heatmap audit. Restoring 2,794 omitted genes replaces 56 of 500 profiles. Two supplementary pathways cross 0.01 in the reconstructions."
   },
   "PMC13041278": {
     "question": "What happens if the public p values are adjusted again?",
