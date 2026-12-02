@@ -15,12 +15,12 @@ import time
 import urllib.request
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
-from html.parser import HTMLParser
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import quote
 
 from search import UA, write_table
+from notice_text import publisher_text
 
 FORMAL_TITLE = re.compile(
     r"^\W*(?:(?:an?|the|author'?s?|publisher'?s?|editor'?s?|editorial|formal|notice of|notice:|republication and)\s+){0,4}(?:correction|erratum|corrigendum|addendum|retraction|expression of concern)\b|\b(?:corrigendum|erratum|retraction notice)\b|\bcorrection(?:\s+notice)?\W*$|^error(?:s)? (?:in|to)\b",
@@ -67,29 +67,6 @@ def flat(text):
     return " ".join(html.unescape(re.sub(r"<[^>]*>", " ", text or "")).split())
 
 
-class TextParagraphs(HTMLParser):
-    def __init__(self):
-        super().__init__(convert_charrefs=True)
-        self.current = None
-        self.paragraphs = []
-
-    def handle_starttag(self, tag, attrs):
-        if tag == "p":
-            self.handle_endtag("p")
-            self.current = []
-
-    def handle_endtag(self, tag):
-        if tag == "p" and self.current is not None:
-            text = " ".join("".join(self.current).split())
-            if text:
-                self.paragraphs.append(text)
-            self.current = None
-
-    def handle_data(self, data):
-        if self.current is not None:
-            self.current.append(data)
-
-
 def get(url, max_bytes=9_000_000):
     req = urllib.request.Request(
         url, headers={"User-Agent": UA, "Accept": "application/xml,text/html,*/*"}
@@ -127,7 +104,19 @@ def xml_paragraphs(data):
     return root.get("article-type", ""), paragraphs
 
 
-def prepare(r, cache, abstracts):
+def pmc_text(data, url):
+    article_type, paragraphs = xml_paragraphs(data)
+    if paragraphs:
+        return dict(
+            origin="PMC full text",
+            url=url,
+            sha=hashlib.sha256(data).hexdigest(),
+            article_type=article_type,
+            paragraphs=paragraphs,
+        )
+
+
+def prepare(r, cache, abstracts, assessments):
     key = r["record"]
     formal = FORMAL_TYPE.search(r["pubtype"]) or FORMAL_TITLE.search(r["title"])
     out = dict(
@@ -147,9 +136,22 @@ def prepare(r, cache, abstracts):
         return out, []
     token = hashlib.sha256(key.encode()).hexdigest()[:20]
     stored = cache / "texts" / (token + ".json.gz")
-    if stored.exists():
+    obj = None
+    if r["pmcid"]:
+        pmc = r["pmcid"]
+        local_xml = cache / "identifiers" / (pmc + ".xml")
+        if local_xml.exists():
+            obj = pmc_text(
+                local_xml.read_bytes(),
+                f"https://pmc-oa-opendata.s3.amazonaws.com/{pmc}.1/{pmc}.1.xml",
+            )
+    if obj is None and stored.exists():
         obj = json.loads(gzip.decompress(stored.read_bytes()))
-    else:
+    if obj is not None and obj["origin"] == "publisher paragraphs":
+        obj = publisher_text(
+            cache, r["doi"], "https://doi.org/" + quote(r["doi"], safe="/"), get
+        )
+    if obj is None:
         obj = dict(origin="", url="", sha="", article_type="", paragraphs=[])
         if r["pmcid"]:
             pmc = r["pmcid"]
@@ -160,17 +162,11 @@ def prepare(r, cache, abstracts):
             for url in full_urls:
                 try:
                     data, final = get(url)
-                    ty, paragraphs = xml_paragraphs(data)
+                    full_text = pmc_text(data, url)
                 except (HTTPError, URLError, OSError, ValueError, ET.ParseError):
                     continue
-                if paragraphs:
-                    obj = dict(
-                        origin="PMC full text",
-                        url=url,
-                        sha=hashlib.sha256(data).hexdigest(),
-                        article_type=ty,
-                        paragraphs=paragraphs,
-                    )
+                if full_text:
+                    obj = full_text
                     break
         # A substantive abstract can itself be the official notice, especially for brief errata.
         if not obj["paragraphs"]:
@@ -191,36 +187,7 @@ def prepare(r, cache, abstracts):
         if not obj["paragraphs"] and r["doi"]:
             url = "https://doi.org/" + quote(r["doi"], safe="/")
             try:
-                data, final = get(url)
-                if b"<html" in data[:65536].lower() and not any(
-                    x in data[:3000].lower()
-                    for x in (
-                        b"captcha",
-                        b"just a moment",
-                        b"checking your browser",
-                        b"enable javascript and cookies",
-                    )
-                ):
-                    parser = TextParagraphs()
-                    parser.feed(data.decode("utf-8", errors="replace"))
-                    relevant = [
-                        p
-                        for p in parser.paragraphs
-                        if len(p) > 45
-                        and re.search(
-                            r"\b(?:original|corrigendum|erratum|correction|corrected|we reported|authors wish|authors regret|retract\w*)\b",
-                            p,
-                            re.I,
-                        )
-                    ]
-                    if relevant:
-                        obj = dict(
-                            origin="publisher paragraphs",
-                            url=final,
-                            sha=hashlib.sha256(data).hexdigest(),
-                            article_type="",
-                            paragraphs=relevant,
-                        )
+                obj = publisher_text(cache, r["doi"], url, get)
             except (HTTPError, URLError, OSError, ValueError):
                 pass
         stored.write_bytes(
@@ -228,7 +195,7 @@ def prepare(r, cache, abstracts):
         )
     public_url = (
         "https://doi.org/" + r["doi"]
-        if obj["origin"] == "publisher paragraphs"
+        if obj["origin"].startswith("publisher")
         else obj["url"]
     )
     out.update(
@@ -238,6 +205,18 @@ def prepare(r, cache, abstracts):
         notice_article_type=obj["article_type"],
         paragraphs=len(obj["paragraphs"]),
     )
+    review = assessments.get(key)
+    if review:
+        digest = hashlib.sha256("\n".join(obj["paragraphs"]).encode()).hexdigest()
+        if digest != review["paragraphs_sha256"]:
+            out["stage"] = "changed_text_needs_review"
+            return out, []
+        if review["assessment"] == "Research or methods text":
+            out["stage"] = "article_not_a_notice"
+            return out, []
+        if review["assessment"] == "No notice details":
+            out["stage"] = "no_usable_notice_text"
+            return out, []
     # Research articles using “correction” in the statistical/methodological sense are kept in the ledger.
     if (
         obj["article_type"]
@@ -291,13 +270,15 @@ def prepare(r, cache, abstracts):
 def main(cache, output, workers):
     (cache / "texts").mkdir(exist_ok=True)
     abstracts = json.loads((cache / "abstracts.json").read_text())
+    with (Path(__file__).parent / "text-assessments.tsv").open() as f:
+        assessments = {r["record"]: r for r in csv.DictReader(f, delimiter="\t")}
     with (cache / "metadata.tsv").open() as f:
         rows = list(csv.DictReader(f, delimiter="\t"))
     out = []
     passages = {}
     with ThreadPoolExecutor(workers) as pool:
         for i, (r, p) in enumerate(
-            pool.map(lambda x: prepare(x, cache, abstracts), rows), 1
+            pool.map(lambda x: prepare(x, cache, abstracts, assessments), rows), 1
         ):
             out.append(r)
             if p:

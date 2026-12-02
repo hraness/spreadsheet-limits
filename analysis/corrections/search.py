@@ -7,10 +7,12 @@ import json
 import re
 import time
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
+from xml.etree import ElementTree as ET
 
 HERE = Path(__file__).resolve().parent
 UA = "Spreadsheet data integrity research (https://github.com/hraness/spreadsheet-limits)"
@@ -53,6 +55,51 @@ def result(doi="", pmid="", pmcid="", title="", year="", pubtype="", abstract=""
         "pubtype": pubtype,
         "abstract": abstract,
     }
+
+
+def archive_identifiers(hits, cache, output):
+    """Look up DOI-less PMC articles in their versioned XML before joining indexes."""
+    xml_dir = cache / "identifiers"
+    xml_dir.mkdir(exist_ok=True)
+    known = {row["pmcid"] for _, row in hits if row["doi"] and row["pmcid"]}
+    missing = sorted({row["pmcid"] for _, row in hits if row["pmcid"]} - known)
+
+    def retrieve(pmcid):
+        url = f"https://pmc-oa-opendata.s3.amazonaws.com/{pmcid}.1/{pmcid}.1.xml"
+        path = xml_dir / (pmcid + ".xml")
+        receipt = dict(pmcid=pmcid, pmid="", doi="", status="", url=url, sha256="")
+        try:
+            if not path.exists():
+                path.write_bytes(fetch(url))
+        except HTTPError as error:
+            if error.code not in (403, 404, 410):
+                raise
+            receipt["status"] = f"HTTP {error.code}"
+            return receipt
+        raw = path.read_bytes()
+        ids = {
+            el.get("pub-id-type"): el.text.strip()
+            for el in ET.fromstring(raw).findall("./front/article-meta/article-id")
+            if el.text
+        }
+        if ids.get("pmcid", pmcid) != pmcid:
+            raise ValueError("Unexpected archived identifier for " + pmcid)
+        receipt.update(
+            pmid=ids.get("pmid", ""),
+            doi=ids.get("doi", "").lower(),
+            status="retrieved",
+            sha256=hashlib.sha256(raw).hexdigest(),
+        )
+        return receipt
+
+    with ThreadPoolExecutor(5) as pool:
+        receipts = list(pool.map(retrieve, missing))
+    write_table(
+        output / "identifier-links.tsv",
+        ["pmcid", "pmid", "doi", "status", "url", "sha256"],
+        receipts,
+    )
+    return {r["pmcid"]: r for r in receipts}
 
 
 def main(cache, output):
@@ -157,8 +204,12 @@ def main(cache, output):
                     ids = {i["idtype"]: i["value"] for i in r.get("articleids", [])}
                     row = result(
                         ids.get("doi", ""),
-                        ids.get("pubmed", uid if db == "pubmed" else ""),
-                        ids.get("pmc", "PMC" + uid if db == "pmc" else ""),
+                        (ids.get("pubmed") or uid)
+                        if db == "pubmed"
+                        else ids.get("pmid", ""),
+                        (ids.get("pmcid") or "PMC" + uid)
+                        if db == "pmc"
+                        else ids.get("pmc", ""),
                         r.get("title", ""),
                         r.get("pubdate", "")[:4],
                         "|".join(r.get("pubtype", [])),
@@ -195,6 +246,17 @@ def main(cache, output):
             dict(query=label, service=source, service_hits=total, retained=extracted)
         )
         print(label, extracted, total, flush=True)
+    extra = archive_identifiers(hits, cache, output)
+    for _, row in hits:
+        if row["pmcid"] in extra:
+            source = extra[row["pmcid"]]
+            for field in ("doi", "pmid"):
+                if row[field] and source[field] and row[field] != source[field]:
+                    raise ValueError(
+                        "Conflicting archive identifier for " + row["pmcid"]
+                    )
+                row[field] = row[field] or source[field]
+
     # Compare aliases across sources. A record with PMID but no DOI must merge with its DOI-rich entry.
     parent = {}
 

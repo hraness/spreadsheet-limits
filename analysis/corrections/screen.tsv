@@ -118,7 +118,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1002/nbm.70368	metadata_not_a_notice					0			
 10.1002/pbc.29405	metadata_not_a_notice					0			
 10.1002/pds.3789	metadata_not_a_notice					0			
-10.1002/pds.70434	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/42449494/	e7c8a41eab65656c43b7561d56fdbd1be191d563d0ca9893ccf0a195e4e1b312		1			
+10.1002/pds.70434	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/42449494/	e7c8a41eab65656c43b7561d56fdbd1be191d563d0ca9893ccf0a195e4e1b312		1			
 10.1002/pld3.525	no_usable_notice_text					0			
 10.1002/pro.3585	no_usable_notice_text					0			
 10.1002/psp4.12539	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC7577014.1/PMC7577014.1.xml	bf9e53153b9179dcffdc43142ecdb1f1863eef4aac5febedfa42510102b44e8d	research-article	23	file transfer error	14	
@@ -127,27 +127,27 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1002/rth2.12499	metadata_not_a_notice					0			
 10.1002/smtd.71039	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13706644.1/PMC13706644.1.xml	594899fbb5f67f5c1964b61514fa23f93ddddec070d153cb8a15940c9ce9c234	research-article	66			
 10.1002/ueg2.12434	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC10493344.1/PMC10493344.1.xml	8a6ca2a5d6e8a6af4328da82e79fe7f38fcab69b767962302979ee05ca0150e2	correction	15	table or file omission	1	
-10.1007/978-3-030-17767-6_14	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1007/978-3-030-17767-6_14	5ae578abb57d6a7628cdd19682a3bd3f591f1d8c3c72ca6ef55b233cb8452ed3		1			
-10.1007/978-3-030-57828-2_9	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1007/978-3-030-57828-2_9	8ee980c716e761be112a32e0825ae606e52fc1197600fbc5ca135af2c3301cc8		2			
-10.1007/978-3-319-98334-9_48	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1007/978-3-319-98334-9_48	b8a7a0984df37772793c1ee058eece7271eb629e071148340b9e844b7954a0d7		2			
-10.1007/s00009-018-1249-y	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1007/s00009-018-1249-y	60096e563c922456063525f65fe1fe34c852ebbdce4979ffd8d9ded212c59a30		2			
-10.1007/s00010-013-0247-1	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1007/s00010-013-0247-1	b41a08174465c369d03789cc1a6e0bd2fea125619673adb48d64efe4efd32b50		3			
+10.1007/978-3-030-17767-6_14	no_structural_cue_in_notice	publisher body	https://doi.org/10.1007/978-3-030-17767-6_14	19840e1f1feb6089d6e899b9f09413da77b79fd60dcff6df3b9faff2efaa4ae3		1			
+10.1007/978-3-030-57828-2_9	no_structural_cue_in_notice	publisher body	https://doi.org/10.1007/978-3-030-57828-2_9	37019c5fc98de4a217171fc6c96af906a4e6f6eabd6aa048bb7b392823603d7d		1			
+10.1007/978-3-319-98334-9_48	no_structural_cue_in_notice	publisher body	https://doi.org/10.1007/978-3-319-98334-9_48	93c0753d5726ef750ea65e5238da255d40fcd29336d543d4d935c3902c5acb08		1			
+10.1007/s00009-018-1249-y	no_usable_notice_text	publisher page without notice body	https://doi.org/10.1007/s00009-018-1249-y	9678b60aa23a19c9cfa1e3b240fc2af0e96db9438b5acf6949f969af5510841c		0			
+10.1007/s00010-013-0247-1	no_usable_notice_text	publisher page without notice body	https://doi.org/10.1007/s00010-013-0247-1	31f87cf2582b68239e87a34bb5da2abd33452bb08aee9fcbd13ecef6e389d54d		0			
 10.1007/s00018-016-2441-5	metadata_not_a_notice					0			
 10.1007/s00018-023-04720-z	metadata_not_a_notice					0			
 10.1007/s00056-024-00525-2	metadata_not_a_notice					0			
 10.1007/s00134-020-06327-5	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC8035092.1/PMC8035092.1.xml	6d58b2f4de40e5183cf89e0ed8ce00850876fa1a9f8fa4e71033092a2e90e502	correction	119			
 10.1007/s00134-024-07357-z	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC11018672.1/PMC11018672.1.xml	11f50c2a20db5d7889ba0c33d8662721769964336b4a694cba7e705aacced72f	correction	4			
 10.1007/s00134-024-07677-0	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC11588755.1/PMC11588755.1.xml	35deacb8d1a2b7e032feb62ad5e15ef6b8ed0f016d9a1e6c32d5c66704d6b0f5	correction	7			
-10.1007/s00213-020-05682-x	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1007/s00213-020-05682-x	1a91063e832bbe1e24b884cafafdb87a0929e9f50a3035a8d3f4352fcd6b1a02		4			
+10.1007/s00213-020-05682-x	no_structural_cue_in_notice	publisher body	https://doi.org/10.1007/s00213-020-05682-x	8ca7575cd3394bf8ca9cee953daa0935302c8d8f8de235228955a8bc403e73b7		5			
 10.1007/s00216-009-2681-4	metadata_not_a_notice					0			
 10.1007/s00216-016-9397-z	metadata_not_a_notice					0			
 10.1007/s00216-021-03732-7	metadata_not_a_notice					0			
 10.1007/s00216-025-06021-9	metadata_not_a_notice					0			
-10.1007/s00248-021-01776-x	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1007/s00248-021-01776-x	17939ab402dbc5ef359bda6a3f9e339249bffe62fc4a4656503c692f7a96452a		2			
+10.1007/s00248-021-01776-x	no_structural_cue_in_notice	publisher body	https://doi.org/10.1007/s00248-021-01776-x	4992e36f91ffc037ab76f1d584bccee5ca0e36465e4102ff4989b3c42396cbfa		3			
 10.1007/s00259-025-07612-5	metadata_not_a_notice					0			
-10.1007/s00262-017-2101-0	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/29313073/	1591ec224bded45ab265a73c0704f4c954e9687f6dd87e962ca3cf016a878344		1			
+10.1007/s00262-017-2101-0	no_usable_notice_text	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/29313073/	1591ec224bded45ab265a73c0704f4c954e9687f6dd87e962ca3cf016a878344		1			
 10.1007/s00345-020-03172-5	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/32221712/	6b8c2023a3c199c8920574e488cb3268756de382ab49a8a5e63d807d37215d89		1			
-10.1007/s00362-014-0626-2	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1007/s00362-014-0626-2	defdaf81d07c6288b58d525edf63e6af212189c462040bc5b2c20c7b7c3d8c76		6			
+10.1007/s00362-014-0626-2	no_structural_cue_in_notice	publisher body	https://doi.org/10.1007/s00362-014-0626-2	e5358e211aac9d23e78b93f319b4b6e4bdc938a56d722bfc87aa225518be2580		12			
 10.1007/s00401-018-1852-9	metadata_not_a_notice					0			
 10.1007/s00402-024-05521-0	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC11582212.1/PMC11582212.1.xml	a217c2f6014edb581ef89d6830a31805632db53ab47a2ea3c6d14ef06e106e1d	research-article	49			
 10.1007/s00402-025-05892-y	metadata_not_a_notice					0			
@@ -158,60 +158,60 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1007/s00455-020-10187-y	candidate	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/32910262/	7d6970bff39f7559b863d50e08d9e0b5869017629fd50b924a4e3cf1bf9daa27		1	spreadsheet error or transfer	1	
 10.1007/s00455-020-10188-x	candidate	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/32939572/	63f3d17c116e7347c89c7796e057ce659cc8dc2287fc7ec9776db89bae01a16b		1	spreadsheet error or transfer	1	
 10.1007/s00455-020-10189-w	candidate	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/32939571/	29946686170823d4f7c06881a477f2728c0ac20cce7b86901440b1706c6c3d87		1	spreadsheet error or transfer	1	
-10.1007/s00521-022-07545-2	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1007/s00521-022-07545-2	76bc151a5a4c637f6963a083cc44772f34a7391b076bef66459774dfa6d8c526		3			
+10.1007/s00521-022-07545-2	no_structural_cue_in_notice	publisher body	https://doi.org/10.1007/s00521-022-07545-2	4bfd372421053c97dcdafd2ec1818b3744b1c682af4bc77f9f6bb23acb6b6dcd		2			
 10.1007/s00586-002-0415-9	metadata_not_a_notice					0			
-10.1007/s00586-010-1534-3	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/20714756/	893f4ae254ea6caa9b622e430854cab63e2519054b0a6482580d53c7156e6355		1			
+10.1007/s00586-010-1534-3	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/20714756/	893f4ae254ea6caa9b622e430854cab63e2519054b0a6482580d53c7156e6355		1			
 10.1007/s005860100347	metadata_not_a_notice					0			
 10.1007/s00590-023-03602-1	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC10242588.1/PMC10242588.1.xml	e02aea99e8492bd0acf1495beb4956e0ec9ade7c390522a6acaf7f178261555e	research-article	21			
-10.1007/s00726-021-03045-0	candidate	publisher paragraphs	https://doi.org/10.1007/s00726-021-03045-0	c2f9c8e605ad8550740b9636dd1610938335e9260b690fbe507b9efd21335690		3	spreadsheet error or transfer	2	
-10.1007/s00769-016-1224-x	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1007/s00769-016-1224-x	edad6ab5e657823f0af91bd2700cf75732f39e71a17bd3867e1a0a75d5e63de0		3			
+10.1007/s00726-021-03045-0	candidate	publisher body	https://doi.org/10.1007/s00726-021-03045-0	0e94342985597429d79d891072902cb031624009918fa5c8d33fdcd508d79a75		1	spreadsheet error or transfer	1	
+10.1007/s00769-016-1224-x	no_usable_notice_text	publisher page without notice body	https://doi.org/10.1007/s00769-016-1224-x	e7a081f5f6e6f34c48be3f3f094b09c9789e271c3ae733aecf8fc99f44ee4b70		0			
 10.1007/s00784-024-05607-4	metadata_not_a_notice					0			
 10.1007/s00784-026-06920-w	metadata_not_a_notice					0			
-10.1007/s10040-016-1512-x	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1007/s10040-016-1512-x	85cc032689488b81196e4768211ed8efcb002806a3aad7c2ad9b2fa7222ea917		10			
-10.1007/s10040-016-1529-1	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1007/s10040-016-1529-1	471176042c811eeb983066d922262c1a5888e775574ba722c680422257d584bc		6			
+10.1007/s10040-016-1512-x	candidate	publisher body	https://doi.org/10.1007/s10040-016-1512-x	8241735095764f81ea63ba46601d000f41acf493f5e3199032b830b67a0e8170		6	table or file omission	6	
+10.1007/s10040-016-1529-1	no_structural_cue_in_notice	publisher body	https://doi.org/10.1007/s10040-016-1529-1	7be727cf809a93b279fed0ca33dd0631089215454cc8e158de5ab07564151f47		2			
 10.1007/s10143-025-03943-x	metadata_not_a_notice					0			
 10.1007/s10278-021-00551-1	metadata_not_a_notice					0			
 10.1007/s10334-015-0515-2	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4933014.1/PMC4933014.1.xml	fbc2a16ef1fa28783eda21a4ca78f9b2cd26fadf6231ca0518094f17ead4a5a1	research-article	42			
 10.1007/s10384-025-01181-8	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC12125039.1/PMC12125039.1.xml	a5598694510351ace8e9da241849fbae2b5198228bdb99e3e994cacb89476b2c	research-article	59			
-10.1007/s10439-010-9948-y	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC2862600.1/PMC2862600.1.xml	0545b5009436eacf4583cda65fa0cafaae35877d43f478a2ea97948f0032200d	research-article	60			
+10.1007/s10439-010-9948-y	no_usable_notice_text	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC2862600.1/PMC2862600.1.xml	0545b5009436eacf4583cda65fa0cafaae35877d43f478a2ea97948f0032200d	research-article	60			
 10.1007/s10439-025-03778-z	metadata_not_a_notice					0			
-10.1007/s10455-023-09891-3	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1007/s10455-023-09891-3	f7ead50b845c3182cb4f7fcac7ff2d9fd838a462bdedb2a29a502301d0e32b59		3			
-10.1007/s10455-024-09944-1	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1007/s10455-024-09944-1	7e2bb280333fa53abca9ae3baa65d9a7becf8728799c73ea4b46290a41fa70c9		3			
+10.1007/s10455-023-09891-3	no_structural_cue_in_notice	publisher body	https://doi.org/10.1007/s10455-023-09891-3	91cbc264851796a23b36566e61397f4dae7a5437412c9233a90933aae8318c76		12			
+10.1007/s10455-024-09944-1	no_structural_cue_in_notice	publisher body	https://doi.org/10.1007/s10455-024-09944-1	753efc56135c8c763034e130d6dc9aef5ff82294617c4f7ed9deb6db1d4155d0		6			
 10.1007/s10456-020-09709-x	candidate	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/32157473/	f8aa3c916e82d13cfa07150735cfcddcdf8b2527aa59a65cad8ae7996ec7c27e		1	spreadsheet error or transfer	1	
-10.1007/s10508-022-02448-8	candidate	publisher paragraphs	https://doi.org/10.1007/s10508-022-02448-8	1bf80f64d40e6157d9b15bb72bbdf41bc591bf22f360dabd18e656d57d29d541		5	file transfer error | spreadsheet error or transfer | table or file omission	2,3,4	
-10.1007/s10584-020-02946-5	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1007/s10584-020-02946-5	9c0a09584ebe71b34289eb0f7eb3480cf8fc5f70c0c3e91a8da0b25115e932f2		4			
-10.1007/s10601-023-09361-4	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1007/s10601-023-09361-4	9bec5e562f2939b54a1b7d5ed0fa4c0346718c9f03279a5ca31acba1643728f5		4			
+10.1007/s10508-022-02448-8	candidate	publisher body	https://doi.org/10.1007/s10508-022-02448-8	21af543758b49016eab8a567996abdfe0b979f68cc6e8ab83cd0350e14a49dd5		12	file transfer error | spreadsheet error or transfer | table or file omission	1,2,3,5,7,10	
+10.1007/s10584-020-02946-5	no_structural_cue_in_notice	publisher body	https://doi.org/10.1007/s10584-020-02946-5	b257991805dd1c40208fa0fd3e810bcaee599307d1bb89b95a7f957b11f87931		2			
+10.1007/s10601-023-09361-4	no_structural_cue_in_notice	publisher body	https://doi.org/10.1007/s10601-023-09361-4	9594e4351a7ec28686c2a6f823066221d8e45424bf030a6d3687ac915d674d1c		5			
 10.1007/s10620-025-08913-3	metadata_not_a_notice					0			
 10.1007/s10792-023-02896-8	metadata_not_a_notice					0			
 10.1007/s10792-024-02937-w	metadata_not_a_notice					0			
 10.1007/s10792-024-02999-w	metadata_not_a_notice					0			
 10.1007/s10858-018-0202-5	metadata_not_a_notice					0			
-10.1007/s10877-020-00566-z	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1007/s10877-020-00566-z	7b88d579bdc90ff385b7a790f83289f65a7a9d7e2e1bb642c736691f8e502227		4			
+10.1007/s10877-020-00566-z	no_structural_cue_in_notice	publisher body	https://doi.org/10.1007/s10877-020-00566-z	a269fe1fb09b56cb62eac4f1cc28da713ffaa8202d60f999145d57ce966d47b8		2			
 10.1007/s10903-024-01665-8	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC11903530.1/PMC11903530.1.xml	e843afc3354fc58dd7d47948740b01c634004008c3cc7e6a999d52d4e819fd18	correction	187	spreadsheet error or transfer | table or file omission	6,70,174,181	
 10.1007/s10911-022-09513-x	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC8858265.1/PMC8858265.1.xml	7a1f9e94e09e531907077717400c385541e56a753c5cba9481f891558f3936a1	correction	2	file transfer error | table or file omission	1	
 10.1007/s10911-025-09574-8	metadata_not_a_notice					0			
-10.1007/s10916-020-1544-6	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1007/s10916-020-1544-6	34c622a11ace5f29c77c9bae51c768646e36ed2d9c7d1b42e861d192a48f3f22		4			
+10.1007/s10916-020-1544-6	no_structural_cue_in_notice	publisher body	https://doi.org/10.1007/s10916-020-1544-6	7602f409c3c490251c85ae9c490720cc817b39942500c9f55f4e42e63640db97		2			
 10.1007/s11055-022-01269-5	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC9304544.1/PMC9304544.1.xml	a7ccb7c6fb20bdf662aa2d488a3e3278225405ed0aa331ff7ad0a4348f95100a	research-article	1			
 10.1007/s11060-025-05404-3	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC12795961.1/PMC12795961.1.xml	fc99b910ccc52974791d1be282506031a4546fda8accbf6dc11c7f56aceaecdf	correction	8	spreadsheet error or transfer	4,6	
 10.1007/s11121-019-01030-4	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/31254132/	92af97c72d3f61764e39a5172b5643a34035af1c99cda5caec83a815571f2470		1			
-10.1007/s11135-021-01213-8	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1007/s11135-021-01213-8	c483620a51c487e2fe3868f94b6f5c8c4a65372a24ea16e153eb534fc41e114f		4			
+10.1007/s11135-021-01213-8	no_structural_cue_in_notice	publisher body	https://doi.org/10.1007/s11135-021-01213-8	c236f079bb2b62f9e0080bddd8fd95d027936cb63d259e903e0846fcd4aba817		1			
 10.1007/s11136-024-03696-y	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC11286618.1/PMC11286618.1.xml	70fa6b9732bfd3083a84c9ffcfd69d771779812543e5b8d501a48f30ed36ff9d	retraction	2	file transfer error | spreadsheet error or transfer	2	
-10.1007/s11192-020-03787-w	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC7680214.1/PMC7680214.1.xml	4a4bfcbbae5a63d9d146c41d2644ae3372c8c49dc527907cbd152da89cd7a34c	letter	35	table or file omission	9,24	
-10.1007/s11245-026-10453-y	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1007/s11245-026-10453-y	6cfa9b96843ae158f62ddc1e50b675de939605a65dfde88edbb696936af29b6f		3			
+10.1007/s11192-020-03787-w	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC7680214.1/PMC7680214.1.xml	4a4bfcbbae5a63d9d146c41d2644ae3372c8c49dc527907cbd152da89cd7a34c	letter	35			
+10.1007/s11245-026-10453-y	no_structural_cue_in_notice	publisher body	https://doi.org/10.1007/s11245-026-10453-y	c58bd797416fb2f23ebf51c6dd308057d229c136d697caa03c8214b2000ba739		2			
 10.1007/s11306-014-0732-0	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4422648.1/PMC4422648.1.xml	805a4f6e26d376873dc415bbd33cbd09409ba1e8f2a5e315ba59f3207b4d349b	research-article	35			
 10.1007/s11306-016-0972-2	metadata_not_a_notice					0			
 10.1007/s11325-020-02120-2	candidate	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/32506204/	01c9af268b653373c9ef3308413ac7c812deb64082c29d065c6ebb2547cda1f1		1	spreadsheet error or transfer	1	
 10.1007/s11357-023-00997-x	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC10828462.1/PMC10828462.1.xml	a15c88b6aacc217967168ca8bbba6d0faa634dd46d2988a92ddc3c08a135cfa7	correction	7			
 10.1007/s11357-026-02277-w	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13355983.1/PMC13355983.1.xml	d19e9bdeeb26f472675f5624f1ee0f7569fa914980b499cdc82492c23abf48eb	correction	177	truncation wording	4	4
 10.1007/s11420-018-9605-9	metadata_not_a_notice					0			
-10.1007/s11634-025-00638-5	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1007/s11634-025-00638-5	1e3e75f31ebb8f525266549612d5d0ceca4ad906e397d6f5d9e2ee7450f7b2d5		4			
+10.1007/s11634-025-00638-5	no_structural_cue_in_notice	publisher body	https://doi.org/10.1007/s11634-025-00638-5	a22c2cde917e140e04b67c2d83b6ba90ac75835ca22fcef669d849d1689e1529		2			
 10.1007/s11832-007-0045-1	no_usable_notice_text					0			
 10.1007/s11832-010-0290-6	metadata_not_a_notice					0			
 10.1007/s11832-010-0318-y	metadata_not_a_notice					0			
 10.1007/s11832-016-0795-8	metadata_not_a_notice					0			
 10.1007/s11948-023-00442-4	metadata_not_a_notice					0			
-10.1007/s11999-008-0234-3	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/18404294/	801f2da7a18d6ea555aefdab639a03434c9b4d2f0ce9a27dcb326e9a6b69ba99		1			
-10.1007/s12010-018-2703-9	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1007/s12010-018-2703-9	34b52498f49990152f439eec4df33e10c02725cf619e53445361ebaa797f8b64		4			
+10.1007/s11999-008-0234-3	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/18404294/	801f2da7a18d6ea555aefdab639a03434c9b4d2f0ce9a27dcb326e9a6b69ba99		1			
+10.1007/s12010-018-2703-9	no_structural_cue_in_notice	publisher body	https://doi.org/10.1007/s12010-018-2703-9	9f194c27ac3f53fc598d5502bd67be64b94b6aadae12857f4e05aa30b2e3e965		5			
 10.1007/s12015-026-11221-6	metadata_not_a_notice					0			
 10.1007/s12103-026-09902-6	metadata_not_a_notice					0			
 10.1007/s12192-020-01084-2	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/32180126/	646eb3bc5ab609a5701634767fc3385b853710555a8dea7503abb0a24f615a33		1			
@@ -226,18 +226,18 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1007/s40123-023-00648-6	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC10011215.1/PMC10011215.1.xml	5fc563cb688c9897370605242f73752ec519b80e57a489ffb9793301e1a95a50	research-article	37			
 10.1007/s40123-023-00765-2	metadata_not_a_notice					0			
 10.1007/s40273-016-0412-1	metadata_not_a_notice					0			
-10.1007/s40273-019-00776-7	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1007/s40273-019-00776-7	37c53935f76133d020a08d7b68ae94db070751d9f42c69c8a435d67eeee805c3		5			
-10.1007/s40617-025-01087-4	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1007/s40617-025-01087-4	17310e3c778ce86418e997d49d8bc9bef7da39b767dbcd09682d381bfbab9624		4			
+10.1007/s40273-019-00776-7	no_structural_cue_in_notice	publisher body	https://doi.org/10.1007/s40273-019-00776-7	aeb80dfd9d42e2b7588293a64f393167630a5a0058df7def5d1f705055045c50		1			
+10.1007/s40617-025-01087-4	no_structural_cue_in_notice	publisher body	https://doi.org/10.1007/s40617-025-01087-4	b3fd3131547b1d2ab05683fc0f18a976ae0a81a0f5a060f9609fd2640a89601c		7			
 10.1007/s40618-023-02107-2	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC10632255.1/PMC10632255.1.xml	34934b110dc24831d9dc37ecf81cfec6808e9bdcf34b7bf00cfc9a63d55d7dfb	research-article	47			
-10.1007/s40745-020-00284-y	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1007/s40745-020-00284-y	2758f1f3548560741c1ddb3f3fc44ef3d597af33c5d5debb56c2024cc88b782c		3			
+10.1007/s40745-020-00284-y	no_structural_cue_in_notice	publisher body	https://doi.org/10.1007/s40745-020-00284-y	8a9fb8eabbc21bc325720cd58bbbd4b4383c48064972a6936965d4ae533342ae		2			
 10.1007/s40820-022-00965-8	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC9666580.1/PMC9666580.1.xml	d539c09861af6e9836cb53092c54c6d5d9962f3b51c4f8f0b0ac23165ab68f34	research-article	38			
-10.1007/s40828-020-0106-3	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1007/s40828-020-0106-3	f89aa99a18c94c90c24007a5ada56590e8f62a8a4691ddc6a283ad8be0e62832		2			
-10.1007/s42064-022-0136-2	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1007/s42064-022-0136-2	022b5c46aee7f5a30d2a6151797ac5d5c54b65411e31e9fcc89c28d34cdd910d		104			
-10.1007/s42081-026-00332-6	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1007/s42081-026-00332-6	074c6f1e0d6d6a85315176862aaf69d0ea1e7aa1b325063879f481e364220464		5			
-10.1007/s43036-024-00322-z	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1007/s43036-024-00322-z	3fbf3f33bfa20513c783ed2ba866bdfcb8d2db0c9d3562e558950cf44c575587		4			
+10.1007/s40828-020-0106-3	no_structural_cue_in_notice	publisher body	https://doi.org/10.1007/s40828-020-0106-3	1e6cbc71bba010446010f6d670c2536fb755994f8d74bf49fcb97ce1518b1849		2			
+10.1007/s42064-022-0136-2	no_usable_notice_text	publisher page without notice body	https://doi.org/10.1007/s42064-022-0136-2	6f278c4248d0051c6a30532b9987ff0aa9b82ac4c2955b1b56491a627c1175c8		0			
+10.1007/s42081-026-00332-6	no_structural_cue_in_notice	publisher body	https://doi.org/10.1007/s42081-026-00332-6	a0ae21f9f42d3d2084d768a1a5e485fd634545a4f180171283f17871340da200		2			
+10.1007/s43036-024-00322-z	no_structural_cue_in_notice	publisher body	https://doi.org/10.1007/s43036-024-00322-z	27d59c231b355a8826b87c4ea4bb37b21ec291d6ad89c79e41405b6a047b968e		3			
 10.1007/s43465-025-01388-4	metadata_not_a_notice					0			
 10.1016/j.ab.2020.113626	metadata_not_a_notice					0			
-10.1016/j.ajhg.2024.06.014	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/39047729/	f3efb3fb6b2b413d42d775d28ba7bb3d366eb9bca6d1ee381bc7da3e5fdfd981		1			
+10.1016/j.ajhg.2024.06.014	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/39047729/	f3efb3fb6b2b413d42d775d28ba7bb3d366eb9bca6d1ee381bc7da3e5fdfd981		1			
 10.1016/j.ajo.2019.02.004	metadata_not_a_notice					0			
 10.1016/j.ajo.2023.03.018	metadata_not_a_notice					0			
 10.1016/j.amsu.2021.103104	metadata_not_a_notice					0			
@@ -288,18 +288,18 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1016/j.heliyon.2024.e40352	metadata_not_a_notice					0			
 10.1016/j.ijom.2019.01.004	metadata_not_a_notice					0			
 10.1016/j.ijpddr.2024.100562	no_usable_notice_text					0			
-10.1016/j.ijrobp.2007.06.080	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/18406937/	3b7342b8f7f5aa7da019c015fb3bff8ab1335b0b8fb64c23ac46f480551b5e4f		1			
+10.1016/j.ijrobp.2007.06.080	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/18406937/	3b7342b8f7f5aa7da019c015fb3bff8ab1335b0b8fb64c23ac46f480551b5e4f		1			
 10.1016/j.isci.2022.104374	metadata_not_a_notice					0			
 10.1016/j.isci.2025.112360	metadata_not_a_notice					0			
 10.1016/j.isci.2026.116101	metadata_not_a_notice					0			
 10.1016/j.isci.2026.116243	metadata_not_a_notice					0			
-10.1016/j.jaac.2021.08.011	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC8917360.1/PMC8917360.1.xml	75d933fea2262758ff656f5df5427a0036a67e28bd3af6198c4aafdeb0f2b15b	research-article	30	table or file omission	5	
+10.1016/j.jaac.2021.08.011	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC8917360.1/PMC8917360.1.xml	75d933fea2262758ff656f5df5427a0036a67e28bd3af6198c4aafdeb0f2b15b	research-article	30			
 10.1016/j.jacadv.2025.101802	metadata_not_a_notice					0			
 10.1016/j.jacadv.2026.102732	metadata_not_a_notice					0			
 10.1016/j.jcm.2022.02.002	metadata_not_a_notice					0			
 10.1016/j.jconrel.2019.02.009	metadata_not_a_notice					0			
 10.1016/j.jcot.2021.02.002	metadata_not_a_notice					0			
-10.1016/j.jcot.2022.101939	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/35818375/	05b824a1695f908e2fa976c7deafd80565440c4862d2711384e3da9fdd98bbdd		1			
+10.1016/j.jcot.2022.101939	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/35818375/	05b824a1695f908e2fa976c7deafd80565440c4862d2711384e3da9fdd98bbdd		1			
 10.1016/j.jcot.2024.102831	metadata_not_a_notice					0			
 10.1016/j.jcot.2024.102832	metadata_not_a_notice					0			
 10.1016/j.jcrc.2023.154325	metadata_not_a_notice					0			
@@ -316,7 +316,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1016/j.jsat.2015.07.012	metadata_not_a_notice					0			
 10.1016/j.jsb.2007.06.007	metadata_not_a_notice					0			
 10.1016/j.jsb.2017.07.007	metadata_not_a_notice					0			
-10.1016/j.jscai.2023.101052	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/39131650/	710265d7114878e89ff836ecdee0d6aad7b017baba54ce752cb6c45fd1e77e48		1			
+10.1016/j.jscai.2023.101052	no_usable_notice_text	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/39131650/	710265d7114878e89ff836ecdee0d6aad7b017baba54ce752cb6c45fd1e77e48		1			
 10.1016/j.jseint.2025.101604	metadata_not_a_notice					0			
 10.1016/j.lfs.2023.121732	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC10174471.1/PMC10174471.1.xml	1a7dc35f2167f811dabb2f9d7dd761603ff7d753dda47d3808e7b2ad140da14b	retraction	3			
 10.1016/j.mcn.2006.11.022	metadata_not_a_notice					0			
@@ -371,7 +371,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1016/j.visres.2008.04.023	metadata_not_a_notice					0			
 10.1016/j.wnsx.2024.100422	no_usable_notice_text					0			
 10.1016/j.wroa.2024.100269	metadata_not_a_notice					0			
-10.1016/j.ymthe.2020.05.024	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/32892813/	684ad531d98a8da14070cb51b0f0cfcc078629df78ae49f49e3b0c978aaf8e5d		1			
+10.1016/j.ymthe.2020.05.024	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/32892813/	684ad531d98a8da14070cb51b0f0cfcc078629df78ae49f49e3b0c978aaf8e5d		1			
 10.1016/j.ymthe.2021.01.025	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC7934788.1/PMC7934788.1.xml	ee91b47e3ec95cdba344fb6152716dde398ae1e8d44c3f5127ad0cd2813d3f01	correction	10	file transfer error	2,3	
 10.1016/j.ymthe.2021.04.017	metadata_not_a_notice					0			
 10.1016/j.ymthe.2023.01.028	metadata_not_a_notice					0			
@@ -384,7 +384,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1016/s1473-3099(17)30688-6	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC6880288.1/PMC6880288.1.xml	96ce44ed0fe51f33c8a7a99730f212cb9be887fdb94f9d9e034ae234263709c4	correction	2			
 10.1017/cts.2024.533	metadata_not_a_notice					0			
 10.1017/s0950268825100125	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC12122391.1/PMC12122391.1.xml	253bd4993734d423f90de00af2ed919a57795da4087fabcfb8aef7bc60c289f1	correction	2	file transfer error	1	
-10.1017/s1049023x21001151	candidate	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/34676816/	c47f1b4905c99db25e992b671435874122dee43f5c9e82593732b1e96bd2b0cd		1	spreadsheet error or transfer	1	
+10.1017/s1049023x21001151	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/34676816/	c47f1b4905c99db25e992b671435874122dee43f5c9e82593732b1e96bd2b0cd		1			
 10.1021/ac900881z	metadata_not_a_notice					0			
 10.1021/acs.analchem.5c05210	metadata_not_a_notice					0			
 10.1021/acs.est.6b02340	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC6226219.1/PMC6226219.1.xml	a3ca8c5fff8f7b71f2283d9bb497d26ec671944c7d51fd818fb11b5a86df7794	retraction	2	spreadsheet error or transfer	1	
@@ -406,10 +406,10 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1029/2018ms001597	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC6618166.1/PMC6618166.1.xml	0a81daad0dbc45dc958873df52017fe2e3370f1d8c8672c5417c902297e49c53	research-article	57			
 10.1037/ccp0000169	candidate	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/27893264/	f7a4515f125e8d4ec1c996bb2a7339ff3c693d86dd1cf5bf9200b6a33fd32a6a		1	spreadsheet error or transfer	1	
 10.1037/xlm0000763	candidate	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/31497979/	f314a4be7334594ec369bb9a212601b2f603719425654975f143edc817adf1f4		1	spreadsheet error or transfer	1	
-10.1038/bjp.2008.265	no_structural_cue_in_notice	PMC full text	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2451335/fullTextXML	085cc88b91ec6b16e2bc2017dfa2aa4e45e5054d8bb4b85ee059e58f0aed899e	other	56			
+10.1038/bjp.2008.265	article_not_a_notice	PMC full text	https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2451335/fullTextXML	085cc88b91ec6b16e2bc2017dfa2aa4e45e5054d8bb4b85ee059e58f0aed899e	other	56			
 10.1038/cddis.2015.176	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4669846.1/PMC4669846.1.xml	4fd3a291c0eff48fa5e39934fb0909ff200e183dfe89ff7648b31c4c541ade48	correction	4	table or file omission	2	
 10.1038/cr.2012.23	metadata_not_a_notice					0			
-10.1038/cr.2014.160	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/25475058/	fd8ec05149cc175f1ef8e8092c1d15a3ee4223057db66db2626629b1f4bae631		1			
+10.1038/cr.2014.160	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/25475058/	fd8ec05149cc175f1ef8e8092c1d15a3ee4223057db66db2626629b1f4bae631		1			
 10.1038/ejhg.2012.42	metadata_not_a_notice					0			
 10.1038/ejhg.2014.149	metadata_not_a_notice					0			
 10.1038/eye.2017.44	metadata_not_a_notice					0			
@@ -444,9 +444,9 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1038/nn.3307	metadata_not_a_notice					0			
 10.1038/s41372-024-01990-8	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC11161396.1/PMC11161396.1.xml	bcbd8d4fbbfcc62e7cbd5c1841ef2c5cd025576e814fcec719bc62adef20dbc0	correction	8			
 10.1038/s41380-020-00873-6	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC8758484.1/PMC8758484.1.xml	6da9d5b4a0df26230198fa7832b8a3c514c8d5a1c9d56587862116605f2d21b9	correction	9	spreadsheet error or transfer	5	
-10.1038/s41416-026-03640-6	candidate	publisher paragraphs	https://doi.org/10.1038/s41416-026-03640-6	81ce734d4a7e238196796851814987b7f69f8eede002f96b4954d916636dcfce		4	file transfer error | table or file omission	3	
-10.1038/s41422-019-0213-0	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/31444470/	1ee74d56084b9c080de783f3e3b7b738c88df759b066a2b0ccd46915e99fe35e		1			
-10.1038/s41422-022-00625-x	candidate	publisher paragraphs	https://doi.org/10.1038/s41422-022-00625-x	fdd0db66ba6f9745b57a75b385abf2d4d1243fab9a6c04a2b7cee9d9555d05ca		6	spreadsheet error or transfer	3	
+10.1038/s41416-026-03640-6	candidate	publisher body	https://doi.org/10.1038/s41416-026-03640-6	cf9a9bdeeb0f78a0f42ade2783708c444eca342ce810c7873a28b7c2dc7dd39b		3	file transfer error | table or file omission	1	
+10.1038/s41422-019-0213-0	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/31444470/	1ee74d56084b9c080de783f3e3b7b738c88df759b066a2b0ccd46915e99fe35e		1			
+10.1038/s41422-022-00625-x	candidate	publisher body	https://doi.org/10.1038/s41422-022-00625-x	52a8d0d5148966cb997e4066c49efd0540729e78e0e10134c954688b0ed64bf6		8	spreadsheet error or transfer	1	
 10.1038/s41434-021-00251-z	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC8232036.1/PMC8232036.1.xml	7e01c8b945221dbc1c2a56c55fbaee9122b09dc879960c4dd35adbcf4e694316	research-article	26			
 10.1038/s41467-019-09614-y	metadata_not_a_notice					0			
 10.1038/s41467-019-12335-x	metadata_not_a_notice					0			
@@ -474,7 +474,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1038/s41467-023-42948-2	metadata_not_a_notice					0			
 10.1038/s41467-023-43875-y	metadata_not_a_notice					0			
 10.1038/s41467-024-45197-z	metadata_not_a_notice					0			
-10.1038/s41467-024-47644-3	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1038/s41467-024-47644-3	03a3c64d669cd1899846ee600255df6d02cae734b97691e8c91b5941a818b05e		5			
+10.1038/s41467-024-47644-3	no_structural_cue_in_notice	publisher body	https://doi.org/10.1038/s41467-024-47644-3	b66b1f1927d98d9dc96cdd82a81171d36600f0bb463215d6a935ef6cc4f08bb7		1			
 10.1038/s41467-024-49101-7	metadata_not_a_notice					0			
 10.1038/s41467-024-49982-8	metadata_not_a_notice					0			
 10.1038/s41467-024-53455-3	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC11525716.1/PMC11525716.1.xml	66fe5f62906f634acbe45d7899e20acb290090d4a73062c5317aa81f52216288	research-article	60			
@@ -498,6 +498,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1038/s41467-026-76860-2	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13482187.1/PMC13482187.1.xml	8c4582dfc6c5413fac327703124bb0a1e237ff7886658d7a0f89367b6c513bc8	correction	6	file transfer error | spreadsheet error or transfer	2,5	
 10.1038/s41467-026-77695-7	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13558590.1/PMC13558590.1.xml	8c9ef9753aca9084d758d375caac098f5c323f8b8044a52d9a89c6e48d88c2de	correction	6	file transfer error	3	
 10.1038/s41467-026-78551-4	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13687020.1/PMC13687020.1.xml	4fa0f6f05e94b81bdfb558ec3cbcb14b1be99bc2552e210e9eaf6d8b2f05c291	correction	4	file transfer error | spreadsheet error or transfer	2	
+10.1038/s41467-026-78566-x	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13662204.1/PMC13662204.1.xml	d0eb500d1d6a8194ae55538171ed00fceb88499b77edd3ec5498271e40b0ad25	correction	4	spreadsheet error or transfer | table or file omission	2	2
 10.1038/s41467-026-78747-8	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13683397.1/PMC13683397.1.xml	81a039e85167bfc71cbc3707abfede8c7616c46b6c232d9baf367cf5e20bea33	correction	6	spreadsheet error or transfer	2	
 10.1038/s41467-026-79623-1	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13743751.1/PMC13743751.1.xml	0e000f442ae6a0a16456344bdedbabbb2ad39a464bdec29b5b8712fc8d748792	correction	4	spreadsheet error or transfer | table or file omission	2,3	3
 10.1038/s41467-026-79702-3	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13777793.1/PMC13777793.1.xml	6d314967ca0176a857406f2efa3631b45987ba353b610e4ad1b5eac10c5fe4b4	correction	4	spreadsheet error or transfer | table or file omission	2	
@@ -516,13 +517,13 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1038/s41592-025-02844-7	metadata_not_a_notice					0			
 10.1038/s41597-019-0054-1	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC6529507.1/PMC6529507.1.xml	8bb43cdc1a4228a491bbf3f1d5811ae103f81d621ae0b02ce444273e73286d5e	correction	5	table or file omission	2,4,5	
 10.1038/s41597-021-00918-7	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC8119422.1/PMC8119422.1.xml	fdafcf5c4464d88c98224899d5cb70b3d598220ca9053ab74d7abfa0a0f3be16	addendum	11			
-10.1038/s41597-022-01472-6	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1038/s41597-022-01472-6	7509e15802d52b7b612735dd92d1a21f4fc10c1356c647560fd27ae3182a36c5		5			
+10.1038/s41597-022-01472-6	no_structural_cue_in_notice	publisher body	https://doi.org/10.1038/s41597-022-01472-6	b24eb17bdcb3c23a5550b901fb4c26c013a3bb2d0527b1b16b9bd1f39e730ced		1			
 10.1038/s41597-025-05278-0	metadata_not_a_notice					0			
-10.1038/s41598-018-23060-8	no_structural_cue_in_notice	indexed abstract	https://doi.org/10.1038/s41598-018-23060-8	45f481c5efc0d38a174ae6e4c556d6831d2132cba93aab3522d35058ae1b0363		1			
+10.1038/s41598-018-23060-8	no_usable_notice_text	indexed abstract	https://doi.org/10.1038/s41598-018-23060-8	45f481c5efc0d38a174ae6e4c556d6831d2132cba93aab3522d35058ae1b0363		1			
 10.1038/s41598-018-27041-9	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC5992180.1/PMC5992180.1.xml	0ac222738079ffae8d60e58604e41782ea5d2614c94933fe8ed060c588028547	correction	11	spreadsheet error or transfer | table or file omission	2,4	
 10.1038/s41598-018-28703-4	metadata_not_a_notice					0			
 10.1038/s41598-018-29276-y	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC6065411.1/PMC6065411.1.xml	5213af2ae187184161d0a8107b95c3c9debbf7ad984891c84a79752a7ced6b6e	research-article	56			
-10.1038/s41598-018-31647-4	no_structural_cue_in_notice	indexed abstract	https://doi.org/10.1038/s41598-018-31647-4	45f481c5efc0d38a174ae6e4c556d6831d2132cba93aab3522d35058ae1b0363		1			
+10.1038/s41598-018-31647-4	no_usable_notice_text	indexed abstract	https://doi.org/10.1038/s41598-018-31647-4	45f481c5efc0d38a174ae6e4c556d6831d2132cba93aab3522d35058ae1b0363		1			
 10.1038/s41598-018-35950-y	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC6269444.1/PMC6269444.1.xml	caba1047e563a4c502905681b1db4da6817a4bc727dd4b39811a53f76382ebbc	correction	2	spreadsheet error or transfer | table or file omission	2	
 10.1038/s41598-020-61812-7	metadata_not_a_notice					0			
 10.1038/s41598-020-62323-1	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC7089975.1/PMC7089975.1.xml	dc57d96f94c287535b82f068817e62591ecde277ed4c4b1310520e62a22749ed	correction	15	spreadsheet error or transfer	7	
@@ -558,7 +559,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1038/s41598-026-36836-0	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC12864961.1/PMC12864961.1.xml	5b7479277531ba42c40111b374678bba628b491c63457c13dc2a654f9adca0fe	correction	46			
 10.1038/s41598-026-38599-0	metadata_not_a_notice					0			
 10.1038/s41598-026-39397-4	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC12953699.1/PMC12953699.1.xml	c8f8c8d6cf40ddef10ae888142412df9170f7810a2e8ab0c78f3b70f88faa3c1	correction	56			
-10.1038/s41598-026-41012-5	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1038/s41598-026-41012-5	45b21603f06c56499af49a6dac57c5a662f4d94fafb867db42d974318d091e57		5			
+10.1038/s41598-026-41012-5	no_structural_cue_in_notice	publisher body	https://doi.org/10.1038/s41598-026-41012-5	0e9aacd6d5c9c031c0095106debed48e48e4b43e11611a5bfc27e8f573d0af57		1			
 10.1038/s41598-026-42273-w	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13129028.1/PMC13129028.1.xml	4e99743298e5087b10146e20ec5e075127c79b90f3e10cca40f642179282512c	research-article	128			
 10.1038/s41598-026-43244-x	metadata_not_a_notice					0			
 10.1038/s41598-026-44473-w	metadata_not_a_notice					0			
@@ -570,22 +571,23 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1038/s43587-023-00499-7	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC10645586.1/PMC10645586.1.xml	e3ee373ea4e4e65b25878fc4d5b5626c14a8d6f93b510b98935224e3398a6c1f	correction	2	table or file omission	2	
 10.1038/s43856-022-00165-w	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC9436942.1/PMC9436942.1.xml	83397bb159af6105990683bd31f16c7fb089d5fcc57a01f3693d88b558ce6fe1	research-article	64			
 10.1038/s44172-026-00654-z	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13316154.1/PMC13316154.1.xml	4825225653d55976fe17fa6bfbc4d1ef4cf7a4ece121c9e9501d94da186be20e	research-article	120			
-10.1038/s44185-025-00074-w	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1038/s44185-025-00074-w	160a5067d19e968c6993a72bd02da944c9588761501479f80520b5bdc0984550		6			
-10.1038/s44294-025-00055-1	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1038/s44294-025-00055-1	f467cdf4a9534c2648b8d7815babe17dcbc247b0e8eb094f52daaf1f280a74ed		8			
-10.1038/s44298-025-00094-0	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1038/s44298-025-00094-0	c178bf39eaf26620f8380881f6444f7a4a0ab44393bb2155a8bf683f51694b59		12			
-10.1038/s44303-025-00072-4	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1038/s44303-025-00072-4	ac7929db2e1ab207780d5b5ef65b56063e09b4fcc16f387cebe901af8182bed9		11			
-10.1038/s44306-025-00073-4	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1038/s44306-025-00073-4	643bef250494c82b9e679365f47780e6a9afaa4d9a240d42b7bf52ef59c2fe34		15			
-10.1038/s44310-025-00058-5	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1038/s44310-025-00058-5	908510fee8bf3b2d845e9e356d0095b0aa8db435107aa6d556dfd75d812c3606		13			
+10.1038/s44185-025-00074-w	no_structural_cue_in_notice	publisher body	https://doi.org/10.1038/s44185-025-00074-w	17eca18e8a6175b5d04f94cb0eb8faa092491d0fac59463fd750819a984d542a		3			
+10.1038/s44294-025-00055-1	no_structural_cue_in_notice	publisher body	https://doi.org/10.1038/s44294-025-00055-1	79712350984bc94fe3185dd3e223a895e7699d2c3cf474191ea40a593e03bc4a		3			
+10.1038/s44298-025-00094-0	no_structural_cue_in_notice	publisher body	https://doi.org/10.1038/s44298-025-00094-0	b8ebf9b09aa9fa044b6f7443f9efb1c9cb0f5fb0a87f0bd858a543e8ffdce061		3			
+10.1038/s44303-025-00072-4	no_structural_cue_in_notice	publisher body	https://doi.org/10.1038/s44303-025-00072-4	54db088ae61bb47c698ce0f372cf0e34fe3a5837e956941b99051f32e682ead5		3			
+10.1038/s44306-025-00073-4	no_structural_cue_in_notice	publisher body	https://doi.org/10.1038/s44306-025-00073-4	d467d0834e4dff148888f62bb901dc0304c81ff846aa37f2dfa9c658afd65473		3			
+10.1038/s44310-025-00058-5	no_structural_cue_in_notice	publisher body	https://doi.org/10.1038/s44310-025-00058-5	0fdf9f81dba20cc945aef55f0f77b009b60ddf17ab5ad6f454b682a12db9f5d1		3			
 10.1038/s44318-024-00159-5	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC11377753.1/PMC11377753.1.xml	552aeb7ba85d45d3d08888260d16e1029c234fe6f5b8bcaa20b057dcd7c9faa0	correction	71	file transfer error | spreadsheet error or transfer	21,22	
-10.1038/s44325-025-00047-9	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1038/s44325-025-00047-9	9803c8e5c60e0d6e2097be931e4e5ea324b2fd449e1f5eac556f74e7e7b1ab76		11			
-10.1038/s44328-025-00031-4	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1038/s44328-025-00031-4	03ff21c6cd7472e3d8cd8687f1157bb05ed2d41a61aff57482b714aeafa3f93b		8			
-10.1038/s44335-025-00019-3	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1038/s44335-025-00019-3	d3a1c3f067ffa5c7f0f52b3cce24d72f674e99d908226b5556afc27926a40a61		7			
+10.1038/s44325-025-00047-9	no_structural_cue_in_notice	publisher body	https://doi.org/10.1038/s44325-025-00047-9	882f104fdc8efacef0f8951ca6145f8349c94489c2b514ffdb972e5fd7a29b48		3			
+10.1038/s44328-025-00031-4	no_structural_cue_in_notice	publisher body	https://doi.org/10.1038/s44328-025-00031-4	cc941b9717e98a0c7b63031d7d6de0ce78837d774229d80175c1ea8cd05efde8		3			
+10.1038/s44335-025-00019-3	no_structural_cue_in_notice	publisher body	https://doi.org/10.1038/s44335-025-00019-3	2c852923f45047db3de59dbac4a24ad5254b11cdd08e7a6ecb87bf3e020d391e		3			
 10.1038/sj.bjp.0704263	metadata_not_a_notice					0			
+10.1038/srep01320	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3575011.1/PMC3575011.1.xml	a52d18eed11c62ef21a4954c858751dbff8ebf2ff1bedf1d3180262e54672fc9	correction	8			
 10.1038/srep10317	metadata_not_a_notice					0			
 10.1038/srep18628	metadata_not_a_notice					0			
 10.1038/srep21355	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4767136.1/PMC4767136.1.xml	688bf92d6cb91e912875718db2b6482d365d5a3a66767db015ac1d0ebe31c3ca	correction	11	capacity wording or boundary count | truncation wording	11	11
 10.1038/srep30422	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4961958.1/PMC4961958.1.xml	d27f03f030301ea24681f70e756d6cec713007fa1303680a07362838a17ec272	research-article	43			
-10.1038/srep37365	no_structural_cue_in_notice	indexed abstract	https://doi.org/10.1038/srep37365	88def822b8f66ec4be2ef9665353d848bf221cd5d08f5399600b41a53582c039		1			
+10.1038/srep37365	no_usable_notice_text	indexed abstract	https://doi.org/10.1038/srep37365	88def822b8f66ec4be2ef9665353d848bf221cd5d08f5399600b41a53582c039		1			
 10.1038/srep38095	metadata_not_a_notice					0			
 10.1038/srep42155	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC5304202.1/PMC5304202.1.xml	865bd6d7fc6faa0dc8a3a4a9ab13f442ddeeb759c1b1bfea2b61e606d47d3ba6	correction	24			
 10.1039/c3ob41659c	metadata_not_a_notice					0			
@@ -642,7 +644,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1080/00358533.2021.1927529	no_usable_notice_text					0			
 10.1080/01621459.2021.2016421	no_usable_notice_text					0			
 10.1080/07853890.2023.2258894	metadata_not_a_notice					0			
-10.1080/08995605.2021.2022067	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/38536384/	2161e9fa4376fb80dd1ff716818330ddc315209079a5a4ca78fbf22cb615cd65		1			
+10.1080/08995605.2021.2022067	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/38536384/	2161e9fa4376fb80dd1ff716818330ddc315209079a5a4ca78fbf22cb615cd65		1			
 10.1080/10826084.2022.2161311	metadata_not_a_notice					0			
 10.1080/1369183x.2016.1270094	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC5798886.1/PMC5798886.1.xml	6b6fb13df08e3e3775fe1c4b6a5eb09e757568a55fcb34993a867baf52785fd7	correction	6	table or file omission	1	
 10.1080/13854046.2013.809794	metadata_not_a_notice					0			
@@ -650,7 +652,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1080/15548627.2026.2706992	no_usable_notice_text					0			
 10.1080/19420862.2016.1270655	no_usable_notice_text					0			
 10.1080/19420862.2026.2728528	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13577288.1/PMC13577288.1.xml	35328673a928974a10c64a74f698f708cc310f261a04865e67c0a18cdd997790	correction	16	table or file omission	12	
-10.1080/23320885.2021.2011290	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC8725938.1/PMC8725938.1.xml	5f70dfc7bdbc60c2a52c5d43e097d746a206c7bc1074a8ef16d6e76099616374	case-report	24			
+10.1080/23320885.2021.2011290	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC8725938.1/PMC8725938.1.xml	5f70dfc7bdbc60c2a52c5d43e097d746a206c7bc1074a8ef16d6e76099616374	case-report	24			
 10.1083/jcb.107.3.981	metadata_not_a_notice					0			
 10.1083/jcb.138.6.1279	metadata_not_a_notice					0			
 10.1083/jcb.146.3.597	metadata_not_a_notice					0			
@@ -678,7 +680,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1091/mbc.e17-10-0579	metadata_not_a_notice					0			
 10.1091/mbc.e18-11-0752	metadata_not_a_notice					0			
 10.1093/ajcn/nqaa133	no_usable_notice_text					0			
-10.1093/ajcn/nqab431	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/35441210/	1441cadffe6cde0daeec59ed344419ba1e6ee56f191b0f78ac0259f692f7c458		1			
+10.1093/ajcn/nqab431	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/35441210/	1441cadffe6cde0daeec59ed344419ba1e6ee56f191b0f78ac0259f692f7c458		1			
 10.1093/aje/kwab114	metadata_not_a_notice					0			
 10.1093/aje/kww175	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC5962938.1/PMC5962938.1.xml	556b8045b57b62da9268fa6b4eaeead43d88c1f51d04c7c7e01663b6204b78f9	review-article	11			
 10.1093/ajrccm/aamag371	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13653601.1/PMC13653601.1.xml	e53ccc16cc66e53f5140ed218246e13d7a44c7d4577ebedaaf045dc0a7b8395d	correction	3	spreadsheet error or transfer | table or file omission	2	
@@ -691,7 +693,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1093/bioinformatics/btaa097	metadata_not_a_notice					0			
 10.1093/bioinformatics/btad631	metadata_not_a_notice					0			
 10.1093/bioinformatics/btaf084	metadata_not_a_notice					0			
-10.1093/bioinformatics/btp135	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/19276150/	ff0f5fd89bad95b4f5250887b4c6017290f19a65f1a5bb0901f3fc0fc0c4618a		1			
+10.1093/bioinformatics/btp135	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/19276150/	ff0f5fd89bad95b4f5250887b4c6017290f19a65f1a5bb0901f3fc0fc0c4618a		1			
 10.1093/bioinformatics/btu392	metadata_not_a_notice					0			
 10.1093/bioinformatics/btu440	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4147893.1/PMC4147893.1.xml	01e9eb7e04e3a8ef81206298ea3145ae792428aed7a9a74969fd40108f305396	research-article	62			
 10.1093/bioinformatics/btw794	metadata_not_a_notice					0			
@@ -700,12 +702,12 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1093/bioinformatics/btz696	no_usable_notice_text					0			
 10.1093/biostatistics/kxr040	metadata_not_a_notice					0			
 10.1093/biostatistics/kxv048	metadata_not_a_notice					0			
-10.1093/biostatistics/kxx004	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/28334132/	ae2480ff06127faab8f419009b304373d1a5ed690852adc6eea674128136d1b6		1			
+10.1093/biostatistics/kxx004	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/28334132/	ae2480ff06127faab8f419009b304373d1a5ed690852adc6eea674128136d1b6		1			
 10.1093/biostatistics/kxy072	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC6409416.1/PMC6409416.1.xml	c445dbec4e115fa8a0ee1c8f5a4b4711eff0ea00253a9c389eff29c9f2624799	correction	5	spreadsheet error or transfer	3	
 10.1093/bjc/azab020	metadata_not_a_notice					0			
 10.1093/brain/awaa161	metadata_not_a_notice					0			
 10.1093/brain/awab266	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC8536929.1/PMC8536929.1.xml	49ef0c48befed2db352f47898ecc00582f5e454277e3c99fca94825d58268797	correction	2			
-10.1093/brain/awaf155	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/40279376/	e8e4b44596eca2c48fdfe9b0969809d332c93283bbc2e6fbc47519d59f647203		1			
+10.1093/brain/awaf155	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/40279376/	e8e4b44596eca2c48fdfe9b0969809d332c93283bbc2e6fbc47519d59f647203		1			
 10.1093/braincomms/fcab034	metadata_not_a_notice					0			
 10.1093/cercor/bhab270	no_usable_notice_text					0			
 10.1093/cid/ciaf223	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC12272838.1/PMC12272838.1.xml	17792bbd9a83553d24cedf526b915af107cf78c711341d5dd77f1ae428e8c4c1	correction	5			
@@ -716,13 +718,13 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1093/ehjcr/ytac441	metadata_not_a_notice					0			
 10.1093/ejcts/ezaa286	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC7781524.1/PMC7781524.1.xml	fab74341723112e3b68ce2c4af69b7535ccdae144da2c5f473e25e7562e301c9	research-article	31			
 10.1093/ejo/cjae034	metadata_not_a_notice					0			
-10.1093/eurheartj/ehv728	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4872285.1/PMC4872285.1.xml	95dabdcc0db38e7ba422001908232f12084e43bb74b9543d36f8c5849a00e66c	research-article	42			
+10.1093/eurheartj/ehv728	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4872285.1/PMC4872285.1.xml	95dabdcc0db38e7ba422001908232f12084e43bb74b9543d36f8c5849a00e66c	research-article	42			
 10.1093/fampra/cmad007	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC12014900.1/PMC12014900.1.xml	4c8712c3ba43c619a97f52e821b291b726936322cf38819661986ca65684fbc5	correction	13	table or file omission	7,12	
 10.1093/g3journal/jkac206	metadata_not_a_notice					0			
 10.1093/gerona/glae288	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC11662349.1/PMC11662349.1.xml	8cd8aa904f680c43a317aa5d9613b26593fd374bf589432c25989d09a18d96cb	correction	3			
 10.1093/gigascience/giaf066	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC12266832.1/PMC12266832.1.xml	5d8c5abe4edecf5b45b95d9060b7e20f5ec44350303750f06fbd9f8559303fcb	retraction	5	spreadsheet error or transfer | table or file omission	4	
 10.1093/heapol/czab046	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC8227990.1/PMC8227990.1.xml	d287207f7f415ff7d3bc976fa3e5c6aafe98f34b0e852dd883d9e1b9c11c23d7	correction	6	spreadsheet error or transfer | table or file omission	3,6	
-10.1093/hmg/ddaa106	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/32504093/	70be641529c39aec4b9f06dd96bb2ed9e60b4cfc8a58cdd8a3adc6c86ea92290		1			
+10.1093/hmg/ddaa106	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/32504093/	70be641529c39aec4b9f06dd96bb2ed9e60b4cfc8a58cdd8a3adc6c86ea92290		1			
 10.1093/hmg/ddab082	no_usable_notice_text					0			
 10.1093/hmg/ddab127	metadata_not_a_notice					0			
 10.1093/hmg/ddad120	no_usable_notice_text					0			
@@ -766,7 +768,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1093/nop/npac073	metadata_not_a_notice					0			
 10.1093/nsr/nwaa227	metadata_not_a_notice					0			
 10.1093/ntr/ntp148	metadata_not_a_notice					0			
-10.1093/pch/pxaa102	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/34336053/	d34a5ddd28ae13c04b07e5076153e99a54b9a97d27ac124f93ea2ca25bb7d4fe		1			
+10.1093/pch/pxaa102	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/34336053/	d34a5ddd28ae13c04b07e5076153e99a54b9a97d27ac124f93ea2ca25bb7d4fe		1			
 10.1093/pch/pxaa114	metadata_not_a_notice					0			
 10.1093/plcell/koab050	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC8254509.1/PMC8254509.1.xml	e5c95a233005c767f2cd4b715b1f16dbcf058f885fe7e82ce49df43b1bc632c7	research-article	86			
 10.1093/plphys/kiab580	no_usable_notice_text					0			
@@ -775,7 +777,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1093/schbul/sbad036	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC10483444.1/PMC10483444.1.xml	2c52cab984220e888cbcbe3b6fd4c39552778127ba7ae9e1990fbd9025dbf4c1	correction	26			
 10.1093/sleep/zsad211	no_usable_notice_text					0			
 10.1093/synbio/ysab016	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC8379372.1/PMC8379372.1.xml	484e6eb55c4b185c31086e6809648c7739d8e5b8fa13706389da11ae310a4732	correction	7	file transfer error | spreadsheet error or transfer	3	
-10.1095/biolreprod.110.090530	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/21312389/	219b841930ff45c871b33e8b963720dc55fe13b250c86f3b891608b0911a8e9c		1			
+10.1095/biolreprod.110.090530	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/21312389/	219b841930ff45c871b33e8b963720dc55fe13b250c86f3b891608b0911a8e9c		1			
 10.1096/fj.03-1241com.err	no_usable_notice_text					0			
 10.1097/00006123-199804000-00070	metadata_not_a_notice					0			
 10.1097/01.md.0000236956.74128.76	metadata_not_a_notice					0			
@@ -819,7 +821,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1101/2022.01.14.476352	metadata_not_a_notice					0			
 10.1101/2022.06.24.497446	metadata_not_a_notice					0			
 10.1101/2022.11.09.515866	metadata_not_a_notice					0			
-10.1101/2025.08.18.670788	no_structural_cue_in_notice	indexed abstract	https://doi.org/10.1101/2025.08.18.670788	a0f0ea442371ce751fe7b2447e98e14cfb7e9037efd22fedae4e393eebc55731		1			
+10.1101/2025.08.18.670788	article_not_a_notice	indexed abstract	https://doi.org/10.1101/2025.08.18.670788	a0f0ea442371ce751fe7b2447e98e14cfb7e9037efd22fedae4e393eebc55731		1			
 10.1101/gr.214460.116	no_usable_notice_text					0			
 10.1104/pp.104.900172	no_usable_notice_text					0			
 10.1105/tpc.105.170960	metadata_not_a_notice					0			
@@ -833,7 +835,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1109/tbme.2012.2211356	metadata_not_a_notice					0			
 10.1109/tbme.2021.3100770	metadata_not_a_notice					0			
 10.1109/tcbb.2016.2586060	metadata_not_a_notice					0			
-10.1109/tgrs.2017.2702126	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/30166745/	8dc2eb961faa3286f6d0fbe43f83e98ef4d72b0c11aa80536a6a347442c04507		1			
+10.1109/tgrs.2017.2702126	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/30166745/	8dc2eb961faa3286f6d0fbe43f83e98ef4d72b0c11aa80536a6a347442c04507		1			
 10.1109/tmi.2021.3082578	metadata_not_a_notice					0			
 10.1109/tmi.2026.3677132	metadata_not_a_notice					0			
 10.1109/tuffc.2020.3037946	metadata_not_a_notice					0			
@@ -856,7 +858,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1111/evo.14629	metadata_not_a_notice					0			
 10.1111/febs.70755	no_usable_notice_text					0			
 10.1111/hex.70767	metadata_not_a_notice					0			
-10.1111/j.1542-474x.2002.tb00177.x	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/12431306/	f120716a378123797888687a047830618bd7c40d8a4065e5bdc0c469af7ed7b8		1			
+10.1111/j.1542-474x.2002.tb00177.x	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/12431306/	f120716a378123797888687a047830618bd7c40d8a4065e5bdc0c469af7ed7b8		1			
 10.1111/j.1752-8062.2011.00290.x	metadata_not_a_notice					0			
 10.1111/joa.14074	no_usable_notice_text					0			
 10.1111/jocd.15153	metadata_not_a_notice					0			
@@ -871,7 +873,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1111/os.13528	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC9627060.1/PMC9627060.1.xml	ba1a48f115640143bbcdaa608efdc63ce28416fe6c2c62e206168f1ef607bee1	research-article	42			
 10.1111/pan.15124	metadata_not_a_notice					0			
 10.1113/jp278957	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC7318612.1/PMC7318612.1.xml	666768eae4bcfce90d38e2cf3e6cf7bbe58f36d1caf9d68c9c39443e6b151348	research-article	58			
-10.1117/1.jmi.3.2.024002	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/27213166/	96ad7728b7e1d874be4a0ef0fd8033a013463d3637e3b724dcb9d247e9a78591		1			
+10.1117/1.jmi.3.2.024002	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/27213166/	96ad7728b7e1d874be4a0ef0fd8033a013463d3637e3b724dcb9d247e9a78591		1			
 10.1117/1.nph.10.1.013503	metadata_not_a_notice					0			
 10.1117/1.nph.7.3.035009	metadata_not_a_notice					0			
 10.1117/1.nph.9.1.015001	metadata_not_a_notice					0			
@@ -879,7 +881,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1117/12.2292581	metadata_not_a_notice					0			
 10.1118/1.3665704	metadata_not_a_notice					0			
 10.1118/1.4866223	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/24694120/	07cfd5ef682f8be6d3c166909ce8ddc4d749097c26f79d6d24265fdb908f8b03		1			
-10.1118/1.4894709	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/25281971/	056c12abea68fa56e81e25fd125897bf38283877d06a6cc5b9b7158a7a176082		1			
+10.1118/1.4894709	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/25281971/	056c12abea68fa56e81e25fd125897bf38283877d06a6cc5b9b7158a7a176082		1			
 10.1118/1.4894724	metadata_not_a_notice					0			
 10.1119/1.1986103	no_usable_notice_text					0			
 10.1120/jacmp.v11i1.2961	metadata_not_a_notice					0			
@@ -901,7 +903,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1128/aem.00917-23	no_usable_notice_text					0			
 10.1128/aem.01226-25	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC12542680.1/PMC12542680.1.xml	073f31d744a2363a13f0c06eedfb07d2140047ef53ebe2047e2ee0223b7b4220	correction	4	spreadsheet error or transfer	2	
 10.1128/aem.02509-25	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC12915313.1/PMC12915313.1.xml	54741c141464396e8c7de2b889be8ce4e822185828e6e76e50077b780fab718e	correction	5			
-10.1128/jcm.01226-09	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/20164284/	fef09763ed457a8d9c1738e7df264985b78a55c1d5f23bb320c1518e6f986b59		1			
+10.1128/jcm.01226-09	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/20164284/	fef09763ed457a8d9c1738e7df264985b78a55c1d5f23bb320c1518e6f986b59		1			
 10.1128/jcm.25.5.966-966.1987	no_usable_notice_text					0			
 10.1128/jvi.01946-17	no_usable_notice_text					0			
 10.1128/jvi.75.5.2508b-2508b.2001	no_usable_notice_text					0			
@@ -960,7 +962,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1155/2022/9862315	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC9168100.1/PMC9168100.1.xml	019a3eb24cf2a27f0c6080a0f7b16eb7046ce856eccc181a5f27c0b6fdfd05af	retraction	5			
 10.1155/joph/8833830	metadata_not_a_notice					0			
 10.1155/tbed/9796375	no_usable_notice_text					0			
-10.1159/000448889	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/28101489/	3a7123291e3389048490d0187bb42c63be1506560a02f96bb93930d8fd8c6727		1			
+10.1159/000448889	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/28101489/	3a7123291e3389048490d0187bb42c63be1506560a02f96bb93930d8fd8c6727		1			
 10.1159/000453162	metadata_not_a_notice					0			
 10.11604/pamj.2024.48.182.44793	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC11645710.1/PMC11645710.1.xml	8696040a334ab3a0dcf0536c7b40685c8223081a8e4b1f2550c3682ed1af99ec	research-article	54			
 10.1161/jaha.116.003264	metadata_not_a_notice					0			
@@ -973,7 +975,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1167/tvst.14.1.22	metadata_not_a_notice					0			
 10.1172/jci.insight.124403	metadata_not_a_notice					0			
 10.1172/jci117725	metadata_not_a_notice					0			
-10.1172/jci136873	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/32478678/	9b68518367276585077fd90c3b499f1c67d9ea5c889001666156850a2690db69		1			
+10.1172/jci136873	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/32478678/	9b68518367276585077fd90c3b499f1c67d9ea5c889001666156850a2690db69		1			
 10.1172/jci162359	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC9246374.1/PMC9246374.1.xml	e30971a50ed8dc9cb3a33c940e508c163d6bded97295c5b1e0fb5bd763c3087e	correction	7			
 10.1177/0003702817694381	metadata_not_a_notice					0			
 10.1177/00243639251328388	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC11996823.1/PMC11996823.1.xml	9e748ee1f3305a220bd84adaf4331ef4103a363c1cf4c9ca7fd8fbc6ffe6785d	correction	2			
@@ -1029,7 +1031,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1182/blood.2024025371	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC11302442.1/PMC11302442.1.xml	0e94fcdf8d84ce948d9b6d3d0b0da639e5f781a6365f37c28f4d25008fe05df5	correction	1	file transfer error | spreadsheet error or transfer | table or file omission	1	1
 10.1182/bloodadvances.2016003798	metadata_not_a_notice					0			
 10.1182/bloodadvances.2018027979	metadata_not_a_notice					0			
-10.1182/bloodadvances.2020001996	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/33635334/	9db9ff5a74ab1c1b2c3e06a76d2a72f3a2fb069c58ad3f727f8a05206618297f		1			
+10.1182/bloodadvances.2020001996	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/33635334/	9db9ff5a74ab1c1b2c3e06a76d2a72f3a2fb069c58ad3f727f8a05206618297f		1			
 10.1182/bloodadvances.2020003714	metadata_not_a_notice					0			
 10.1182/bloodadvances.2020003811	metadata_not_a_notice					0			
 10.1182/bloodadvances.2024013112	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC11068523.1/PMC11068523.1.xml	d064b078e4a4a2b8e03002609f9ed753c84907f2055e2188ffc634c53ee88236	correction	22			
@@ -1039,7 +1041,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1186/1471-2105-9-324	metadata_not_a_notice					0			
 10.1186/1471-213x-7-133	metadata_not_a_notice					0			
 10.1186/1471-2156-10-82	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC2806376.1/PMC2806376.1.xml	d95f9851bc92394668177ad15623cdce46e8ec09fc66dbc57df3abfe30bcb9d2	research-article	80			
-10.1186/1471-2156-13-9	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3310824.1/PMC3310824.1.xml	49a52e36a8a8442ec80217b080167b809d69daeda6e58c07557d7ca492d14f34	product-review	38	file transfer error | table or file omission	23,24,26	
+10.1186/1471-2156-13-9	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3310824.1/PMC3310824.1.xml	49a52e36a8a8442ec80217b080167b809d69daeda6e58c07557d7ca492d14f34	product-review	38			
 10.1186/1471-2164-5-10	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC356910.1/PMC356910.1.xml	be8e3b8e6f877d7e021d21dd2e3176f7dbf6a1d330cbd6ab499e4774d226eed6	research-article	32			
 10.1186/1471-2369-10-33	metadata_not_a_notice					0			
 10.1186/1471-2377-11-45	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3088894.1/PMC3088894.1.xml	ef78400e0525af1725ac1d99f4ce2f980528746dc33dcdd468b4faf8d43cd149	correction	10	table or file omission	6	
@@ -1076,7 +1078,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1186/s12859-024-05868-6	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC11304821.1/PMC11304821.1.xml	782e9f261d83bd572287eb7b6528bebccaa1df6985359e17671d013e67f21880	correction	5	spreadsheet error or transfer	4,5	
 10.1186/s12859-026-06656-0	metadata_not_a_notice					0			
 10.1186/s12863-025-01339-w	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC12281668.1/PMC12281668.1.xml	fb98bf7f078e24e8be30066f33fde4703d573c5e20e22c87e870c50b9362a63c	correction	3	table or file omission	3	
-10.1186/s12864-016-3141-0	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1186/s12864-016-3141-0	23b12af2eab19d2f790384778754d99e7634db888f3d69f745fc8c720aac199c		5			
+10.1186/s12864-016-3141-0	no_structural_cue_in_notice	publisher body	https://doi.org/10.1186/s12864-016-3141-0	826429b92ca93d88f7979a21de8c324764acaaf959438da5ca21c0b5adb9a069		4			
 10.1186/s12864-017-4271-8	metadata_not_a_notice					0			
 10.1186/s12864-018-5034-x	metadata_not_a_notice					0			
 10.1186/s12864-020-6540-1	no_structural_cue_in_notice	indexed abstract	https://doi.org/10.1186/s12864-020-6540-1	c5030663936852f03b7e6a2abdcaa54fae7d73ca0574d09806a19f0790927667		1			
@@ -1111,7 +1113,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1186/s12916-024-03588-5	metadata_not_a_notice					0			
 10.1186/s12916-026-04817-9	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13020130.1/PMC13020130.1.xml	3b5732e92bf670bf73108d4a0e38ff55fef952f90b930a15d8966951ee8b939b	correction	20	table or file omission	19,20	
 10.1186/s12917-024-04388-y	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC11995463.1/PMC11995463.1.xml	35c9ee9cc4a2b773bcaf41a025ebf7b7f38bb0f2d54d5dcc36251730af0c5bfb	correction	9			
-10.1186/s12918-019-0681-3	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1186/s12918-019-0681-3	8dfbcaa3f0dd49738e2f78183c1111e75f88719802430845afeacf7e2363fc6e		5			
+10.1186/s12918-019-0681-3	no_structural_cue_in_notice	publisher body	https://doi.org/10.1186/s12918-019-0681-3	0110eb4a69b04d7fd75ef7f95741075dc9278a0e5d9fc921f4472ec62232f240		2			
 10.1186/s12938-025-01330-7	metadata_not_a_notice					0			
 10.1186/s12939-024-02330-0	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC11566815.1/PMC11566815.1.xml	0fe72796b2b9934d27570c5c53efe99ccb421a01ed69bc33b9ca10f519d2f378	correction	7			
 10.1186/s12941-025-00803-w	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC12243415.1/PMC12243415.1.xml	1746249ef665543f3a3599e8068f0a6bdba1df5ce6cfbffcd95f23c1e7230e9e	correction	15	table or file omission	2	
@@ -1143,7 +1145,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1186/s13287-023-03540-z	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC10617065.1/PMC10617065.1.xml	51a30900882e2313b274bb1b688b9a16c6a5193238771bb5e92d2010dee9eb4e	correction	8			
 10.1186/s13293-026-00949-y	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13621670.1/PMC13621670.1.xml	94fbe33f5f0a323ab9b2a5887c13fd25fec91360ad6a66be043993dcaa56d4b9	research-article	101			
 10.1186/s13550-025-01277-9	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC12227408.1/PMC12227408.1.xml	86b1b749839dbb82fb5e23137937dd1337e2890dee069cd876630b6f6d4c01f9	research-article	93			
-10.1186/s13578-026-01604-0	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1186/s13578-026-01604-0	19fab153c230e601405ccbb62c8df3de423ff75fe75d598cd510137bef3ec6f7		5			
+10.1186/s13578-026-01604-0	no_structural_cue_in_notice	publisher body	https://doi.org/10.1186/s13578-026-01604-0	bc60477305aac1dc8eae67b3641934d350e338d5b70223414605122f66475482		4			
 10.1186/s13613-016-0165-1	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4991981.1/PMC4991981.1.xml	151b271edbed05c566277c4f78a9f2906866e253ed2ba8d70b22fa3282bb1c6e	correction	4	table or file omission	1	
 10.1186/s13643-017-0664-7	metadata_not_a_notice					0			
 10.1186/s13643-023-02362-7	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC10652478.1/PMC10652478.1.xml	5ccb8a4d7926ad4459c8fa5f0711474d41b571be04fd55bbc6e4a790de66956e	research-article	94			
@@ -1203,14 +1205,31 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1364/boe.10.006029	metadata_not_a_notice					0			
 10.1364/boe.382162	metadata_not_a_notice					0			
 10.1364/boe.411117	metadata_not_a_notice					0			
+10.1364/boe.610382	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13671696.1/PMC13671696.1.xml	0f09317b65151fe7d90f58a74a74210f851146366cb58cc5246674e6f9130608	research-article	71			
 10.1364/josaa.414098	no_structural_cue_in_notice	indexed abstract	https://doi.org/10.1364/josaa.414098	7c921a0f4a2e32d012fed5cd4a96cca20a84ed8b25eb6c5862ff4f1da0432b14		1			
 10.1364/josaa.581576	no_structural_cue_in_notice	indexed abstract	https://doi.org/10.1364/josaa.581576	b84380b9f13b87b899419ca41ac3193e4ff6793969bea1e3281da121e0671b3c		1			
-10.1371/annotation/23b15701-3c35-49db-8dae-d4ef99e50d55	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1371/annotation/23b15701-3c35-49db-8dae-d4ef99e50d55	80745e14f7a6be79d42beab815b57764f5b40f424fcb900d61dbb89a1f253320		2			
+10.1371/annotation/042f2803-a625-4b2a-bd08-ce50799e4cf6	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC2927221.1/PMC2927221.1.xml	ab82ca8ed9c5f06d3d75b479309b17436090b830726db799b6d42d405b6a1524	correction	2			
+10.1371/annotation/196dc3ba-c963-46ee-a41d-2cb862ef2736	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3894305.1/PMC3894305.1.xml	d66c356b0b53ba58f02676f72259a2ebbe0dc4903e1c346fa4f15089e6f4ca12	correction	2	table or file omission	1	
+10.1371/annotation/23b15701-3c35-49db-8dae-d4ef99e50d55	no_structural_cue_in_notice	publisher body	https://doi.org/10.1371/annotation/23b15701-3c35-49db-8dae-d4ef99e50d55	80745e14f7a6be79d42beab815b57764f5b40f424fcb900d61dbb89a1f253320		1			
 10.1371/annotation/25fa551c-b31c-438b-827f-8b6caa83a65c	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC2918398.1/PMC2918398.1.xml	4d9642a8eabb6ea08f873de023a88f970a09f73d0d9015a99917fcc1c6e3feb5	correction	1			
+10.1371/annotation/2ce2152b-b063-432c-be3f-e2836f8198d8	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3813777.1/PMC3813777.1.xml	be05c964a1f65bb11ca5ccd299a1171d3473c4a39578269b6f3ead30fdb87880	correction	2	table or file omission	1	
+10.1371/annotation/349e7f3a-c9ce-4de2-b369-254ae8ab76cd	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC2641020.1/PMC2641020.1.xml	392469391ffd0a534932829ff5d5e7fedd9cd452205415dfdc1c149a035123b4	correction	2			
 10.1371/annotation/39194a57-4480-4f8e-b6fa-e7e0993d029b	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3721962.1/PMC3721962.1.xml	f98dabed8db7416e6056353f3c7c6fe3d6656dc76163d54ee7e50f0f6ba65e85	correction	1	spreadsheet error or transfer	1	
+10.1371/annotation/3e7e6415-fb12-4a87-89e6-f87d2e800ba8	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3567835.1/PMC3567835.1.xml	32488b25514d3a70c9d58d1fcec2185c57eecf3c611cb2956d18eddd826ee176	correction	8	table or file omission	3	
 10.1371/annotation/3f02ad8b-6dac-4460-a969-90b3f5eb1306	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3686615.1/PMC3686615.1.xml	96bc3c806e21806288823cff6227734e8f586c9e99508bb5f0862d2430ceadcb	correction	3	table or file omission	1	
+10.1371/annotation/5326b2ea-4388-4d50-8b86-407a3c5250e4	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3826720.1/PMC3826720.1.xml	848b8213f16d65b5f7b841ac7fd99a289d71b4b49542e1e36f5c90035fafb542	correction	9	table or file omission	1	
 10.1371/annotation/6a678269-9623-4a13-8b19-4e9431ff3cb6	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC2738648.1/PMC2738648.1.xml	8be8ed34edfce5fe56431566dc6c5cb3e7ca753ecccc42e7ad1350d6125224f6	correction	2	spreadsheet error or transfer	2	
-10.1371/annotation/74fad966-c4c8-487c-a0fc-affb959ca508	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1371/annotation/74fad966-c4c8-487c-a0fc-affb959ca508	58d2c8d9b99bf558456226a6316fa36c86b2658891dac17bf9b4883ca8056c6c		3			
+10.1371/annotation/74fad966-c4c8-487c-a0fc-affb959ca508	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC2556497.1/PMC2556497.1.xml	014938d238c62f76fb8dcbd01b5b3c6917e7cf41b51f29b2db1861c686b34fea	correction	3			
+10.1371/annotation/7e9bf57e-a45f-4a22-95ee-eece21d282c8	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3865333.1/PMC3865333.1.xml	14dcc6585b7c5292fb027a28d3d77644195fe57274deedf493f25b5aaf3b52b6	correction	4	table or file omission	2	
+10.1371/annotation/8d1d51b9-81be-4351-ba45-27e3afdea13a	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC2763894.1/PMC2763894.1.xml	cba93f47ae6b98b06f278269376090e583cc159587ecff2b8aa6e894dc64e748	correction	2	table or file omission	1	
+10.1371/annotation/9a79fb7e-dce5-4525-9df5-dc130679c155	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3907584.1/PMC3907584.1.xml	7023d7982a0033ea57d119b675c99cb7abd41dce5972df93628c26105cbdf353	correction	6			
+10.1371/annotation/a9a7f37a-3fa7-4f7f-8310-1339bf5a666e	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3868671.1/PMC3868671.1.xml	888bdb540e7ae940431877e473b4d0caff0908f33127400db92464ee69db014d	correction	2	table or file omission	1	
+10.1371/annotation/c55d5089-ba2f-449d-8696-2bc8395978db	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC2890702.1/PMC2890702.1.xml	b75ca8c67f6c5d1a5acb28c22301e204fe3b22e30f9ae68c55cc739e67afac42	correction	2	table or file omission	1	
+10.1371/annotation/cbc71d72-f1a2-45de-9d4a-cb0c8dc076b5	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3815353.1/PMC3815353.1.xml	df66fcc97168776567de85ab6f1ab47cf24ab988775001cd5e88a46ab3d100b5	correction	2			
+10.1371/annotation/d8de7f3c-6be2-44b6-b835-3cfd1518d7f5	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3875714.1/PMC3875714.1.xml	192627b6c5c7715d5810a24e5698994fb0b0529016a6227d50f09b0364a43727	correction	19	table or file omission	3	
+10.1371/annotation/ecd1e074-2618-4ad0-95c0-efdb467c714b	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3906386.1/PMC3906386.1.xml	aa9e31e8c44fd3c1dc8748b622766c04e5fd748828d90d334efef457584a4956	correction	5	table or file omission	1	
+10.1371/annotation/f1f8c791-61e9-45c6-a455-92c6dadf9f06	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3875691.1/PMC3875691.1.xml	c16444fb60d482d92495393235c11c23a5ee28891d45b4e56023fbc9b6d6debd	correction	8			
+10.1371/journal.pbio.1001997	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4203484.1/PMC4203484.1.xml	7030e8a7011ba1df8f460719ac84c3ae33637d7c1a77dd52bdc16e26a63e3971	correction	14			
 10.1371/journal.pbio.1002092	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4349889.1/PMC4349889.1.xml	b477e0790d8c5997d762a6d19cf293baadcbb82b1a6555eed0503475029a49d1	correction	6	table or file omission	1	
 10.1371/journal.pbio.1002102	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4368600.1/PMC4368600.1.xml	b544ae7faccfceb48567a9242d0c1a59a1201db7582d58da4164def0a6baf8c0	correction	25			
 10.1371/journal.pbio.1002150	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4414553.1/PMC4414553.1.xml	9d1130fcb41c22300cbaae5c71d5641df729bafa813eba13b90d392bca2b0429	correction	12	table or file omission	8	
@@ -1227,8 +1246,9 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1371/journal.pbio.3003849	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13249188.1/PMC13249188.1.xml	c79289bd4d54cef14217197c3354d297efe8008ecb77eb8fb3651666c6f9f24b	correction	17			
 10.1371/journal.pcbi.1003494	metadata_not_a_notice					0			
 10.1371/journal.pcbi.1003538	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3967932.1/PMC3967932.1.xml	da40a551689f272b86a0eac00f5c6087b6c4c1ce27019be218358a128f712d5b	research-article	70			
+10.1371/journal.pcbi.1003617	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3984072.1/PMC3984072.1.xml	f9606f9b4572bb59928069a9946173e4e696b831f73b7da9a9b2b4dd3262be86	correction	12	table or file omission	5	
 10.1371/journal.pcbi.1005118	metadata_not_a_notice					0			
-10.1371/journal.pcbi.1005478	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1371/journal.pcbi.1005478	6d6c2c52f6ead9247a428cf6dae38afe1207e79d939c537ce02b0e89edabd61c		2			
+10.1371/journal.pcbi.1005478	no_structural_cue_in_notice	publisher body	https://doi.org/10.1371/journal.pcbi.1005478	6d6c2c52f6ead9247a428cf6dae38afe1207e79d939c537ce02b0e89edabd61c		1			
 10.1371/journal.pcbi.1005537	metadata_not_a_notice					0			
 10.1371/journal.pcbi.1006189	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC6037342.1/PMC6037342.1.xml	40da22a3d3c22f4d13a49bdba62b0a82b0f2d5fa1c6ee4ab9ced75ad90a33014	correction	5	table or file omission	1	
 10.1371/journal.pcbi.1007981	metadata_not_a_notice					0			
@@ -1241,6 +1261,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1371/journal.pdig.0000957	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC12282889.1/PMC12282889.1.xml	0b05b93938e19863d1d254b9eefa7448d63505c96af61b5964c99b9c0916914d	correction	3			
 10.1371/journal.pdig.0001307	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13001935.1/PMC13001935.1.xml	b76c37cb92b299351b0b3cc03c8339740222aaf5179c6bb796432c90ba01a8c3	correction	10	file transfer error	1	
 10.1371/journal.pdig.0001592	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13372119.1/PMC13372119.1.xml	f42ee35e72a2915efca0d703182b57860d8b6a6025dd07bb15433080ae862419	retraction	13			
+10.1371/journal.pgen.0030169	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC1994714.1/PMC1994714.1.xml	09e4b1b6d49c5d4b90903bdcc3ad6f4fd1b3367bec4fa755f41014286e7d1e18	correction	6	truncation wording	4	4
 10.1371/journal.pgen.1000456	metadata_not_a_notice					0			
 10.1371/journal.pgen.1005807	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4709098.1/PMC4709098.1.xml	211d01f0d72f0cc889a73a066bd27923597a767d94252ea1e7ed02e7f706ca4b	correction	9			
 10.1371/journal.pgen.1005958	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4805378.1/PMC4805378.1.xml	0848fa2f6473e4fc6d5db230ccf936f82a16f619a7816f0d82f8d4f5cd3e52a1	correction	4	table or file omission	1	
@@ -1271,6 +1292,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1371/journal.pgph.0005812	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC12782361.1/PMC12782361.1.xml	e977a45dffd354975f05dc362deebfe32dea01506527e85490b958c864e46deb	correction	3			
 10.1371/journal.pgph.0007403	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13623107.1/PMC13623107.1.xml	7640a4aa170384895f479b6a21f09ee615820e17b3f6fa7f1d91561cd41d4870	correction	2	file transfer error	1	
 10.1371/journal.pgph.0007404	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13623138.1/PMC13623138.1.xml	c423c09ac76926541e8a99a2d5bc69d39cb8a8c13c6140fabd3ddd8fd4066403	correction	3	file transfer error	1	
+10.1371/journal.pmed.1001716	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4131850.1/PMC4131850.1.xml	f6e0397f9a92ffe5b0d918fe584ac955d31bd4cdb5d0fb690cfa3ab751b2719a	correction	10	table or file omission	1	
 10.1371/journal.pmed.1003310	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC7390261.1/PMC7390261.1.xml	b94c418bb380fa89d82da7235bd9a835ab4d2c91805946348aa7dc5446c683a1	correction	4	table or file omission	1	
 10.1371/journal.pmed.1004470	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC11405057.1/PMC11405057.1.xml	de6ea0b26d1b77eb851fbe84ab27bfd370a360b7e4d4f86275054987f0517378	correction	33	table or file omission	12	
 10.1371/journal.pmed.1004627	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC12097641.1/PMC12097641.1.xml	3ebe3ee6b931b1b44c94aaac6a8d7ff6725193bc6d6dba47e68410e83be71146	correction	3	file transfer error	1	
@@ -1303,21 +1325,41 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1371/journal.pone.0074561	metadata_not_a_notice					0			
 10.1371/journal.pone.0079759	metadata_not_a_notice					0			
 10.1371/journal.pone.0088276	metadata_not_a_notice					0			
+10.1371/journal.pone.0089708	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3936013.1/PMC3936013.1.xml	3fca3fc199fdbb55005ef1d68948c37bc0a1e2270031bc64906390fc0224da93	correction	4	table or file omission	1	
+10.1371/journal.pone.0092484	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3948945.1/PMC3948945.1.xml	ef17c12e49f274a905baa33e50020f08bb40fd7eff25f4de5bacf19bc862a5db	correction	21			
+10.1371/journal.pone.0094514	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3972092.1/PMC3972092.1.xml	725107f7a48f2529845a45518daf9beba935faa566d5ca2d4bcd1af2d00dd23f	correction	8			
+10.1371/journal.pone.0095818	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3991720.1/PMC3991720.1.xml	e7afbeafd6b6f57c76adf55169936b14f8eb7cb508930dc5c53258c5e0ed3911	correction	10			
+10.1371/journal.pone.0096961	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4010522.1/PMC4010522.1.xml	d99555ac54109a90c5c7c106da1d1da017f7f07f7574aff6c2c48cb6b114cad2	correction	7			
+10.1371/journal.pone.0097795	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4016360.1/PMC4016360.1.xml	70e21396b322fa2a81eacc561e898f97d6c2f794a5e31868057db8960d593a42	correction	7			
+10.1371/journal.pone.0099456	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4041866.1/PMC4041866.1.xml	6249e1c0c76fa51f2c729720524a31372531e6759a30351e3f545e8c8eee344c	correction	25			
 10.1371/journal.pone.0099721	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4041855.1/PMC4041855.1.xml	9c7e36d875cd48f0ea7c62736393621868e4d2da9fab4f77f9370ab8d6d91e19	correction	7			
+10.1371/journal.pone.0101091	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4069167.1/PMC4069167.1.xml	cf83115259ab72803ecc1d65b64dc819a80396d8fbf50abdd09f3c61586a07a1	correction	7	table or file omission	4	
+10.1371/journal.pone.0101404	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4072792.1/PMC4072792.1.xml	e7c02aba6e188b954f3d56be02f6841c6f78431c96a67fde1e3732c93da3dcae	correction	7			
+10.1371/journal.pone.0101613	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4069187.1/PMC4069187.1.xml	e8659ffb28d71a4963993c503dc10dea4d335103e165de9ee85b4d30192077fc	correction	7			
+10.1371/journal.pone.0101641	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4069171.1/PMC4069171.1.xml	80813c8439e808b6355427a340db53bda510b3ce35b79640fbb6922458010af1	correction	7	table or file omission	1	
 10.1371/journal.pone.0101724	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4081778.1/PMC4081778.1.xml	6c90705bed78de96161cdd4d4c2109a971255d75ea28f77677841c6a9a7927cf	correction	7			
+10.1371/journal.pone.0102639	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4085019.1/PMC4085019.1.xml	e6dcd5d380c70843cf34dd9bb871194a24ff978e7bdd36c1c9a1d1563e8b3c3a	correction	7			
+10.1371/journal.pone.0102728	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4087035.1/PMC4087035.1.xml	10865242b9067b61d552cfb704fb5d08a2c3087ff5cfc5a8f6fca6efa9a34397	correction	7			
+10.1371/journal.pone.0102932	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4092143.1/PMC4092143.1.xml	e86140be78cd05ff9bfa1717461407c242d4eff4cbad4dee0f0a13f5cf14137e	correction	7			
 10.1371/journal.pone.0104981	metadata_not_a_notice					0			
 10.1371/journal.pone.0105523	metadata_not_a_notice					0			
+10.1371/journal.pone.0105923	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4128807.1/PMC4128807.1.xml	f357a146a15ca555e05b8a8dfdef30c580199167a36993849d71a429e6a51f03	correction	7			
+10.1371/journal.pone.0106137	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4136916.1/PMC4136916.1.xml	624d63ceb168aaf41236889f906bdc5884d1e736f9b9545aca53b54cf7cdf47b	correction	7			
 10.1371/journal.pone.0110069	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4182631.1/PMC4182631.1.xml	cc83d4f8eb214237f3aa3e8568ea9c2dc42279874b3baa294a02a2ecd99b8a39	correction	7	table or file omission	1	
 10.1371/journal.pone.0110889	metadata_not_a_notice					0			
+10.1371/journal.pone.0111828	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4206509.1/PMC4206509.1.xml	b5b139ec7d6b41f1c198f65b2acae951292c6d2dbf6c3ffb645a1c8c859f7daf	correction	7			
+10.1371/journal.pone.0111832	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4239039.1/PMC4239039.1.xml	9bf00958d0156ad7f712be50b6dea8029ca10255d4d417833598612dee952183	correction	10	table or file omission	1	
 10.1371/journal.pone.0112417	metadata_not_a_notice					0			
 10.1371/journal.pone.0114273	metadata_not_a_notice					0			
 10.1371/journal.pone.0114341	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4244164.1/PMC4244164.1.xml	93337996df2b0881a53ae312d16302e36402c6b03f79129820efb8caa9fa7068	correction	12			
 10.1371/journal.pone.0115284	metadata_not_a_notice					0			
+10.1371/journal.pone.0116036	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4266658.1/PMC4266658.1.xml	55e6c2fc31f906c04eb2543d79fefba4c191e7b18aa5ec5433429d277475b70f	correction	8			
+10.1371/journal.pone.0116243	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4269446.1/PMC4269446.1.xml	461b3310165bbd3b3d79ecb6cc2fcc0fb890c4ec415a068084f30372dcdf26ec	correction	4			
 10.1371/journal.pone.0117638	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4352057.1/PMC4352057.1.xml	e54f9229849480feed765ef749d03b1d5b3c5fda32134104dd733e60e43f415b	correction	5			
 10.1371/journal.pone.0117870	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4312023.1/PMC4312023.1.xml	c1e89cf47fc80192ef03b7e0e0cf942f342ec0cbd3f7d74324f1a6883651bded	correction	5			
 10.1371/journal.pone.0118036	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4312017.1/PMC4312017.1.xml	ef21a7cbfb667de5dbb7ed84ad2f3325db7c96b4939eafe73c640284197c8405	correction	6	table or file omission	3	
 10.1371/journal.pone.0118172	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4320074.1/PMC4320074.1.xml	a6fa38d6ee8badc3baa013661e343a428073b7c885ed15580625b67de0b00ae4	correction	4			
-10.1371/journal.pone.0118257	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1371/journal.pone.0118257	f33828fdf46d915e4893dec03a0066cbca8bc7dfae0ac466f5f4952f11f663a5		2			
+10.1371/journal.pone.0118257	no_structural_cue_in_notice	publisher body	https://doi.org/10.1371/journal.pone.0118257	f33828fdf46d915e4893dec03a0066cbca8bc7dfae0ac466f5f4952f11f663a5		1			
 10.1371/journal.pone.0118444	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4376913.1/PMC4376913.1.xml	3fad4268c5410e48a20af7095f8c79015958792fce20e3ecfef02401ccd3f495	correction	4			
 10.1371/journal.pone.0119890	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4373876.1/PMC4373876.1.xml	31083c35dfba563ee34cd6c773d7965cd2957578b9880221852fb389dc43e58e	correction	4	table or file omission	1	
 10.1371/journal.pone.0119927	metadata_not_a_notice					0			
@@ -1348,7 +1390,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1371/journal.pone.0146635	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4701183.1/PMC4701183.1.xml	3e68f0086be16ca714c2c8b849270415dfa2a4aba7acdc78e17eee98275110f2	correction	5			
 10.1371/journal.pone.0147510	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4714755.1/PMC4714755.1.xml	792ad9fd6a1ee44446661d4d8a3ad02b72d6e0c7e4d5b91e7f52a871fd47c7bf	correction	11	table or file omission	1	
 10.1371/journal.pone.0150509	metadata_not_a_notice					0			
-10.1371/journal.pone.0152532	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1371/journal.pone.0152532	693b93d9a00a4c06be5abc050fac0aca6a82ed5cf29e2fdf7c7cc7dcfb9c915a		2			
+10.1371/journal.pone.0152532	no_structural_cue_in_notice	publisher body	https://doi.org/10.1371/journal.pone.0152532	693b93d9a00a4c06be5abc050fac0aca6a82ed5cf29e2fdf7c7cc7dcfb9c915a		3			
 10.1371/journal.pone.0152631	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4807008.1/PMC4807008.1.xml	d95272d523aeac39ccc9d14bb19b44fa8d45f492f9ce91f6877d241db23e4744	correction	6			
 10.1371/journal.pone.0152713	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4807007.1/PMC4807007.1.xml	071724e1729a3e94c67d319024aba1b2fa5b39e9829a47e9c1efde003d1db557	correction	3	table or file omission	1	
 10.1371/journal.pone.0153844	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4838303.1/PMC4838303.1.xml	35d560f82e44656f090aff578f0007fdef2f172ec1590eb0c6da7bf0af8a1918	research-article	52			
@@ -1595,7 +1637,9 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1371/journal.pone.0362565	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13750563.1/PMC13750563.1.xml	1b33f7fcfaca1517751fbab3c8cf95a7403d067ef4e0133c1d9dbcd41feab00b	correction	3	file transfer error	1	
 10.1371/journal.pone.0362885	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13759109.1/PMC13759109.1.xml	bf0a946e27caa529884686e42ddc023bc24621a8d0be22ee41dd1bec018d9f45	correction	2	file transfer error	1	
 10.1371/journal.pone.0363343	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13784593.1/PMC13784593.1.xml	79b87bd9eb92c610f0368f2b15f9a8b65a5e7112e1c0929d8dd98b27353db793	correction	3			
+10.1371/journal.ppat.1004126	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3989325.1/PMC3989325.1.xml	f398c13989423e9ae74f55b914415c7c8db6b58145dfdc81d177b287baa6e092	correction	25			
 10.1371/journal.ppat.1004260	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4065136.1/PMC4065136.1.xml	b9f5269e5a3f170405784a64e7ce902e9ae1e773585dd19068825feb77d12013	correction	76	table or file omission	1,26,58	
+10.1371/journal.ppat.1004612	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4270803.1/PMC4270803.1.xml	b1cba0a74d1e141cd46c562adf5ae64a36a0bfb35559b4171bc614076fe396fd	correction	4	table or file omission	1	
 10.1371/journal.ppat.1005627	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4858414.1/PMC4858414.1.xml	69617507af2db66b037c5f088d617a097f059908f58e7f1090640a7014b31bf4	correction	37			
 10.1371/journal.ppat.1006109	metadata_not_a_notice					0			
 10.1371/journal.ppat.1006294	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC5415000.1/PMC5415000.1.xml	8407e46a2d64be471f0c1dededb62573db5bee099606c15ec8fe1e3533f367d3	correction	7			
@@ -1639,11 +1683,11 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1523/jneurosci.2897-13.2013	no_usable_notice_text					0			
 10.1523/jneurosci.3189-04.2004	metadata_not_a_notice					0			
 10.1523/jneurosci.3455-10.2010	metadata_not_a_notice					0			
-10.15252/embj.201797470	candidate	publisher paragraphs	https://doi.org/10.15252/embj.201797470	a85d8eafbd277df85a20a96508d395d6a84eb633822b4aab68121b322b72cd52		8	file transfer error	2	
-10.15252/embj.2021109070	candidate	publisher paragraphs	https://doi.org/10.15252/embj.2021109070	b5d982aa88fed462f995c07905b613142f21a1909dce3c4972f4f5e798d4880a		5	table or file omission	3	
-10.15252/embj.2023113962	candidate	publisher paragraphs	https://doi.org/10.15252/embj.2023113962	34576bbf20e31b3d7780ae970227b9bfe090a49cbb397778a77e05ee8c310bcb		11	table or file omission	5	
-10.15252/embr.202051028	candidate	publisher paragraphs	https://doi.org/10.15252/embr.202051028	c7041fdda38ff5a05c898ca378f698df1f5374592932ff3d543ddd30e0df836d		6	table or file omission	2	
-10.15252/embr.202153596	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.15252/embr.202153596	1d547a8ca0408df5874601534e96fa199164baf5d5ec3f5b42b4bcc5a309add9		1			
+10.15252/embj.201797470	candidate	publisher body	https://doi.org/10.15252/embj.201797470	92738be51a71cca8a394064ff3c561db2d4165795753477b48931ee9cd9134c5		6	file transfer error	1	
+10.15252/embj.2021109070	candidate	publisher body	https://doi.org/10.15252/embj.2021109070	63a6d2def0933bc0751b575f50c626a06737ff36b414ec8ecb5ca3544bfc8c76		1	table or file omission	1	
+10.15252/embj.2023113962	candidate	publisher body	https://doi.org/10.15252/embj.2023113962	59250e98b554956e87b7965155a207862db9d425a84183111e2c20245fb25c5f		35	table or file omission	13	
+10.15252/embr.202051028	candidate	publisher body	https://doi.org/10.15252/embr.202051028	dd1c5247ecaa29f49e4ec2919d5ce1e55539e7ed965f801416b13235588f4b0c		10	table or file omission	2	
+10.15252/embr.202153596	no_structural_cue_in_notice	publisher body	https://doi.org/10.15252/embr.202153596	f7e5ccb96aa7b12c8e29ecf96c45916ca965f48bbbccaffa8684d8b60f42d35e		22			
 10.15252/emmm.201505846	metadata_not_a_notice					0			
 10.15252/emmm.201506039	metadata_not_a_notice					0			
 10.15252/emmm.201607284	metadata_not_a_notice					0			
@@ -1656,10 +1700,10 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.1590/1516-3180.2021.0773.r2.14022022	metadata_not_a_notice					0			
 10.1590/2176-9451.19.4.071-079.oar	metadata_not_a_notice					0			
 10.1590/2177-6709.28.5.e2123166.oar	metadata_not_a_notice					0			
-10.1631/jzus.b14e0203	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.1631/jzus.b14e0203	3367c04f7dbd5c7fe77d72ad4f0aad413b921c32b91dbe71fcdbccc315f7740d		5			
+10.1631/jzus.b14e0203	no_structural_cue_in_notice	publisher body	https://doi.org/10.1631/jzus.b14e0203	a2874c4dbf3030295fcbb5cff8b2ee60710e902f69b68ec683c95a3a3dad4fcc		1			
 10.17691/stm2020.12.5.07	metadata_not_a_notice					0			
 10.17691/stm2021.13.5.07	metadata_not_a_notice					0			
-10.18240/ijo.2018.06.20	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/29977817/	221409fb06c55c8d28069e6fc390f2803554e78777adce35923990d0c4327fa2		1			
+10.18240/ijo.2018.06.20	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/29977817/	221409fb06c55c8d28069e6fc390f2803554e78777adce35923990d0c4327fa2		1			
 10.18240/ijo.2019.02.16	metadata_not_a_notice					0			
 10.18240/ijo.2019.07.08	metadata_not_a_notice					0			
 10.18632/oncotarget.28778	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC12598637.1/PMC12598637.1.xml	04e729c9a8a3daeecfc77db35b59b5a58ed25f05c600b0f443cbcba3b07742f2	correction	3	spreadsheet error or transfer	1	
@@ -1673,12 +1717,13 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.21037/tau-20-1236	metadata_not_a_notice					0			
 10.21037/tau.2019.06.23	metadata_not_a_notice					0			
 10.21037/tlcr-24-168	metadata_not_a_notice					0			
-10.2106/jbjs.17.00164	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC5805276.1/PMC5805276.1.xml	90a3bba433d23174b288a403954c5372243282def91df05ba66246185bc04df0	brief-report	28			
+10.2106/jbjs.17.00164	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC5805276.1/PMC5805276.1.xml	90a3bba433d23174b288a403954c5372243282def91df05ba66246185bc04df0	brief-report	28			
 10.21203/rs.3.rs-10731415/v1	metadata_not_a_notice					0			
 10.21203/rs.3.rs-1108625/v1	metadata_not_a_notice					0			
-10.21203/rs.3.rs-11271710/v1	no_structural_cue_in_notice	indexed abstract	https://doi.org/10.21203/rs.3.rs-11271710/v1	757cf1ad897ccda61c226ac2e134864165f08df66b62bb41e149d04818cee0af		1			
+10.21203/rs.3.rs-11271710/v1	article_not_a_notice	indexed abstract	https://doi.org/10.21203/rs.3.rs-11271710/v1	757cf1ad897ccda61c226ac2e134864165f08df66b62bb41e149d04818cee0af		1			
 10.2147/clep.s206267	metadata_not_a_notice					0			
 10.2147/clep.s619634	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13165493.1/PMC13165493.1.xml	be678b48a0678a3698d876071c43b37a137b3062ea98ba6c9958b4dceb1e0c57	correction	9	spreadsheet error or transfer	2	
+10.2147/jpr.s662117	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13796036.1/PMC13796036.1.xml	68355d854b1c5e6140f7ee357f69b12dae694bddafbf40ecbf6c4d557336aa50	correction	37			
 10.2147/opth.s115798	metadata_not_a_notice					0			
 10.2147/opth.s296744	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC7903962.1/PMC7903962.1.xml	6cd8714a5678c5e6b1424c70579ebf8029089cd663ec2391917d10c7be086356	research-article	58			
 10.2147/opth.s298007	metadata_not_a_notice					0			
@@ -1726,8 +1771,8 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.2967/jnumed.115.166967	metadata_not_a_notice					0			
 10.2967/jnumed.119.235515	metadata_not_a_notice					0			
 10.2967/jnumed.121.262773	metadata_not_a_notice					0			
-10.2967/jnumed.124.268520	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/39884774/	edc7b2d093fe29e8cc37952dc99146a677b1cbaae8f90e40022d9d6f6fcada45		1			
-10.2967/jnumed.125.270168	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/40935609/	ac9522e3fde2405142637616362ea4caddd8c9d7dbea12a36c797a08c7f27de4		1			
+10.2967/jnumed.124.268520	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/39884774/	edc7b2d093fe29e8cc37952dc99146a677b1cbaae8f90e40022d9d6f6fcada45		1			
+10.2967/jnumed.125.270168	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/40935609/	ac9522e3fde2405142637616362ea4caddd8c9d7dbea12a36c797a08c7f27de4		1			
 10.31083/rcm25882	metadata_not_a_notice					0			
 10.3138/physio.61.2.88	metadata_not_a_notice					0			
 10.31661/gmj.v15i.3885	metadata_not_a_notice					0			
@@ -1737,10 +1782,11 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.3174/ajnr.a3920	metadata_not_a_notice					0			
 10.3174/ajnr.a3952	metadata_not_a_notice					0			
 10.3174/ajnr.a4619	no_usable_notice_text					0			
+10.3201/eid1011.c11011	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3329064.1/PMC3329064.1.xml	9f4055a60dc581096372de54f4ffa57573e8019942253d290eeda64f22d7168c	correction	3			
 10.32872/cpe.11435	metadata_not_a_notice					0			
 10.3341/kjo.2020.0114	metadata_not_a_notice					0			
 10.3341/kjo.2026.0057	metadata_not_a_notice					0			
-10.3346/jkms.2015.30.1.118	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.3346/jkms.2015.30.1.118	fe14ce61b5002743b252f3e7de0b1aa6135c2486df84c77295dc746baa1df609		1			
+10.3346/jkms.2015.30.1.118	no_structural_cue_in_notice	publisher body	https://doi.org/10.3346/jkms.2015.30.1.118	fe14ce61b5002743b252f3e7de0b1aa6135c2486df84c77295dc746baa1df609		3			
 10.3346/jkms.2023.38.e390	metadata_not_a_notice					0			
 10.3346/jkms.2026.41.e235	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13574552.1/PMC13574552.1.xml	4ea6334ed03f8f57f07db92d5f8110aae7382c4e7229295a77724a4e694daac4	research-article	40			
 10.3346/jkms.2026.41.e29	metadata_not_a_notice					0			
@@ -1804,7 +1850,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.3389/fninf.2017.00017	metadata_not_a_notice					0			
 10.3389/fninf.2020.607901	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC7660113.1/PMC7660113.1.xml	2b265f6917047f331554e2cde1b5a6dcd415c9c6b3b39ac714f98a916a516582	correction	2			
 10.3389/fnins.2014.00434	metadata_not_a_notice					0			
-10.3389/fnins.2017.00089	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC5326785.1/PMC5326785.1.xml	06719594d0c88eb60100beac1822157d8ae4bd8b15156b55e6f69d49e89e34e1	methods-article	77			
+10.3389/fnins.2017.00089	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC5326785.1/PMC5326785.1.xml	06719594d0c88eb60100beac1822157d8ae4bd8b15156b55e6f69d49e89e34e1	methods-article	77			
 10.3389/fnins.2017.00453	metadata_not_a_notice					0			
 10.3389/fnins.2018.01005	metadata_not_a_notice					0			
 10.3389/fnins.2019.00821	metadata_not_a_notice					0			
@@ -1821,7 +1867,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.3389/fphys.2020.530635	metadata_not_a_notice					0			
 10.3389/fphys.2021.734320	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC8417435.1/PMC8417435.1.xml	e969100b50a9fb2212b24ee98e7bc5c094e225b8427eb62fcab74ac662ef09fc	correction	3	spreadsheet error or transfer	1	
 10.3389/fphys.2022.1127730	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC9872718.1/PMC9872718.1.xml	3fcf684399a504123a71711cf3a5aad9938144fa25c5a4592363b4909f66ca14	correction	6			
-10.3389/fphys.2026.1800162	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.3389/fphys.2026.1800162	54c8380d67ff518057429ca6d28ff531f93ba5b5dcabce793026998916acd9c2		4			
+10.3389/fphys.2026.1800162	no_structural_cue_in_notice	publisher body	https://doi.org/10.3389/fphys.2026.1800162	54c8380d67ff518057429ca6d28ff531f93ba5b5dcabce793026998916acd9c2		15			
 10.3389/fpls.2020.00653	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC7290127.1/PMC7290127.1.xml	2be71110adb44b04678493ff8acc822ee25f653d2f4914082a69f524d09bf1d2	correction	7			
 10.3389/fpls.2020.596349	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC7527431.1/PMC7527431.1.xml	76719d017671cadd80eb5e98d1563a4b336848496720f611d0a711f340225e30	correction	1	table or file omission	1	
 10.3389/fpls.2021.829508	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC8814848.1/PMC8814848.1.xml	c926a36cc26e700e46a2f8d0fd54467b7d5dba4f2e2fa8ec24b580a2fbaabe9f	correction	7			
@@ -1838,12 +1884,12 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.3389/fpsyg.2023.1236746	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC10353613.1/PMC10353613.1.xml	e1638ddcca12c1ba667364f52dcbf0e443ffd01c2cedb49c68ad8f2d58045dda	correction	8			
 10.3389/fpsyg.2023.1320743	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC10751360.1/PMC10751360.1.xml	439de47a0543e77221d0622a49580c87ac74ee9dd7969c4b21a2c7958bd1591d	correction	14	spreadsheet error or transfer	13	
 10.3389/fpsyg.2025.1498258	metadata_not_a_notice					0			
-10.3389/fpsyg.2025.1686437	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.3389/fpsyg.2025.1686437	a05e66aacecb1060695b1ad57f7cf054bf8831401c46de557d8e3e8c17d7fddd		4			
+10.3389/fpsyg.2025.1686437	no_structural_cue_in_notice	publisher body	https://doi.org/10.3389/fpsyg.2025.1686437	a05e66aacecb1060695b1ad57f7cf054bf8831401c46de557d8e3e8c17d7fddd		14			
 10.3389/fpsyg.2026.1965586	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13625673.1/PMC13625673.1.xml	51349507e7a2aae02dbe38eff8f9fa056f98b8bcbff94946a8ca8bbb7d3288b5	correction	4			
 10.3389/fpsyt.2016.00173	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC5066181.1/PMC5066181.1.xml	7ee27a84129c0f97dce2574a5e3e2d0987515bc34e3d1e0aa4303cca99b6bcd1	correction	52			
 10.3389/fpsyt.2023.1226698	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC10400711.1/PMC10400711.1.xml	a8f3238597542cc1dbb61f63f70b28fa291a7b60c6616fc26d425df11fcb4b58	correction	74			
 10.3389/fpubh.2021.759014	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC8496404.1/PMC8496404.1.xml	8e5f84ebb5db7300d058ac509d2ba02d4f832b2d061c80ec072a71e55a9ca707	correction	13			
-10.3389/fpubh.2025.1672618	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC12537747.1/PMC12537747.1.xml	d72c9222f14daac0a2807f1a539d8318b187cae220790f3a0e6a6c633bdbe311	systematic-review	60			
+10.3389/fpubh.2025.1672618	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC12537747.1/PMC12537747.1.xml	d72c9222f14daac0a2807f1a539d8318b187cae220790f3a0e6a6c633bdbe311	systematic-review	60			
 10.3389/frai.2021.759022	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC8473988.1/PMC8473988.1.xml	21c9d2cc9fc54148713bdb5b92f60e89e4855019571d8e2d284dec0787949568	correction	10			
 10.3389/frai.2025.1708566	metadata_not_a_notice					0			
 10.3389/frai.2026.1947948	metadata_not_a_notice					0			
@@ -1859,7 +1905,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.3390/ani15121803	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC12189837.1/PMC12189837.1.xml	fd04b9ded81658b5a115390931c9017b82dde98a6edbbeb9b2b614a17c12eb7c	correction	23			
 10.3390/ani15202948	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC12560923.1/PMC12560923.1.xml	dde51aa80ae9c78828659d802bed191a99e078ef0205bfe8e1528da87233776f	correction	6	spreadsheet error or transfer | table or file omission	1	
 10.3390/antib10010008	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC7931086.1/PMC7931086.1.xml	a0f317dd45070371b961b795a427f579b0d9ab96802cb9d4faa1a3a87135571b	research-article	39			
-10.3390/bioengineering11101018	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC11505294.1/PMC11505294.1.xml	aca33ce71d7546f7ec89ebca46bb8e475a8ad67944dcb7df591467df61ce9f86	other	80			
+10.3390/bioengineering11101018	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC11505294.1/PMC11505294.1.xml	aca33ce71d7546f7ec89ebca46bb8e475a8ad67944dcb7df591467df61ce9f86	other	80			
 10.3390/bioengineering12030262	metadata_not_a_notice					0			
 10.3390/bioengineering13040396	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13113694.1/PMC13113694.1.xml	f4623655311333e203193f8f03a2db7f27fd1f1f3abfc6dece1f8e2232026b05	research-article	138			
 10.3390/bioengineering9080392	metadata_not_a_notice					0			
@@ -1870,6 +1916,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.3390/brainsci12060715	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC9221117.1/PMC9221117.1.xml	170fddceb325ee11f85ab22e537c4c6b1015b1fc7e1d3b7741c18d65bf94ce69	correction	14			
 10.3390/brainsci14100959	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC11506493.1/PMC11506493.1.xml	a0ed03f299b108cecd9dc5b5a9c517c78783468b0beae13d26f591df3cda4680	correction	7	table or file omission	1,2	
 10.3390/brainsci15121330	metadata_not_a_notice					0			
+10.3390/brainsci16060649	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13296702.1/PMC13296702.1.xml	a44e314843d21e401dac9b411212881260e4ee5a7cffcd4202d7bf0b722591da	research-article	236			
 10.3390/cancers17111869	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC12153649.1/PMC12153649.1.xml	187eca8fa6e389d5bf314075cc25b5fde872849fd309c420ea0b619563bddf7e	correction	17	spreadsheet error or transfer | table or file omission	1,15	
 10.3390/cancers18010060	metadata_not_a_notice					0			
 10.3390/cells11152320	metadata_not_a_notice					0			
@@ -1998,7 +2045,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.3390/vetsci5030075	metadata_not_a_notice					0			
 10.34067/kid.0000000830	metadata_not_a_notice					0			
 10.34865/bb744041e9_4ad	metadata_not_a_notice					0			
-10.36740/wlek201910116	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/31982018/	05e65fd2d80057565f810e4da332accd984e3b7fad5e5d33ad1d820f67803edc		1			
+10.36740/wlek201910116	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/31982018/	05e65fd2d80057565f810e4da332accd984e3b7fad5e5d33ad1d820f67803edc		1			
 10.3747/co.v18i1.707	metadata_not_a_notice					0			
 10.3748/wjg.v11.i45.7084	metadata_not_a_notice					0			
 10.3758/s13421-025-01760-7	metadata_not_a_notice					0			
@@ -2006,7 +2053,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.3758/s13428-014-0546-z	metadata_not_a_notice					0			
 10.3758/s13428-021-01554-0	metadata_not_a_notice					0			
 10.3758/s13428-023-02086-5	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC10991075.1/PMC10991075.1.xml	7d60945ee863b2affc9fad594ee31a61e0e218c7fcb93ad6b69b4d4a1cbe0864	research-article	110			
-10.3758/s13428-026-03094-x	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.3758/s13428-026-03094-x	8111c7bd924012a2f97e38f3c57cad407af05e129b986c45e1616ce348475cb7		5			
+10.3758/s13428-026-03094-x	no_structural_cue_in_notice	publisher body	https://doi.org/10.3758/s13428-026-03094-x	bde52429b399750e448c0f48b2389e1b2faf621e2fe7268aead9db6939551d83		4			
 10.3791/53652	metadata_not_a_notice					0			
 10.3791/6309	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/30882800/	442795e76d781f671bdb637ee996492029928241d5417acaadb7709f2dcf9f32		1			
 10.3892/ijmm.2019.4177	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC6559297.1/PMC6559297.1.xml	e5ca0c0009421b575047f9d3fdcbd4578a1719331c2c202e6ac8de2c7a89a239	correction	5			
@@ -2028,6 +2075,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.4103/1673-5374.324826	metadata_not_a_notice					0			
 10.4103/1947-2714.139291	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4158648.1/PMC4158648.1.xml	fb4bf4e3fba0af89494df22379e1f682f476c1250bf4f086767f74a8c5f1c229	research-article	32			
 10.4103/2229-3485.210454	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC5543769.1/PMC5543769.1.xml	c0aecaf2c2dbb39a862259c273f98d6034a3a3451b63b8a3d0bb26807b6fee59	correction	35			
+10.4103/2230-8210.122611	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3872676.1/PMC3872676.1.xml	b52a9bee1f58b382d58a8c0d2ff8e1acd22901b36c4bfc2a80f5c3d4d80a0752	review-article	31			
 10.4103/2277-9175.216777	metadata_not_a_notice					0			
 10.4103/aca.aca_153_17	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC6350442.1/PMC6350442.1.xml	e968e7343e8281709fba40977623e33e72cc7cac20ddaed842fabc5254bbc2ee	research-article	42			
 10.4103/ajts.ajts_55_23	metadata_not_a_notice					0			
@@ -2050,6 +2098,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.4103/ojo.ojo_91_2020	metadata_not_a_notice					0			
 10.4111/kju.2013.54.7.472	metadata_not_a_notice					0			
 10.4161/epi.22846	metadata_not_a_notice					0			
+10.4269/ajtmh.2012.861err	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3247129.1/PMC3247129.1.xml	6cc201f11f692356e6241d6e2553dcd2a5f44b81381ba750ce3d4d331901ac1f	correction	1	table or file omission	1	
 10.4314/mmj.v32i2.2	metadata_not_a_notice					0			
 10.4314/rjmhs.v8i1.7	metadata_not_a_notice					0			
 10.4317/jced.56579	metadata_not_a_notice					0			
@@ -2065,7 +2114,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.52965/001c.124486	metadata_not_a_notice					0			
 10.52965/001c.157904	no_usable_notice_text					0			
 10.5312/wjo.v14.i6.411	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC10292064.1/PMC10292064.1.xml	152d94d2832be8caa23683c25fa3223e0fd96bae4dbbd5cbcd9cc732060bea27	research-article	54			
-10.5395/rde.2012.37.1.66	no_structural_cue_in_notice	publisher paragraphs	https://doi.org/10.5395/rde.2012.37.1.66	167e8e3aa3b6667f0401d8420bbcdc15adc53af5775f78b1457f3551696e909b		1			
+10.5395/rde.2012.37.1.66	no_usable_notice_text	publisher page without notice body	https://doi.org/10.5395/rde.2012.37.1.66	5074f09734045a9f8acf7c5c53706cf7afe05ce5e63447af6f2be57225f56d1d		0			
 10.5395/rde.2012.37.2.128	no_usable_notice_text					0			
 10.5455/aim.2016.24.178-181	metadata_not_a_notice					0			
 10.5455/medarh.2017.71.93-96	metadata_not_a_notice					0			
@@ -2081,7 +2130,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.62347/zzhp6340	metadata_not_a_notice					0			
 10.64898/2026.01.22.701164	metadata_not_a_notice					0			
 10.7181/acfs.2019.00731	metadata_not_a_notice					0			
-10.7224/1537-2073.2015-038	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/27803639/	2b53dab5111ca5d3a3456f2253b76b5acc417be7fbd93d95c7c8fb2e616fc0e8		1			
+10.7224/1537-2073.2015-038	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/27803639/	2b53dab5111ca5d3a3456f2253b76b5acc417be7fbd93d95c7c8fb2e616fc0e8		1			
 10.7326/m20-7003	metadata_not_a_notice					0			
 10.7508/aojnmb.2016.02.004	metadata_not_a_notice					0			
 10.7554/elife.03521	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4042339.1/PMC4042339.1.xml	f49dc699f82e5750c341229c53ed87de1d69660f12b646cc1d4e03179bedd553	correction	3	file transfer error | spreadsheet error or transfer | table or file omission	2	
@@ -2115,7 +2164,7 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.7717/peerj.5364	metadata_not_a_notice					0			
 10.7717/peerj.645	metadata_not_a_notice					0			
 10.7717/peerj.7973	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC6836751.1/PMC6836751.1.xml	26ce194e4537a95e764b7d9edaa4a8cd58ea4701f255984d62744875f15bab0d	research-article	35			
-10.7748/nm.2021.1980	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/35486495/	0b3430e85a27b4d504df64005989015d9abd918300cb5b482b4fd7573eaa6703		1			
+10.7748/nm.2021.1980	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/35486495/	0b3430e85a27b4d504df64005989015d9abd918300cb5b482b4fd7573eaa6703		1			
 10.7759/cureus.101912	metadata_not_a_notice					0			
 10.7759/cureus.108139	metadata_not_a_notice					0			
 10.7759/cureus.11542	metadata_not_a_notice					0			
@@ -2130,30 +2179,32 @@ record	stage	text_origin	source_url	sha256	notice_article_type	paragraphs	flags	
 10.7759/cureus.95012	metadata_not_a_notice					0			
 10.7759/cureus.c314	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC12459746.1/PMC12459746.1.xml	8d343a878401b3047271fba0d947c2c2f639cba7c51d6aa4e07655ee9e3dec1b	correction	3			
 10.7759/cureus.r154	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC11658167.1/PMC11658167.1.xml	7888f1883c919d1fc68d96523c4ced237b298308d27c7c99f22221894a9ee6af	retraction	1	spreadsheet error or transfer	1	
-10.7860/jcdr/2015/14140.6841	no_structural_cue_in_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/26676099/	7247a634d20e387a15a306d41266e75da8291fd094b46f3307cd1ca2eca06d87		1			
+10.7860/jcdr/2015/14140.6841	article_not_a_notice	indexed abstract	https://pubmed.ncbi.nlm.nih.gov/26676099/	7247a634d20e387a15a306d41266e75da8291fd094b46f3307cd1ca2eca06d87		1			
 10.9740/mhc.2024.02.033	metadata_not_a_notice					0			
 10.9778/cmajo.20180167	metadata_not_a_notice					0			
 10.9778/cmajo.20190022	metadata_not_a_notice					0			
 10.9778/cmajo.20190181	metadata_not_a_notice					0			
+10207160	metadata_not_a_notice					0			
 10703146	metadata_not_a_notice					0			
 10829204	metadata_not_a_notice					0			
 10945919	metadata_not_a_notice					0			
 12545688	metadata_not_a_notice					0			
 19259499	no_usable_notice_text					0			
+21045968	metadata_not_a_notice					0			
 21509104	metadata_not_a_notice					0			
+22324021	metadata_not_a_notice					0			
 24167323	metadata_not_a_notice					0			
+25954460	metadata_not_a_notice					0			
 30378595	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC5773023.1/PMC5773023.1.xml	f9fbfab2e4ebfc8883e251b7a7bfcc35702dfb231551f6007ee9f89b05bb6671	correction	18			
 31469637	metadata_not_a_notice					0			
 32577109	metadata_not_a_notice					0			
 38727132	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC11128949.1/PMC11128949.1.xml	20ad596642c55469ad0625f3a252b2eb2686ca93ee4ec44940418af39ee2182e	retraction	5	spreadsheet error or transfer	3	
 42067216	no_usable_notice_text					0			
+8705906	metadata_not_a_notice					0			
+8873639	metadata_not_a_notice					0			
+9336528	metadata_not_a_notice					0			
+9672010	metadata_not_a_notice					0			
 PMC1287946	no_usable_notice_text					0			
-PMC13296702	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13296702.1/PMC13296702.1.xml	a44e314843d21e401dac9b411212881260e4ee5a7cffcd4202d7bf0b722591da	research-article	236			
-PMC1335371	metadata_not_a_notice					0			
-PMC13662204	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13662204.1/PMC13662204.1.xml	d0eb500d1d6a8194ae55538171ed00fceb88499b77edd3ec5498271e40b0ad25	correction	4	spreadsheet error or transfer | table or file omission	2	2
-PMC13671696	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13671696.1/PMC13671696.1.xml	0f09317b65151fe7d90f58a74a74210f851146366cb58cc5246674e6f9130608	research-article	71			
-PMC13796036	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC13796036.1/PMC13796036.1.xml	68355d854b1c5e6140f7ee357f69b12dae694bddafbf40ecbf6c4d557336aa50	correction	37			
-PMC1487994	metadata_not_a_notice					0			
 PMC1679515	no_usable_notice_text					0			
 PMC1713208	no_usable_notice_text					0			
 PMC1717553	no_usable_notice_text					0			
@@ -2164,61 +2215,9 @@ PMC1736024	no_usable_notice_text					0
 PMC1736967	no_usable_notice_text					0			
 PMC1737634	no_usable_notice_text					0			
 PMC1867972	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC1867972.1/PMC1867972.1.xml	3e488dd079e1dbb521a9a94272ec260e3f623e92cf5d7a029ec91bebb128d466	correction	5	capacity wording or boundary count | truncation wording	1	1
-PMC1994714	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC1994714.1/PMC1994714.1.xml	09e4b1b6d49c5d4b90903bdcc3ad6f4fd1b3367bec4fa755f41014286e7d1e18	correction	6	truncation wording	4	4
-PMC2556497	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC2556497.1/PMC2556497.1.xml	014938d238c62f76fb8dcbd01b5b3c6917e7cf41b51f29b2db1861c686b34fea	correction	3			
 PMC2620553	no_usable_notice_text					0			
-PMC2641020	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC2641020.1/PMC2641020.1.xml	392469391ffd0a534932829ff5d5e7fedd9cd452205415dfdc1c149a035123b4	correction	2			
 PMC2654826	metadata_not_a_notice					0			
-PMC2763894	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC2763894.1/PMC2763894.1.xml	cba93f47ae6b98b06f278269376090e583cc159587ecff2b8aa6e894dc64e748	correction	2	table or file omission	1	
-PMC2890702	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC2890702.1/PMC2890702.1.xml	b75ca8c67f6c5d1a5acb28c22301e204fe3b22e30f9ae68c55cc739e67afac42	correction	2	table or file omission	1	
-PMC2927221	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC2927221.1/PMC2927221.1.xml	ab82ca8ed9c5f06d3d75b479309b17436090b830726db799b6d42d405b6a1524	correction	2			
-PMC2958267	metadata_not_a_notice					0			
-PMC310734	metadata_not_a_notice					0			
-PMC3247129	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3247129.1/PMC3247129.1.xml	6cc201f11f692356e6241d6e2553dcd2a5f44b81381ba750ce3d4d331901ac1f	correction	1	table or file omission	1	
-PMC3274565	metadata_not_a_notice					0			
-PMC3329064	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3329064.1/PMC3329064.1.xml	9f4055a60dc581096372de54f4ffa57573e8019942253d290eeda64f22d7168c	correction	3			
-PMC3567835	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3567835.1/PMC3567835.1.xml	32488b25514d3a70c9d58d1fcec2185c57eecf3c611cb2956d18eddd826ee176	correction	8	table or file omission	3	
-PMC3575011	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3575011.1/PMC3575011.1.xml	a52d18eed11c62ef21a4954c858751dbff8ebf2ff1bedf1d3180262e54672fc9	correction	8			
-PMC3813777	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3813777.1/PMC3813777.1.xml	be05c964a1f65bb11ca5ccd299a1171d3473c4a39578269b6f3ead30fdb87880	correction	2	table or file omission	1	
-PMC3815353	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3815353.1/PMC3815353.1.xml	df66fcc97168776567de85ab6f1ab47cf24ab988775001cd5e88a46ab3d100b5	correction	2			
-PMC3826720	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3826720.1/PMC3826720.1.xml	848b8213f16d65b5f7b841ac7fd99a289d71b4b49542e1e36f5c90035fafb542	correction	9	table or file omission	1	
-PMC3865333	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3865333.1/PMC3865333.1.xml	14dcc6585b7c5292fb027a28d3d77644195fe57274deedf493f25b5aaf3b52b6	correction	4	table or file omission	2	
-PMC3868671	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3868671.1/PMC3868671.1.xml	888bdb540e7ae940431877e473b4d0caff0908f33127400db92464ee69db014d	correction	2	table or file omission	1	
-PMC3872676	article_not_a_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3872676.1/PMC3872676.1.xml	b52a9bee1f58b382d58a8c0d2ff8e1acd22901b36c4bfc2a80f5c3d4d80a0752	review-article	31			
-PMC3875691	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3875691.1/PMC3875691.1.xml	c16444fb60d482d92495393235c11c23a5ee28891d45b4e56023fbc9b6d6debd	correction	8			
-PMC3875714	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3875714.1/PMC3875714.1.xml	192627b6c5c7715d5810a24e5698994fb0b0529016a6227d50f09b0364a43727	correction	19	table or file omission	3	
-PMC3894305	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3894305.1/PMC3894305.1.xml	d66c356b0b53ba58f02676f72259a2ebbe0dc4903e1c346fa4f15089e6f4ca12	correction	2	table or file omission	1	
-PMC3906386	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3906386.1/PMC3906386.1.xml	aa9e31e8c44fd3c1dc8748b622766c04e5fd748828d90d334efef457584a4956	correction	5	table or file omission	1	
-PMC3907584	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3907584.1/PMC3907584.1.xml	7023d7982a0033ea57d119b675c99cb7abd41dce5972df93628c26105cbdf353	correction	6			
-PMC3936013	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3936013.1/PMC3936013.1.xml	3fca3fc199fdbb55005ef1d68948c37bc0a1e2270031bc64906390fc0224da93	correction	4	table or file omission	1	
-PMC3948945	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3948945.1/PMC3948945.1.xml	ef17c12e49f274a905baa33e50020f08bb40fd7eff25f4de5bacf19bc862a5db	correction	21			
-PMC3950115	metadata_not_a_notice					0			
 PMC395971	no_usable_notice_text					0			
-PMC3972092	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3972092.1/PMC3972092.1.xml	725107f7a48f2529845a45518daf9beba935faa566d5ca2d4bcd1af2d00dd23f	correction	8			
-PMC3984072	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3984072.1/PMC3984072.1.xml	f9606f9b4572bb59928069a9946173e4e696b831f73b7da9a9b2b4dd3262be86	correction	12	table or file omission	5	
-PMC3989325	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3989325.1/PMC3989325.1.xml	f398c13989423e9ae74f55b914415c7c8db6b58145dfdc81d177b287baa6e092	correction	25			
-PMC3991720	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC3991720.1/PMC3991720.1.xml	e7afbeafd6b6f57c76adf55169936b14f8eb7cb508930dc5c53258c5e0ed3911	correction	10			
-PMC4010522	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4010522.1/PMC4010522.1.xml	d99555ac54109a90c5c7c106da1d1da017f7f07f7574aff6c2c48cb6b114cad2	correction	7			
-PMC4016360	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4016360.1/PMC4016360.1.xml	70e21396b322fa2a81eacc561e898f97d6c2f794a5e31868057db8960d593a42	correction	7			
-PMC4041866	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4041866.1/PMC4041866.1.xml	6249e1c0c76fa51f2c729720524a31372531e6759a30351e3f545e8c8eee344c	correction	25			
-PMC4069167	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4069167.1/PMC4069167.1.xml	cf83115259ab72803ecc1d65b64dc819a80396d8fbf50abdd09f3c61586a07a1	correction	7	table or file omission	4	
-PMC4069171	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4069171.1/PMC4069171.1.xml	80813c8439e808b6355427a340db53bda510b3ce35b79640fbb6922458010af1	correction	7	table or file omission	1	
-PMC4069187	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4069187.1/PMC4069187.1.xml	e8659ffb28d71a4963993c503dc10dea4d335103e165de9ee85b4d30192077fc	correction	7			
-PMC4072792	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4072792.1/PMC4072792.1.xml	e7c02aba6e188b954f3d56be02f6841c6f78431c96a67fde1e3732c93da3dcae	correction	7			
-PMC4085019	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4085019.1/PMC4085019.1.xml	e6dcd5d380c70843cf34dd9bb871194a24ff978e7bdd36c1c9a1d1563e8b3c3a	correction	7			
-PMC4087035	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4087035.1/PMC4087035.1.xml	10865242b9067b61d552cfb704fb5d08a2c3087ff5cfc5a8f6fca6efa9a34397	correction	7			
-PMC4092143	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4092143.1/PMC4092143.1.xml	e86140be78cd05ff9bfa1717461407c242d4eff4cbad4dee0f0a13f5cf14137e	correction	7			
-PMC4128807	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4128807.1/PMC4128807.1.xml	f357a146a15ca555e05b8a8dfdef30c580199167a36993849d71a429e6a51f03	correction	7			
-PMC4131850	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4131850.1/PMC4131850.1.xml	f6e0397f9a92ffe5b0d918fe584ac955d31bd4cdb5d0fb690cfa3ab751b2719a	correction	10	table or file omission	1	
-PMC4136916	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4136916.1/PMC4136916.1.xml	624d63ceb168aaf41236889f906bdc5884d1e736f9b9545aca53b54cf7cdf47b	correction	7			
-PMC4203484	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4203484.1/PMC4203484.1.xml	7030e8a7011ba1df8f460719ac84c3ae33637d7c1a77dd52bdc16e26a63e3971	correction	14			
-PMC4206509	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4206509.1/PMC4206509.1.xml	b5b139ec7d6b41f1c198f65b2acae951292c6d2dbf6c3ffb645a1c8c859f7daf	correction	7			
-PMC4239039	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4239039.1/PMC4239039.1.xml	9bf00958d0156ad7f712be50b6dea8029ca10255d4d417833598612dee952183	correction	10	table or file omission	1	
-PMC4266658	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4266658.1/PMC4266658.1.xml	55e6c2fc31f906c04eb2543d79fefba4c191e7b18aa5ec5433429d277475b70f	correction	8			
-PMC4269446	no_structural_cue_in_notice	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4269446.1/PMC4269446.1.xml	461b3310165bbd3b3d79ecb6cc2fcc0fb890c4ec415a068084f30372dcdf26ec	correction	4			
-PMC4270803	candidate	PMC full text	https://pmc-oa-opendata.s3.amazonaws.com/PMC4270803.1/PMC4270803.1.xml	b1cba0a74d1e141cd46c562adf5ae64a36a0bfb35559b4171bc614076fe396fd	correction	4	table or file omission	1	
-PMC4419956	metadata_not_a_notice					0			
 PMC4429736	no_usable_notice_text					0			
 PMC55936	no_usable_notice_text					0			
-PMC8338658	metadata_not_a_notice					0			
-title:tadamadynamicwholestandapproximationforthetassgrowthmodelerratum2005novdecv81no6p815	no_structural_cue_in_notice	indexed abstract	https://doi.org/	28c49ed1bd4185f06539830cb740002c75fb8899e94c4b1ae3459195ccc861a1		1			
+title:tadamadynamicwholestandapproximationforthetassgrowthmodelerratum2005novdecv81no6p815	article_not_a_notice	indexed abstract	https://doi.org/	28c49ed1bd4185f06539830cb740002c75fb8899e94c4b1ae3459195ccc861a1		1			

@@ -5,21 +5,21 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1001/jamanetworkopen.2020.10511	10.1001/jamanetworkopen.2020.10511	32667655	PMC7364336	2020	research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_transfer
 10.1001/jamanetworkopen.2021.18141	10.1001/jamanetworkopen.2021.18141	34313740	PMC8317016	2021	Comparative Study|Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_transfer
 10.1001/jamapediatrics.2018.4082	10.1001/jamapediatrics.2018.4082			2018	Crossref corrective update	crossref_3
-10.1002/14651858.cd003602	10.1002/14651858.cd003602		PMC4171455	2002		pmc_sheet
-10.1002/14651858.cd004510.pub3	10.1002/14651858.cd004510.pub3		PMC6823218	2006		pmc_sheet
-10.1002/14651858.cd005321.pub2	10.1002/14651858.cd005321.pub2		PMC8884110	2006		pmc_sheet
-10.1002/14651858.cd006219.pub4	10.1002/14651858.cd006219.pub4		PMC8493442	2021		pmc_sheet
-10.1002/14651858.cd006391.pub2	10.1002/14651858.cd006391.pub2		PMC7052813	2012		pmc_sheet
+10.1002/14651858.cd003602	10.1002/14651858.cd003602	12076491	PMC4171455	2002		pmc_sheet
+10.1002/14651858.cd004510.pub3	10.1002/14651858.cd004510.pub3	17054207	PMC6823218	2006		pmc_sheet
+10.1002/14651858.cd005321.pub2	10.1002/14651858.cd005321.pub2	16625635	PMC8884110	2006		pmc_sheet
+10.1002/14651858.cd006219.pub4	10.1002/14651858.cd006219.pub4	34611902	PMC8493442	2021		pmc_sheet
+10.1002/14651858.cd006391.pub2	10.1002/14651858.cd006391.pub2	23152236	PMC7052813	2012		pmc_sheet
 10.1002/14651858.cd009799.pub2	10.1002/14651858.cd009799.pub2	26899152	PMC5032141	2016	Meta-Analysis|Research Support, Non-U.S. Gov't|Systematic Review|systematic-review|Journal Article|Research Support, N.I.H., Extramural	epmc_named_missing
 10.1002/14651858.cd009877.pub2	10.1002/14651858.cd009877.pub2	29633784	PMC6494484	2018	Meta-Analysis|Research Support, Non-U.S. Gov't|Systematic Review|systematic-review|Journal Article	epmc_named_missing
-10.1002/14651858.cd010842.pub2	10.1002/14651858.cd010842.pub2		PMC6494515	2018		pmc_sheet
-10.1002/14651858.cd015328.pub2	10.1002/14651858.cd015328.pub2		PMC11102828	2024		pmc_sheet
-10.1002/14651858.cd015330.pub2	10.1002/14651858.cd015330.pub2		PMC11102824	2024		pmc_sheet
+10.1002/14651858.cd010842.pub2	10.1002/14651858.cd010842.pub2	29664187	PMC6494515	2018		pmc_sheet
+10.1002/14651858.cd015328.pub2	10.1002/14651858.cd015328.pub2	38763517	PMC11102828	2024		pmc_sheet
+10.1002/14651858.cd015330.pub2	10.1002/14651858.cd015330.pub2	38763518	PMC11102824	2024		pmc_sheet
 10.1002/acm2.12110	10.1002/acm2.12110	28574211	PMC5874962	2017	Comparative Study|research-article|Journal Article	epmc_named | pmc_sheet
 10.1002/acm2.12667	10.1002/acm2.12667	31222881	PMC6612693	2019	research-article|Journal Article	epmc_named | pmc_sheet
 10.1002/acm2.13291	10.1002/acm2.13291	34109736	PMC8292705	2021	Journal Article	pmc_sheet | pubmed_sheet
 10.1002/acn3.738	10.1002/acn3.738	31019989	PMC6469257	2019	research-article|Journal Article	epmc_transfer
-10.1002/acr2.11335	10.1002/acr2.11335		PMC8672176	2021		pmc_sheet
+10.1002/acr2.11335	10.1002/acr2.11335	34535987	PMC8672176	2021		pmc_sheet
 10.1002/advs.202300993	10.1002/advs.202300993	37697644	PMC10582410	2023	research-article|Journal Article	epmc_transfer
 10.1002/advs.76534	10.1002/advs.76534	42559670	PMC13445308	2026	Published Erratum|correction	epmc_named | epmc_named_types | pmc_sheet
 10.1002/advs.77498	10.1002/advs.77498	42809032	PMC13622750	2026	Published Erratum|correction	epmc_named | epmc_named_missing | epmc_named_types | pmc_sheet
@@ -39,19 +39,19 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1002/cbic.202400445	10.1002/cbic.202400445	38979710	PMC11977859	2024	Published Erratum|correction	epmc_named | epmc_named_missing | epmc_named_types | pmc_sheet
 10.1002/ccd.28780	10.1002/ccd.28780	32077561	PMC7539962	2020	research-article|Journal Article	epmc_transfer
 10.1002/chem.202104417	10.1002/chem.202104417	35199896	PMC9311703	2022	research-article|Journal Article	epmc_transfer
-10.1002/cl2.1234	10.1002/cl2.1234		PMC9159701	2022		pmc_sheet
+10.1002/cl2.1234	10.1002/cl2.1234	36911341	PMC9159701	2022		pmc_sheet
 10.1002/clc.70432	10.1002/clc.70432	42572800	PMC13454787	2026	Published Erratum|correction	epmc_rowmissing | pmc_boundary
 10.1002/cphc.202000517	10.1002/cphc.202000517	32558171	PMC7497148	2020	brief-report|Research Support, Non-U.S. Gov't|Journal Article	epmc_transfer
-10.1002/cphy.c150028	10.1002/cphy.c150028		PMC5026132	2016		pmc_boundary
+10.1002/cphy.c150028	10.1002/cphy.c150028	27065169	PMC5026132	2016		pmc_boundary
 10.1002/cpt.2116	10.1002/cpt.2116	33870492	PMC8173634	2021	Published Erratum|correction	epmc_named | epmc_named_types | pmc_sheet
 10.1002/ece3.10809	10.1002/ece3.10809	38840588	PMC11150415	2024	Published Erratum|correction	epmc_incomplete
 10.1002/ece3.11199	10.1002/ece3.11199	38590551	PMC10999941	2024	Published Erratum|correction	epmc_named | epmc_named_types | pmc_sheet
 10.1002/ece3.5269	10.1002/ece3.5269	31380031	PMC6662424	2019	research-article|Journal Article	epmc_transfer
-10.1002/edm2.464	10.1002/edm2.464		PMC10782070	2024		pmc_sheet
+10.1002/edm2.464	10.1002/edm2.464	38124436	PMC10782070	2024		pmc_sheet
 10.1002/ejhf.1375	10.1002/ejhf.1375	30632656	PMC6607487	2019	Clinical Trial, Phase III|Research Support, Non-U.S. Gov't|research-article|Randomized Controlled Trial|Journal Article	epmc_transfer
-10.1002/gcc.22133	10.1002/gcc.22133		PMC4237174	2014		pmc_sheet
-10.1002/glia.21167	10.1002/glia.21167		PMC3077460	2011		pmc_sheet
-10.1002/gps.4346	10.1002/gps.4346		PMC4752917	2016		pmc_sheet
+10.1002/gcc.22133	10.1002/gcc.22133	24327546	PMC4237174	2014		pmc_sheet
+10.1002/glia.21167	10.1002/glia.21167	21446050	PMC3077460	2011		pmc_sheet
+10.1002/gps.4346	10.1002/gps.4346	26270773	PMC4752917	2016		pmc_sheet
 10.1002/hbm.22943	10.1002/hbm.22943	26331630	PMC6869295	2015	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_transfer
 10.1002/hbm.22947	10.1002/hbm.22947	26493163	PMC4803495	2015	Research Support, Non-U.S. Gov't|research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_transfer
 10.1002/hbm.24027	10.1002/hbm.24027	29516625	PMC5951769	2018	research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_transfer
@@ -62,7 +62,7 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1002/hbm.26570	10.1002/hbm.26570	38339908	PMC10826632	2024	Research Support, Non-U.S. Gov't|research-article|Research Support, U.S. Gov't, Non-P.H.S.|Journal Article|Research Support, N.I.H., Extramural	epmc_transfer
 10.1002/hep4.1110	10.1002/hep4.1110	29130076	PMC5677509	2017	research-article|Journal Article	epmc_transfer
 10.1002/hipo.23249	10.1002/hipo.23249	32812312	PMC8097602	2020	Published Erratum|correction	epmc_named | epmc_named_missing | epmc_named_types | pmc_sheet
-10.1002/jcb.20982	10.1002/jcb.20982		PMC3033198	2006		pmc_sheet
+10.1002/jcb.20982	10.1002/jcb.20982	16924677	PMC3033198	2006		pmc_sheet
 10.1002/jcc.26814	10.1002/jcc.26814	35137436	PMC9303541	2022	research-article|Journal Article	epmc_transfer
 10.1002/jeo2.70384	10.1002/jeo2.70384	40708887	PMC12287818	2025	research-article|Journal Article	epmc_named_missing
 10.1002/jimd.12437	10.1002/jimd.12437	34528713	PMC8578459	2021	Research Support, Non-U.S. Gov't|research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_named | epmc_named_missing | pmc_sheet
@@ -71,15 +71,15 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1002/jmri.23710	10.1002/jmri.23710	22689498	PMC3443529	2012	Research Support, Non-U.S. Gov't|research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_transfer
 10.1002/jmri.24999	10.1002/jmri.24999	26214152	PMC4718899	2016	Research Support, Non-U.S. Gov't|research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_boundary | pmc_boundary
 10.1002/jmri.28180	10.1002/jmri.28180	35338754	PMC9790572	2022	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_incomplete | epmc_transfer
-10.1002/jnr.24493	10.1002/jnr.24493		PMC6801054	2019		pmc_sheet
+10.1002/jnr.24493	10.1002/jnr.24493	31282030	PMC6801054	2019		pmc_sheet
 10.1002/jor.25660	10.1002/jor.25660	37501350	PMC11062066	2024	Published Erratum|correction	epmc_named | epmc_named_types | pmc_sheet
 10.1002/jpen.1610	10.1002/jpen.1610	31209916	PMC7078809	2020	research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_named | epmc_named_missing | pmc_sheet
 10.1002/jso.24816	10.1002/jso.24816	28876467	PMC5873254	2018	research-article|Journal Article	epmc_transfer
 10.1002/jssc.70518	10.1002/jssc.70518	42658898	PMC13521454	2026	research-article|Journal Article	epmc_boundary | epmc_incomplete | pmc_boundary
 10.1002/jts.22898	10.1002/jts.22898	36468175	PMC10069158	2023	research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_named | epmc_named_missing | pmc_sheet
 10.1002/jum.70329	10.1002/jum.70329	42475450	PMC13578561	2026	Published Erratum|correction	epmc_named_types
-10.1002/lio2.70048	10.1002/lio2.70048		PMC11626480	2024		pmc_sheet
-10.1002/lio2.70427	10.1002/lio2.70427		PMC13175917	2026		pmc_sheet
+10.1002/lio2.70048	10.1002/lio2.70048	39655096	PMC11626480	2024		pmc_sheet
+10.1002/lio2.70427	10.1002/lio2.70427	42146115	PMC13175917	2026		pmc_sheet
 10.1002/mgg3.1601	10.1002/mgg3.1601	33497524	PMC8104174	2021	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_transfer
 10.1002/minf.201600013	10.1002/minf.201600013	28001004	PMC5297997	2017	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_transfer
 10.1002/mp.12099	10.1002/mp.12099	28074528	PMC5474101	2017	research-article|Evaluation Study|Journal Article	epmc_incomplete
@@ -116,7 +116,7 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1002/nbm.4433	10.1002/nbm.4433	33258197	PMC10193526	2021	Research Support, Non-U.S. Gov't|research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_incomplete
 10.1002/nbm.70126	10.1002/nbm.70126	40905334	PMC12409692	2025	research-article|Journal Article	epmc_incomplete
 10.1002/nbm.70368	10.1002/nbm.70368	42548153	PMC13434190	2026	research-article|Journal Article	epmc_named_missing
-10.1002/pbc.29405	10.1002/pbc.29405		PMC8875310	2022		pmc_sheet
+10.1002/pbc.29405	10.1002/pbc.29405	34662485	PMC8875310	2022		pmc_sheet
 10.1002/pds.3789	10.1002/pds.3789	26011775	PMC5033013	2015	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_transfer
 10.1002/pds.70434	10.1002/pds.70434	42449494	PMC13369797	2026	Comparative Study|research-article|Journal Article	epmc_incomplete
 10.1002/pld3.525	10.1002/pld3.525			2023	Crossref corrective update	crossref_2
@@ -133,7 +133,7 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1007/s00009-018-1249-y	10.1007/s00009-018-1249-y			2018	Crossref corrective update	crossref_1
 10.1007/s00010-013-0247-1	10.1007/s00010-013-0247-1			2014	Crossref corrective update	crossref_2
 10.1007/s00018-016-2441-5	10.1007/s00018-016-2441-5	28013338	PMC5390003	2017	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_named_missing
-10.1007/s00018-023-04720-z	10.1007/s00018-023-04720-z		PMC9986217	2023		pmc_sheet
+10.1007/s00018-023-04720-z	10.1007/s00018-023-04720-z	36871239	PMC9986217	2023		pmc_sheet
 10.1007/s00056-024-00525-2	10.1007/s00056-024-00525-2	38842738	PMC12373682	2025	research-article|Randomized Controlled Trial|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1007/s00134-020-06327-5	10.1007/s00134-020-06327-5	33635356	PMC8035092	2021	Published Erratum|correction	epmc_named_types
 10.1007/s00134-024-07357-z	10.1007/s00134-024-07357-z	38436728	PMC11018672	2024	Published Erratum|correction	epmc_named | epmc_named_missing | epmc_named_types | epmc_transfer | pmc_sheet
@@ -148,7 +148,7 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1007/s00262-017-2101-0	10.1007/s00262-017-2101-0	29313073	PMC11028179	2018	Published Erratum|correction|Journal Article	epmc_incomplete
 10.1007/s00345-020-03172-5	10.1007/s00345-020-03172-5	32221712		2020	Published Erratum|Journal Article | Journal Article|Published Erratum	epmc_named | epmc_named_types | pubmed_sheet
 10.1007/s00362-014-0626-2	10.1007/s00362-014-0626-2			2014	Crossref corrective update	crossref_2
-10.1007/s00401-018-1852-9	10.1007/s00401-018-1852-9		PMC6098723	2018		pmc_sheet
+10.1007/s00401-018-1852-9	10.1007/s00401-018-1852-9	29725819	PMC6098723	2018		pmc_sheet
 10.1007/s00402-024-05521-0	10.1007/s00402-024-05521-0	39249135	PMC11582212	2024	Meta-Analysis|research-article|Systematic Review|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1007/s00402-025-05892-y	10.1007/s00402-025-05892-y	40285797	PMC12033200	2025	research-article|Journal Article	epmc_named_missing
 10.1007/s00415-025-13108-x	10.1007/s00415-025-13108-x	40423827	PMC12116983	2025	Published Erratum|correction	epmc_rowmissing
@@ -174,7 +174,7 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1007/s10334-015-0515-2	10.1007/s10334-015-0515-2	26861047	PMC4933014	2016	research-article|Journal Article	epmc_rowmissing
 10.1007/s10384-025-01181-8	10.1007/s10384-025-01181-8	40249533	PMC12125039	2025	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1007/s10439-010-9948-y	10.1007/s10439-010-9948-y	20162361	PMC2862600	2010	Research Support, Non-U.S. Gov't|research-article|Corrected and Republished Article|Journal Article|Research Support, N.I.H., Extramural	epmc_named | epmc_named_missing | pmc_sheet
-10.1007/s10439-025-03778-z	10.1007/s10439-025-03778-z		PMC12391156	2025		pmc_sheet
+10.1007/s10439-025-03778-z	10.1007/s10439-025-03778-z	40540089	PMC12391156	2025		pmc_sheet
 10.1007/s10455-023-09891-3	10.1007/s10455-023-09891-3			2023	Crossref corrective update	crossref_2
 10.1007/s10455-024-09944-1	10.1007/s10455-024-09944-1			2024	Crossref corrective update	crossref_2
 10.1007/s10456-020-09709-x	10.1007/s10456-020-09709-x	32157473	PMC7175597	2020	Retraction of Publication|Journal Article|Retraction Notice	epmc_named_missing | epmc_named_types
@@ -183,7 +183,7 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1007/s10601-023-09361-4	10.1007/s10601-023-09361-4			2023	Crossref corrective update	crossref_3
 10.1007/s10620-025-08913-3	10.1007/s10620-025-08913-3	40021606	PMC12125034	2025	Comparative Study|research-article|Randomized Controlled Trial|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1007/s10792-023-02896-8	10.1007/s10792-023-02896-8	37936000	PMC10724086	2023	research-article|Journal Article	epmc_named_missing
-10.1007/s10792-024-02937-w	10.1007/s10792-024-02937-w		PMC10858094	2024		pmc_sheet
+10.1007/s10792-024-02937-w	10.1007/s10792-024-02937-w	38337138	PMC10858094	2024		pmc_sheet
 10.1007/s10792-024-02999-w	10.1007/s10792-024-02999-w	38403780	PMC10894757	2024	research-article|Multicenter Study|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1007/s10858-018-0202-5	10.1007/s10858-018-0202-5	30097912	PMC6209040	2018	research-article|Journal Article	epmc_transfer
 10.1007/s10877-020-00566-z	10.1007/s10877-020-00566-z	32737748	PMC8182879	2021	Published Erratum|correction	epmc_upload
@@ -213,19 +213,19 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1007/s11999-008-0234-3	10.1007/s11999-008-0234-3	18404294	PMC2384037	2008	research-article|Journal Article	epmc_named_missing
 10.1007/s12010-018-2703-9	10.1007/s12010-018-2703-9			2018	Crossref corrective update	crossref_2
 10.1007/s12015-026-11221-6	10.1007/s12015-026-11221-6	42671510	PMC13719729	2026	research-article|Journal Article	epmc_named_missing
-10.1007/s12103-026-09902-6	10.1007/s12103-026-09902-6		PMC13282305	2026		pmc_sheet
+10.1007/s12103-026-09902-6	10.1007/s12103-026-09902-6	42325540	PMC13282305	2026		pmc_sheet
 10.1007/s12192-020-01084-2	10.1007/s12192-020-01084-2	32180126	PMC7192989	2020	Published Erratum|correction|Journal Article	epmc_named_types
-10.1007/s12663-026-02979-w	10.1007/s12663-026-02979-w		PMC13415736	2026		pmc_sheet
-10.1007/s12975-018-0643-x	10.1007/s12975-018-0643-x		PMC6309602	2018		pmc_sheet
+10.1007/s12663-026-02979-w	10.1007/s12663-026-02979-w	42528867	PMC13415736	2026		pmc_sheet
+10.1007/s12975-018-0643-x	10.1007/s12975-018-0643-x	29931596	PMC6309602	2018		pmc_sheet
 10.1007/s13187-022-02186-4	10.1007/s13187-022-02186-4	35653079	PMC9399023	2022	Published Erratum|correction	epmc_upload
 10.1007/s13201-025-02579-y	10.1007/s13201-025-02579-y	40746639	PMC12307517	2025	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1007/s13300-021-01120-z	10.1007/s13300-021-01120-z	34363138	PMC8385018	2021	Published Erratum|correction	epmc_named_types
 10.1007/s13318-022-00763-y	10.1007/s13318-022-00763-y	35344159	PMC9232448	2022	research-article|Journal Article	epmc_incomplete
-10.1007/s13760-023-02173-6	10.1007/s13760-023-02173-6		PMC9838386	2023		pmc_sheet
+10.1007/s13760-023-02173-6	10.1007/s13760-023-02173-6	36635442	PMC9838386	2023		pmc_sheet
 10.1007/s40119-016-0070-6	10.1007/s40119-016-0070-6	27620898	PMC5125112	2016	Published Erratum|correction	epmc_named_missing | epmc_named_types
 10.1007/s40123-023-00648-6	10.1007/s40123-023-00648-6	36637658	PMC10011215	2023	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1007/s40123-023-00765-2	10.1007/s40123-023-00765-2	37516716	PMC10442033	2023	review-article|Review|Journal Article	epmc_named_missing
-10.1007/s40273-016-0412-1	10.1007/s40273-016-0412-1		PMC4929169	2016		pmc_sheet
+10.1007/s40273-016-0412-1	10.1007/s40273-016-0412-1	27209583	PMC4929169	2016		pmc_sheet
 10.1007/s40273-019-00776-7	10.1007/s40273-019-00776-7			2019	Crossref corrective update	crossref_1
 10.1007/s40617-025-01087-4	10.1007/s40617-025-01087-4	41523819	PMC12779820	2025	Published Erratum|correction	epmc_named | epmc_named_types | pmc_sheet
 10.1007/s40618-023-02107-2	10.1007/s40618-023-02107-2	37286864	PMC10632255	2023	research-article|Journal Article	epmc_incomplete
@@ -262,13 +262,13 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1016/j.clinms.2018.08.005	10.1016/j.clinms.2018.08.005	39193358	PMC11322777	2018	Published Erratum|correction|Journal Article	epmc_upload
 10.1016/j.cmet.2026.07.015	10.1016/j.cmet.2026.07.015	42486093	PMC13644099	2026	Published Erratum|correction	epmc_named | epmc_named_types
 10.1016/j.compmedimag.2017.05.005	10.1016/j.compmedimag.2017.05.005	28609701	PMC5526449	2017	research-article|Journal Article	epmc_upload
-10.1016/j.conctc.2020.100604	10.1016/j.conctc.2020.100604		PMC7339026	2020		pmc_sheet
+10.1016/j.conctc.2020.100604	10.1016/j.conctc.2020.100604	32671283	PMC7339026	2020		pmc_sheet
 10.1016/j.csbj.2022.08.022	10.1016/j.csbj.2022.08.022	36051874	PMC9411064	2022	review-article|Review|Journal Article	epmc_upload
 10.1016/j.cub.2017.09.062	10.1016/j.cub.2017.09.062	29065283	PMC5662167	2017	Published Erratum|correction|Journal Article	epmc_named | epmc_named_types
 10.1016/j.cub.2019.02.008	10.1016/j.cub.2019.02.008	30836076	PMC6526943	2019	Published Erratum|correction	epmc_named_types
 10.1016/j.devcel.2021.04.028	10.1016/j.devcel.2021.04.028	34004153	PMC8128339	2021	Published Erratum|correction	epmc_named | epmc_named_missing | epmc_named_types | epmc_transfer
 10.1016/j.dib.2021.107200	10.1016/j.dib.2021.107200	34307806	PMC8257982	2021	Published Erratum|correction	epmc_named | epmc_named_types | pmc_sheet
-10.1016/j.dib.2023.109914	10.1016/j.dib.2023.109914		PMC11636815	2024		pmc_sheet
+10.1016/j.dib.2023.109914	10.1016/j.dib.2023.109914	39669983	PMC11636815	2024		pmc_sheet
 10.1016/j.eats.2024.103229	10.1016/j.eats.2024.103229	40041368	PMC11873556	2025	brief-report|Journal Article	epmc_named_missing
 10.1016/j.ebiom.2022.104187	10.1016/j.ebiom.2022.104187	35882102	PMC9309413	2022	Published Erratum|correction	epmc_named_types
 10.1016/j.ebiom.2026.106378	10.1016/j.ebiom.2026.106378	42435582	PMC13382009	2026	Published Erratum|correction	epmc_named_types
@@ -303,7 +303,7 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1016/j.jcot.2024.102831	10.1016/j.jcot.2024.102831	39654823	PMC11625333	2024	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1016/j.jcot.2024.102832	10.1016/j.jcot.2024.102832	39664949	PMC11629246	2024	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1016/j.jcrc.2023.154325	10.1016/j.jcrc.2023.154325	37187000	PMC10524223	2023	Research Support, Non-U.S. Gov't|research-article|Research Support, U.S. Gov't, Non-P.H.S.|Journal Article|Research Support, N.I.H., Extramural	epmc_incomplete
-10.1016/j.jct.2021.106425	10.1016/j.jct.2021.106425		PMC10405725	2021		pmc_sheet
+10.1016/j.jct.2021.106425	10.1016/j.jct.2021.106425	37551334	PMC10405725	2021		pmc_sheet
 10.1016/j.jes.2023.06.011	10.1016/j.jes.2023.06.011	38969439		2024	Journal Article	epmc_named | pubmed_sheet
 10.1016/j.jhep.2021.11.015	10.1016/j.jhep.2021.11.015	34895949	PMC8935376	2022	Published Erratum|correction	epmc_named_types
 10.1016/j.jobcr.2025.06.023	10.1016/j.jobcr.2025.06.023	40673283	PMC12266370	2025	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
@@ -313,21 +313,21 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1016/j.jor.2018.01.022	10.1016/j.jor.2018.01.022	29657461	PMC5895900	2018	review-article|Review|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1016/j.jor.2019.12.004	10.1016/j.jor.2019.12.004	32042237	PMC7000797	2020	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1016/j.jot.2024.08.018	10.1016/j.jot.2024.08.018	39734681	PMC11681331	2024	Published Erratum|correction	epmc_named | epmc_named_types | pmc_sheet
-10.1016/j.jsat.2015.07.012	10.1016/j.jsat.2015.07.012		PMC4732927	2016		pmc_sheet
-10.1016/j.jsb.2007.06.007	10.1016/j.jsb.2007.06.007		PMC2375294	2007		pmc_sheet
+10.1016/j.jsat.2015.07.012	10.1016/j.jsat.2015.07.012	26365536	PMC4732927	2016		pmc_sheet
+10.1016/j.jsb.2007.06.007	10.1016/j.jsb.2007.06.007	17719243	PMC2375294	2007		pmc_sheet
 10.1016/j.jsb.2017.07.007	10.1016/j.jsb.2017.07.007	28743638	PMC5614107	2017	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_incomplete
 10.1016/j.jscai.2023.101052	10.1016/j.jscai.2023.101052	39131650	PMC11307754	2023	Published Erratum|correction|Journal Article	epmc_named_missing | epmc_named_types
 10.1016/j.jseint.2025.101604	10.1016/j.jseint.2025.101604	41783368	PMC12955669	2026	review-article|Review|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1016/j.lfs.2023.121732	10.1016/j.lfs.2023.121732	37179192	PMC10174471	2023	Retraction of Publication|Journal Article|Retraction Notice	epmc_named | epmc_named_types | pmc_sheet
-10.1016/j.mcn.2006.11.022	10.1016/j.mcn.2006.11.022		PMC1855295	2007		pmc_sheet
+10.1016/j.mcn.2006.11.022	10.1016/j.mcn.2006.11.022	17234431	PMC1855295	2007		pmc_sheet
 10.1016/j.mcpro.2023.100694	10.1016/j.mcpro.2023.100694	38097181	PMC10828822	2024	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_transfer
 10.1016/j.media.2016.08.006	10.1016/j.media.2016.08.006	27589578	PMC5274797	2017	Comparative Study|research-article|Evaluation Study|Journal Article	epmc_rowmissing | epmc_transfer
 10.1016/j.mex.2023.102529	10.1016/j.mex.2023.102529	39669974	PMC11636922	2024	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1016/j.mex.2025.103636	10.1016/j.mex.2025.103636	41048323	PMC12493146	2025	Published Erratum|correction | Published Erratum	epmc_named | epmc_named_types | pmc_sheet | pubmed_sheet
-10.1016/j.mex.2026.103933	10.1016/j.mex.2026.103933		PMC13185933	2026		pmc_sheet
+10.1016/j.mex.2026.103933	10.1016/j.mex.2026.103933	42165070	PMC13185933	2026		pmc_sheet
 10.1016/j.molcel.2018.03.035	10.1016/j.molcel.2018.03.035	29677494	PMC5919778	2018	Published Erratum|correction|Journal Article	epmc_transfer
-10.1016/j.mri.2013.07.009	10.1016/j.mri.2013.07.009		PMC5743012	2014		pmc_sheet
-10.1016/j.mrl.2026.200308	10.1016/j.mrl.2026.200308		PMC13718480	2027		pmc_boundary
+10.1016/j.mri.2013.07.009	10.1016/j.mri.2013.07.009	24119460	PMC5743012	2014		pmc_sheet
+10.1016/j.mrl.2026.200308	10.1016/j.mrl.2026.200308	42960196	PMC13718480	2027		pmc_boundary
 10.1016/j.mtbio.2026.103209	10.1016/j.mtbio.2026.103209	42327648	PMC13282574	2026	Published Erratum|correction	epmc_named | epmc_named_missing | epmc_named_types | pmc_sheet
 10.1016/j.nano.2024.102746	10.1016/j.nano.2024.102746	38579530	PMC11129922	2024	Published Erratum|correction	epmc_named | epmc_named_missing | epmc_named_types | epmc_rowmissing | pmc_sheet
 10.1016/j.neures.2019.01.009	10.1016/j.neures.2019.01.009	30763590	PMC7566741	2020	research-article|Journal Article	epmc_incomplete
@@ -348,12 +348,12 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1016/j.omtn.2023.07.001	10.1016/j.omtn.2023.07.001	37727441	PMC10505905	2023	Retraction of Publication|Retraction Notice	epmc_named | epmc_named_missing | epmc_named_types | pmc_sheet
 10.1016/j.omtn.2023.102032	10.1016/j.omtn.2023.102032	37842167	PMC10568093	2023	research-article|Journal Article	epmc_transfer
 10.1016/j.omtn.2026.103049	10.1016/j.omtn.2026.103049	42662918	PMC13521165	2026	research-article|Journal Article	epmc_formats
-10.1016/j.onehlt.2023.100522	10.1016/j.onehlt.2023.100522		PMC10288048	2023		pmc_sheet
+10.1016/j.onehlt.2023.100522	10.1016/j.onehlt.2023.100522	37363213	PMC10288048	2023		pmc_sheet
 10.1016/j.onehlt.2024.100961	10.1016/j.onehlt.2024.100961	40630109	PMC12235738	2025	Published Erratum|correction	epmc_named_missing | epmc_named_types
 10.1016/j.optom.2011.12.001	10.1016/j.optom.2011.12.001		PMC3860772	2012	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1016/j.optom.2013.12.007	10.1016/j.optom.2013.12.007	25000870	PMC4087177	2014	research-article|Journal Article	epmc_named | pmc_sheet
 10.1016/j.optom.2026.100613	10.1016/j.optom.2026.100613	42001780	PMC13094638	2026	research-article|Journal Article	epmc_named | pmc_sheet
-10.1016/j.phr.2004.04.011	10.1016/j.phr.2004.04.011		PMC1497632	2004		pmc_sheet
+10.1016/j.phr.2004.04.011	10.1016/j.phr.2004.04.011	15158111	PMC1497632	2004		pmc_sheet
 10.1016/j.phro.2025.100849	10.1016/j.phro.2025.100849	41141226	PMC12550566	2025	Published Erratum|correction	epmc_boundary
 10.1016/j.plabm.2026.e00565	10.1016/j.plabm.2026.e00565	43105338	PMC13813087	2026	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1016/j.pmedr.2024.102765	10.1016/j.pmedr.2024.102765	38798907	PMC11127154	2024	research-article|Journal Article	epmc_named_missing
@@ -362,25 +362,25 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1016/j.resplu.2025.101208	10.1016/j.resplu.2025.101208	41608738	PMC12835405	2026	research-article|Journal Article	epmc_named | pmc_sheet
 10.1016/j.rpped.2015.03.004	10.1016/j.rpped.2015.03.004		PMC4516381	2015	correction|Corrected and Republished Article	epmc_named | pmc_sheet
 10.1016/j.sjopt.2019.07.007	10.1016/j.sjopt.2019.07.007	31920443	PMC6950951	2019	research-article|Journal Article	epmc_named_missing
-10.1016/j.socscimed.2016.02.014	10.1016/j.socscimed.2016.02.014		PMC7302006	2016		pmc_sheet
+10.1016/j.socscimed.2016.02.014	10.1016/j.socscimed.2016.02.014	26900890	PMC7302006	2016		pmc_sheet
 10.1016/j.stem.2020.11.017	10.1016/j.stem.2020.11.017	33667363	PMC7939519	2021	Published Erratum|correction	epmc_named | epmc_named_missing | epmc_named_types | epmc_transfer
 10.1016/j.tifs.2022.01.028	10.1016/j.tifs.2022.01.028	35125655	PMC8802019	2022	Published Erratum|correction	epmc_named | epmc_named_types | pmc_sheet
 10.1016/j.tjnut.2023.09.022	10.1016/j.tjnut.2023.09.022	37806321	PMC11103166	2023	Published Erratum|correction	epmc_upload
 10.1016/j.ultrasmedbio.2025.09.005	10.1016/j.ultrasmedbio.2025.09.005	41087213		2026	Journal Article	epmc_named | epmc_named_missing | pubmed_sheet
-10.1016/j.vaccine.2008.07.092	10.1016/j.vaccine.2008.07.092		PMC2583261	2008		pmc_sheet
-10.1016/j.visres.2008.04.023	10.1016/j.visres.2008.04.023		PMC4533892	2008		pmc_sheet
+10.1016/j.vaccine.2008.07.092	10.1016/j.vaccine.2008.07.092	18718497	PMC2583261	2008		pmc_sheet
+10.1016/j.visres.2008.04.023	10.1016/j.visres.2008.04.023	18538815	PMC4533892	2008		pmc_sheet
 10.1016/j.wnsx.2024.100422	10.1016/j.wnsx.2024.100422	40012879	PMC11864127	2025	Published Erratum|correction	epmc_named | epmc_named_types | pmc_sheet
 10.1016/j.wroa.2024.100269	10.1016/j.wroa.2024.100269	39619677	PMC11605409	2024	research-article|Journal Article	epmc_named_missing
 10.1016/j.ymthe.2020.05.024	10.1016/j.ymthe.2020.05.024	32892813	PMC7474267	2020	Research Support, Non-U.S. Gov't|research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_formats
 10.1016/j.ymthe.2021.01.025	10.1016/j.ymthe.2021.01.025	33592166	PMC7934788	2021	Published Erratum|correction	epmc_upload
 10.1016/j.ymthe.2021.04.017	10.1016/j.ymthe.2021.04.017	33892188	PMC8571108	2021	research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_formats
 10.1016/j.ymthe.2023.01.028	10.1016/j.ymthe.2023.01.028	36733252	PMC10124137	2023	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
-10.1016/j.ymthe.2025.12.039	10.1016/j.ymthe.2025.12.039		PMC13069311	2026		pmc_sheet
+10.1016/j.ymthe.2025.12.039	10.1016/j.ymthe.2025.12.039	41445191	PMC13069311	2026		pmc_sheet
 10.1016/j.zemedi.2023.01.003	10.1016/j.zemedi.2023.01.003	36849295	PMC10517407	2023	review-article|Review|Journal Article	epmc_incomplete
 10.1016/s0140-6736(05)65536-5	10.1016/s0140-6736(05)65536-5	8898071		1996	Letter|Published Erratum	epmc_boundary
 10.1016/s0140-6736(20)31324-6	10.1016/s0140-6736(20)31324-6	32511943	PMC7274621	2020	Retraction of Publication|Journal Article|Retraction Notice	epmc_incomplete
 10.1016/s0165-0270(98)00140-x	10.1016/s0165-0270(98)00140-x	9894783		1998	Research Support, U.S. Gov't, P.H.S.|Research Support, Non-U.S. Gov't|Journal Article | Journal Article|Research Support, Non-U.S. Gov't|Research Support, U.S. Gov't, P.H.S.	epmc_named | pubmed_sheet
-10.1016/s0166-0934(98)00129-3	10.1016/s0166-0934(98)00129-3		PMC7185542	1999		pmc_sheet
+10.1016/s0166-0934(98)00129-3	10.1016/s0166-0934(98)00129-3	10029323	PMC7185542	1999		pmc_sheet
 10.1016/s1473-3099(17)30688-6	10.1016/s1473-3099(17)30688-6	29174723	PMC6880288	2018	Published Erratum|correction|Journal Article	epmc_named_types
 10.1017/cts.2024.533	10.1017/cts.2024.533	39655037	PMC11626570	2024	Scoping Review|research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1017/s0950268825100125	10.1017/s0950268825100125	40432420	PMC12122391	2025	Published Erratum|correction|Journal Article	epmc_upload
@@ -402,7 +402,7 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1021/cbmi.5c00056	10.1021/cbmi.5c00056	41311897	PMC12648430	2025	research-article|Journal Article	epmc_upload
 10.1021/ci200363q	10.1021/ci200363q		PMC3180240	2011	correction|Corrected and Republished Article	epmc_named | pmc_sheet
 10.1021/jacs.7b08106	10.1021/jacs.7b08106	29376652	PMC5991489	2018	Retraction of Publication|Journal Article|Retraction Notice	epmc_named | epmc_named_types | pmc_sheet
-10.1023/a:1008052307547	10.1023/a:1008052307547		PMC3449908	1999		pmc_sheet
+10.1023/a:1008052307547	10.1023/a:1008052307547	22359061	PMC3449908	1999		pmc_sheet
 10.1029/2018ms001597	10.1029/2018ms001597	31341540	PMC6618166	2019	research-article|Journal Article	epmc_named_missing
 10.1037/ccp0000169	10.1037/ccp0000169	27893264		2016	Published Erratum|Journal Article | Journal Article|Published Erratum	epmc_named | epmc_named_types | pubmed_sheet
 10.1037/xlm0000763	10.1037/xlm0000763	31497979		2019	Published Erratum|Journal Article | Journal Article|Published Erratum	epmc_named | epmc_named_types | pubmed_sheet
@@ -498,14 +498,15 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1038/s41467-026-76860-2	10.1038/s41467-026-76860-2	42608411	PMC13482187	2026	Published Erratum|correction	epmc_named | epmc_named_types | pmc_sheet
 10.1038/s41467-026-77695-7	10.1038/s41467-026-77695-7	42717194	PMC13558590	2026	Published Erratum|correction	epmc_upload
 10.1038/s41467-026-78551-4	10.1038/s41467-026-78551-4	42907480	PMC13687020	2026	Published Erratum|correction	epmc_named | epmc_named_types | pmc_sheet
+10.1038/s41467-026-78566-x	10.1038/s41467-026-78566-x	42869930	PMC13662204	2026	correction|Corrected and Republished Article	epmc_named_missing
 10.1038/s41467-026-78747-8	10.1038/s41467-026-78747-8	42901922	PMC13683397	2026	Published Erratum|correction	epmc_named | epmc_named_missing | epmc_named_types | pmc_sheet
 10.1038/s41467-026-79623-1	10.1038/s41467-026-79623-1	42995206	PMC13743751	2026	Published Erratum|correction	epmc_named | epmc_named_missing | epmc_named_types | epmc_transfer | pmc_sheet
 10.1038/s41467-026-79702-3	10.1038/s41467-026-79702-3	43045772	PMC13777793	2026	Published Erratum|correction	epmc_named | epmc_named_missing | epmc_named_types | pmc_sheet
-10.1038/s41467-026-80453-4	10.1038/s41467-026-80453-4		PMC13820726	2026		pmc_sheet
+10.1038/s41467-026-80453-4	10.1038/s41467-026-80453-4	43113698	PMC13820726	2026		pmc_sheet
 10.1038/s41477-026-02460-z	10.1038/s41477-026-02460-z	42918822	PMC13773802	2026	Published Erratum|correction	epmc_named | epmc_named_types | pmc_sheet
-10.1038/s41540-019-0096-1	10.1038/s41540-019-0096-1		PMC6533310	2019		pmc_sheet
+10.1038/s41540-019-0096-1	10.1038/s41540-019-0096-1	31149348	PMC6533310	2019		pmc_sheet
 10.1038/s41556-019-0279-4	10.1038/s41556-019-0279-4	30808996		2019	Published Erratum|Journal Article	epmc_incomplete
-10.1038/s41562-023-01623-8	10.1038/s41562-023-01623-8		PMC12397989	2023		pmc_sheet
+10.1038/s41562-023-01623-8	10.1038/s41562-023-01623-8	37322236	PMC12397989	2023		pmc_sheet
 10.1038/s41586-019-1076-8	10.1038/s41586-019-1076-8	30944467	PMC6483862	2019	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1038/s41586-019-1329-6	10.1038/s41586-019-1329-6	31209304	PMC9009526	2019	Published Erratum|correction | Published Erratum	epmc_named | epmc_named_missing | epmc_named_types | pmc_sheet | pubmed_sheet
 10.1038/s41586-019-1350-9	10.1038/s41586-019-1350-9	31296937	PMC7017651	2019	Published Erratum|correction	epmc_named | epmc_named_missing | epmc_named_types | pmc_sheet
@@ -517,7 +518,7 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1038/s41597-019-0054-1	10.1038/s41597-019-0054-1	31113983	PMC6529507	2019	Published Erratum|correction | Published Erratum	epmc_rowmissing | pmc_boundary | pubmed_boundary
 10.1038/s41597-021-00918-7	10.1038/s41597-021-00918-7	33986297	PMC8119422	2021	Published Erratum|addendum|Journal Article	epmc_incomplete
 10.1038/s41597-022-01472-6	10.1038/s41597-022-01472-6			2022	Crossref corrective update	crossref_2
-10.1038/s41597-025-05278-0	10.1038/s41597-025-05278-0		PMC12174341	2025		pmc_sheet
+10.1038/s41597-025-05278-0	10.1038/s41597-025-05278-0	40527922	PMC12174341	2025		pmc_sheet
 10.1038/s41598-018-23060-8	10.1038/s41598-018-23060-8			2018	Crossref corrective update	crossref_3
 10.1038/s41598-018-27041-9	10.1038/s41598-018-27041-9	29880864	PMC5992180	2018	Published Erratum|correction	epmc_named_missing | epmc_named_types
 10.1038/s41598-018-28703-4	10.1038/s41598-018-28703-4	30002473	PMC6043537	2018	research-article|Journal Article	epmc_boundary
@@ -531,7 +532,7 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1038/s41598-020-69680-x	10.1038/s41598-020-69680-x	32848160	PMC7506002	2020	Published Erratum|correction	epmc_incomplete | epmc_transfer
 10.1038/s41598-020-79821-x	10.1038/s41598-020-79821-x	33380733	PMC7773735	2020	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_upload
 10.1038/s41598-021-82646-x	10.1038/s41598-021-82646-x	33547345	PMC7864967	2021	Published Erratum|correction	epmc_named_types
-10.1038/s41598-021-82684-5	10.1038/s41598-021-82684-5		PMC7886916	2021		pmc_boundary
+10.1038/s41598-021-82684-5	10.1038/s41598-021-82684-5	33594169	PMC7886916	2021		pmc_boundary
 10.1038/s41598-021-85194-6	10.1038/s41598-021-85194-6	33692460	PMC7946930	2021	Published Erratum|correction	epmc_transfer
 10.1038/s41598-021-96123-y	10.1038/s41598-021-96123-y	34385579	PMC8361116	2021	Published Erratum|correction	epmc_named_types
 10.1038/s41598-021-97597-6	10.1038/s41598-021-97597-6	34480061	PMC8414447	2021	Published Erratum|correction	epmc_named | epmc_named_missing | epmc_named_types | pmc_sheet
@@ -551,7 +552,7 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1038/s41598-025-20697-0	10.1038/s41598-025-20697-0	40987889	PMC12457653	2025	research-article|Journal Article	epmc_rowmissing
 10.1038/s41598-025-24482-x	10.1038/s41598-025-24482-x	41131353	PMC12550029	2025	research-article|Journal Article	epmc_named_missing
 10.1038/s41598-025-27896-9	10.1038/s41598-025-27896-9	41361224	PMC12722771	2025	research-article|Journal Article	epmc_named_missing
-10.1038/s41598-025-31282-w	10.1038/s41598-025-31282-w		PMC12804187	2025		pmc_boundary
+10.1038/s41598-025-31282-w	10.1038/s41598-025-31282-w	41390576	PMC12804187	2025		pmc_boundary
 10.1038/s41598-025-33296-w	10.1038/s41598-025-33296-w	41461887	PMC12748653	2025	Published Erratum|correction	epmc_upload
 10.1038/s41598-025-89735-1	10.1038/s41598-025-89735-1	39953086	PMC11829047	2025	research-article|Journal Article	epmc_named_missing
 10.1038/s41598-025-97566-3	10.1038/s41598-025-97566-3	40210742	PMC11986037	2025	research-article|Journal Article	epmc_named_missing
@@ -565,8 +566,8 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1038/s41598-026-46558-y	10.1038/s41598-026-46558-y	41936635	PMC13212991	2026	research-article|Journal Article	epmc_incomplete | epmc_upload
 10.1038/s41598-026-51947-4	10.1038/s41598-026-51947-4	42156491	PMC13389017	2026	research-article|Journal Article	epmc_named_missing
 10.1038/s41598-026-61935-3	10.1038/s41598-026-61935-3	42562853	PMC13448817	2026	Published Erratum|correction	epmc_named | epmc_named_types | pmc_sheet
-10.1038/s41746-024-01258-7	10.1038/s41746-024-01258-7		PMC11437138	2024		pmc_sheet
-10.1038/s42003-023-04889-w	10.1038/s42003-023-04889-w		PMC10175489	2023		pmc_sheet
+10.1038/s41746-024-01258-7	10.1038/s41746-024-01258-7	39333376	PMC11437138	2024		pmc_sheet
+10.1038/s42003-023-04889-w	10.1038/s42003-023-04889-w	37169941	PMC10175489	2023		pmc_sheet
 10.1038/s43587-023-00499-7	10.1038/s43587-023-00499-7	37674040	PMC10645586	2023	Published Erratum|correction	epmc_transfer
 10.1038/s43856-022-00165-w	10.1038/s43856-022-00165-w	36059892	PMC9436942	2022	research-article|Journal Article	epmc_incomplete
 10.1038/s44172-026-00654-z	10.1038/s44172-026-00654-z	42020788	PMC13316154	2026	research-article|Journal Article	epmc_boundary
@@ -580,13 +581,14 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1038/s44325-025-00047-9	10.1038/s44325-025-00047-9			2025	Crossref corrective update	crossref_1
 10.1038/s44328-025-00031-4	10.1038/s44328-025-00031-4			2025	Crossref corrective update	crossref_1
 10.1038/s44335-025-00019-3	10.1038/s44335-025-00019-3			2025	Crossref corrective update	crossref_1
-10.1038/sj.bjp.0704263	10.1038/sj.bjp.0704263		PMC1572970	2001		pmc_sheet
+10.1038/sj.bjp.0704263	10.1038/sj.bjp.0704263	11588103	PMC1572970	2001		pmc_sheet
+10.1038/srep01320	10.1038/srep01320		PMC3575011	2013	correction|Corrected and Republished Article	epmc_incomplete
 10.1038/srep10317	10.1038/srep10317	26068909	PMC4464200	2015	research-article|Journal Article	epmc_incomplete
 10.1038/srep18628	10.1038/srep18628	26783120	PMC4725997	2016	research-article|Research Support, U.S. Gov't, Non-P.H.S.|Journal Article	epmc_incomplete
 10.1038/srep21355	10.1038/srep21355	26914663	PMC4767136	2016	Published Erratum|correction	epmc_boundary | epmc_transfer | pmc_boundary
 10.1038/srep30422	10.1038/srep30422	27460639	PMC4961958	2016	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_formats
 10.1038/srep37365	10.1038/srep37365			2016	Crossref corrective update	crossref_1
-10.1038/srep38095	10.1038/srep38095		PMC5141447	2016		pmc_boundary
+10.1038/srep38095	10.1038/srep38095	27924865	PMC5141447	2016		pmc_boundary
 10.1038/srep42155	10.1038/srep42155	28198818	PMC5304202	2017	Published Erratum|correction|Journal Article	epmc_incomplete
 10.1039/c3ob41659c	10.1039/c3ob41659c	24105028	PMC4002126	2013	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_transfer
 10.1039/c5sc03447g	10.1039/c5sc03447g	29899894	PMC5963673	2016	research-article|Journal Article	epmc_transfer
@@ -597,10 +599,10 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1042/bj20070146	10.1042/bj20070146	17300218	PMC1868826	2007	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1044/2020_jslhr-20-00351	10.1044/2020_jslhr-20-00351	32692949	PMC7872726	2020	Published Erratum|correction|Journal Article	epmc_named | epmc_named_missing | epmc_named_types | pmc_sheet
 10.1044/2021_jslhr-20-00270	10.1044/2021_jslhr-20-00270	33900786	PMC8740698	2021	research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_incomplete
-10.1046/j.1365-2125.2001.0520s1075.x	10.1046/j.1365-2125.2001.0520s1075.x		PMC2014622	2001		pmc_boundary
-10.1046/j.1365-2567.2001.01286.x	10.1046/j.1365-2567.2001.01286.x		PMC1783283	2001		pmc_sheet
-10.1053/j.gastro.2005.04.013	10.1053/j.gastro.2005.04.013		PMC1821080	2005		pmc_sheet
-10.1054/bjoc.2001.1823	10.1054/bjoc.2001.1823		PMC2363660	2001		pmc_sheet
+10.1046/j.1365-2125.2001.0520s1075.x	10.1046/j.1365-2125.2001.0520s1075.x	11564055	PMC2014622	2001		pmc_boundary
+10.1046/j.1365-2567.2001.01286.x	10.1046/j.1365-2567.2001.01286.x	11576228	PMC1783283	2001		pmc_sheet
+10.1053/j.gastro.2005.04.013	10.1053/j.gastro.2005.04.013	16012954	PMC1821080	2005		pmc_sheet
+10.1054/bjoc.2001.1823	10.1054/bjoc.2001.1823	11384101	PMC2363660	2001		pmc_sheet
 10.1055/s-0036-1572492	10.1055/s-0036-1572492	27162581	PMC4858428	2016	Journal Article|Case Reports|case-report	epmc_transfer
 10.1055/s-0040-1709196	10.1055/s-0040-1709196	33542746	PMC7850892	2021	research-article|Journal Article	epmc_named | pmc_sheet
 10.1055/s-0041-1730992	10.1055/s-0041-1730992	36405479	PMC9668412	2022	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
@@ -643,9 +645,9 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1080/01621459.2021.2016421	10.1080/01621459.2021.2016421			2022	Crossref corrective update	crossref_1
 10.1080/07853890.2023.2258894	10.1080/07853890.2023.2258894	37734409	PMC10515669	2023	Controlled Clinical Trial|Comparative Study|Research Support, Non-U.S. Gov't|research-article|Multicenter Study|Journal Article	epmc_transfer
 10.1080/08995605.2021.2022067	10.1080/08995605.2021.2022067	38536384	PMC10069334	2022	review-article|Review|Journal Article	epmc_named_missing
-10.1080/10826084.2022.2161311	10.1080/10826084.2022.2161311		PMC9969992	2023		pmc_sheet
+10.1080/10826084.2022.2161311	10.1080/10826084.2022.2161311	36629127	PMC9969992	2023		pmc_sheet
 10.1080/1369183x.2016.1270094	10.1080/1369183x.2016.1270094	29488743	PMC5798886	2017	Published Erratum|correction|Journal Article	epmc_incomplete
-10.1080/13854046.2013.809794	10.1080/13854046.2013.809794		PMC3804412	2013		pmc_sheet
+10.1080/13854046.2013.809794	10.1080/13854046.2013.809794	23767464	PMC3804412	2013		pmc_sheet
 10.1080/14796678.2025.2483603	10.1080/14796678.2025.2483603	40143577	PMC12150649	2025	Published Erratum|correction|Journal Article	epmc_named_missing | epmc_named_types
 10.1080/15548627.2026.2706992	10.1080/15548627.2026.2706992	42473989	PMC13618853	2026	Retraction of Publication|Journal Article|Retraction Notice	epmc_upload
 10.1080/19420862.2016.1270655	10.1080/19420862.2016.1270655	28075201	PMC5297497	2017	Published Erratum|correction|Journal Article	epmc_upload
@@ -653,13 +655,13 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1080/23320885.2021.2011290	10.1080/23320885.2021.2011290	34993272	PMC8725938	2022	Journal Article|Case Reports|case-report	epmc_transfer
 10.1083/jcb.107.3.981	10.1083/jcb.107.3.981	2458365	PMC2115307	1988	Research Support, U.S. Gov't, P.H.S.|Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_named | epmc_named_missing
 10.1083/jcb.138.6.1279	10.1083/jcb.138.6.1279	9298983	PMC2132546	1997	Research Support, U.S. Gov't, P.H.S.|research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
-10.1083/jcb.146.3.597	10.1083/jcb.146.3.597		PMC2150560	1999		pmc_sheet
-10.1083/jcb.201705151	10.1083/jcb.201705151		PMC5626554	2017		pmc_sheet
+10.1083/jcb.146.3.597	10.1083/jcb.146.3.597	10444068	PMC2150560	1999		pmc_sheet
+10.1083/jcb.201705151	10.1083/jcb.201705151	28860274	PMC5626554	2017		pmc_sheet
 10.1083/jcb.201905026	10.1083/jcb.201905026	31511308	PMC6781431	2019	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_named_missing
 10.1083/jcb.201910064	10.1083/jcb.201910064	32328631	PMC7147099	2020	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_transfer
 10.1083/jcb.202109168	10.1083/jcb.202109168	35179563	PMC9195050	2022	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_named | pmc_sheet
 10.1084/jem.2016163806092017c	10.1084/jem.2016163806092017c	28620099	PMC5502428	2017	Published Erratum|correction|Journal Article	epmc_named | epmc_named_missing | epmc_named_types | pmc_sheet
-10.1085/jgp.114.6.799	10.1085/jgp.114.6.799		PMC2230651	1999		pmc_sheet
+10.1085/jgp.114.6.799	10.1085/jgp.114.6.799	10578016	PMC2230651	1999		pmc_sheet
 10.1088/0031-9155/40/10/007	10.1088/0031-9155/40/10/007	8532746		1995	Research Support, Non-U.S. Gov't|Journal Article	epmc_rowmissing
 10.1088/0031-9155/50/8/014	10.1088/0031-9155/50/8/014	15815099	PMC1479306	2005	Comparative Study|Research Support, U.S. Gov't, P.H.S.|research-article|Validation Study|Research Support, U.S. Gov't, Non-P.H.S.|Evaluation Study|Journal Article|Research Support, N.I.H., Extramural	epmc_incomplete
 10.1088/0031-9155/57/21/6807	10.1088/0031-9155/57/21/6807	23032638	PMC3495243	2012	Research Support, Non-U.S. Gov't|research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_incomplete
@@ -671,10 +673,10 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1088/1361-6560/ae54fb	10.1088/1361-6560/ae54fb	41855660	PMC13625832	2026	research-article|Journal Article	epmc_transfer
 10.1088/1741-2552/acef95	10.1088/1741-2552/acef95	37567222	PMC10594236	2023	Research Support, Non-U.S. Gov't|research-article|Research Support, U.S. Gov't, Non-P.H.S.|Journal Article|Research Support, N.I.H., Extramural	epmc_incomplete
 10.1089/aid.2015.0202	10.1089/aid.2015.0202	26537573	PMC4779963	2016	Research Support, Non-U.S. Gov't|research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_boundary | pmc_boundary
-10.1089/cap.2008.060	10.1089/cap.2008.060		PMC2709238	2009		pmc_sheet
-10.1089/jchc.21.12.0133	10.1089/jchc.21.12.0133		PMC10325811	2023		pmc_sheet
+10.1089/cap.2008.060	10.1089/cap.2008.060	19232023	PMC2709238	2009		pmc_sheet
+10.1089/jchc.21.12.0133	10.1089/jchc.21.12.0133	36809061	PMC10325811	2023		pmc_sheet
 10.1089/jicm.2024.0672	10.1089/jicm.2024.0672	40152886		2025	Review|Journal Article | Journal Article|Review	epmc_named | pubmed_sheet
-10.1091/mbc.e09-06-0506	10.1091/mbc.e09-06-0506		PMC2820418	2010		pmc_sheet
+10.1091/mbc.e09-06-0506	10.1091/mbc.e09-06-0506	20032306	PMC2820418	2010		pmc_sheet
 10.1091/mbc.e17-10-0579	10.1091/mbc.e17-10-0579	29321250	PMC6004584	2018	research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_transfer
 10.1091/mbc.e18-11-0752	10.1091/mbc.e18-11-0752	30785846	PMC6724514	2019	brief-report|Research Support, Non-U.S. Gov't|Journal Article|Research Support, N.I.H., Extramural	epmc_named_missing
 10.1093/ajcn/nqaa133	10.1093/ajcn/nqaa133	32607556	PMC7787215	2020	Published Erratum|correction|Journal Article	epmc_transfer
@@ -702,7 +704,7 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1093/biostatistics/kxv048	10.1093/biostatistics/kxv048	26621845	PMC4834950	2016	research-article|Research Support, U.S. Gov't, Non-P.H.S.|Journal Article|Research Support, N.I.H., Extramural	epmc_incomplete
 10.1093/biostatistics/kxx004	10.1093/biostatistics/kxx004	28334132	PMC5862358	2017	research-article|Journal Article	epmc_transfer
 10.1093/biostatistics/kxy072	10.1093/biostatistics/kxy072	30445524	PMC6409416	2019	Published Erratum|correction|Journal Article	epmc_named_missing | epmc_named_types
-10.1093/bjc/azab020	10.1093/bjc/azab020		PMC8522977	2021		pmc_sheet
+10.1093/bjc/azab020	10.1093/bjc/azab020	34690542	PMC8522977	2021		pmc_sheet
 10.1093/brain/awaa161	10.1093/brain/awaa161	32671406	PMC7363495	2020	Research Support, Non-U.S. Gov't|research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_transfer
 10.1093/brain/awab266	10.1093/brain/awab266	34435201	PMC8536929	2021	Published Erratum|correction	epmc_upload
 10.1093/brain/awaf155	10.1093/brain/awaf155	40279376	PMC13369953	2025	research-article|Journal Article	epmc_named | pmc_sheet
@@ -746,10 +748,10 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1093/nar/gkaf430	10.1093/nar/gkaf430	40366163	PMC12076399	2025	Published Erratum|correction	epmc_named_types
 10.1093/nar/gkag009	10.1093/nar/gkag009	41533593	PMC12802877	2026	Published Erratum|correction	epmc_named | epmc_named_types | pmc_sheet
 10.1093/nar/gkag579	10.1093/nar/gkag579	42227339	PMC13227101	2026	Published Erratum|correction	epmc_boundary | pmc_boundary
-10.1093/nar/gkl927	10.1093/nar/gkl927		PMC1781213	2007		pmc_sheet
-10.1093/nar/gkr213	10.1093/nar/gkr213		PMC3113592	2011		pmc_sheet
+10.1093/nar/gkl927	10.1093/nar/gkl927	17178747	PMC1781213	2007		pmc_sheet
+10.1093/nar/gkr213	10.1093/nar/gkr213	21486748	PMC3113592	2011		pmc_sheet
 10.1093/nar/gkt1315	10.1093/nar/gkt1315	24366880	PMC3919618	2014	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
-10.1093/nar/gkt494	10.1093/nar/gkt494		PMC3753627	2013		pmc_sheet
+10.1093/nar/gkt494	10.1093/nar/gkt494	23757188	PMC3753627	2013		pmc_sheet
 10.1093/nar/gkw396	10.1093/nar/gkw396	27166378	PMC4914121	2016	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_transfer
 10.1093/nar/gkx1053	10.1093/nar/gkx1053	29126307	PMC5778497	2018	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_transfer
 10.1093/nar/gkx691	10.1093/nar/gkx691	28911123	PMC5587813	2017	Comparative Study|research-article|Journal Article	epmc_transfer
@@ -761,15 +763,15 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1093/nargab/lqz015	10.1093/nargab/lqz015	33575566	PMC7671326	2020	research-article|Journal Article	epmc_transfer
 10.1093/nc/niad007	10.1093/nc/niad007	37008303	PMC10052356	2023	Published Erratum|correction	epmc_transfer
 10.1093/ndt/gfaa315	10.1093/ndt/gfaa315	33537744	PMC8279162	2021	Published Erratum|correction	epmc_named | epmc_named_types | pmc_sheet
-10.1093/neuonc/nos013	10.1093/neuonc/nos013		PMC3337301	2012		pmc_sheet
+10.1093/neuonc/nos013	10.1093/neuonc/nos013	22406926	PMC3337301	2012		pmc_sheet
 10.1093/neuros/nyab129	10.1093/neuros/nyab129	33913502	PMC8279840	2021	Research Support, Non-U.S. Gov't|research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_transfer
 10.1093/nop/npac073	10.1093/nop/npac073	36970177	PMC10037942	2023	review-article|Review|Journal Article	epmc_transfer
 10.1093/nsr/nwaa227	10.1093/nsr/nwaa227	34691637	PMC8288425	2021	research-article|Journal Article	epmc_transfer
-10.1093/ntr/ntp148	10.1093/ntr/ntp148		PMC2784487	2009		pmc_sheet
+10.1093/ntr/ntp148	10.1093/ntr/ntp148	19875762	PMC2784487	2009		pmc_sheet
 10.1093/pch/pxaa102	10.1093/pch/pxaa102	34336053	PMC8318528	2021	Journal Article|Case Reports|case-report	epmc_transfer
 10.1093/pch/pxaa114	10.1093/pch/pxaa114	34676015	PMC8522808	2021	research-article|Journal Article	epmc_transfer
 10.1093/plcell/koab050	10.1093/plcell/koab050	33561268	PMC8254509	2021	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_transfer
-10.1093/plphys/kiab580	10.1093/plphys/kiab580		PMC8968403	2022		pmc_boundary
+10.1093/plphys/kiab580	10.1093/plphys/kiab580	34927691	PMC8968403	2022		pmc_boundary
 10.1093/pnasnexus/pgae410	10.1093/pnasnexus/pgae410	39391008	PMC11465083	2024	Published Erratum|correction	epmc_named | epmc_named_missing | epmc_named_types | pmc_sheet
 10.1093/radadv/umag019	10.1093/radadv/umag019	42078007	PMC13131225	2026	research-article|Journal Article	epmc_named_missing
 10.1093/schbul/sbad036	10.1093/schbul/sbad036	37339261	PMC10483444	2023	Published Erratum|correction	epmc_transfer
@@ -778,21 +780,21 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1095/biolreprod.110.090530	10.1095/biolreprod.110.090530	21312389	PMC3071269	2011	Comparative Study|Published Erratum|correction|Journal Article|Research Support, N.I.H., Extramural	epmc_named | epmc_named_missing | epmc_named_types
 10.1096/fj.03-1241com.err	10.1096/fj.03-1241com.err	29397768	PMC6225769	2015	correction|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1097/00006123-199804000-00070	10.1097/00006123-199804000-00070	9574645		1998	Review|Journal Article | Journal Article|Review	epmc_named | pubmed_sheet
-10.1097/01.md.0000236956.74128.76	10.1097/01.md.0000236956.74128.76		PMC9806863	2006		pmc_sheet
-10.1097/aog.0000000000003591	10.1097/aog.0000000000003591		PMC7299502	2020		pmc_sheet
-10.1097/aog.0000000000004531	10.1097/aog.0000000000004531		PMC12101528	2021		pmc_sheet
-10.1097/coc.0000000000000124	10.1097/coc.0000000000000124		PMC4385005	2017		pmc_sheet
+10.1097/01.md.0000236956.74128.76	10.1097/01.md.0000236956.74128.76	17108778	PMC9806863	2006		pmc_sheet
+10.1097/aog.0000000000003591	10.1097/aog.0000000000003591	31923055	PMC7299502	2020		pmc_sheet
+10.1097/aog.0000000000004531	10.1097/aog.0000000000004531	34352810	PMC12101528	2021		pmc_sheet
+10.1097/coc.0000000000000124	10.1097/coc.0000000000000124	25286079	PMC4385005	2017		pmc_sheet
 10.1097/corr.0000000000002910	10.1097/corr.0000000000002910	38038970	PMC11124653	2024	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1097/dss.0000000000004207	10.1097/dss.0000000000004207	38713883	PMC11288387	2024	Comparative Study|research-article|Randomized Controlled Trial|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1097/ede.0000000000000623	10.1097/ede.0000000000000623	28099267	PMC5378630	2017	research-article|Research Support, U.S. Gov't, Non-P.H.S.|Journal Article|Research Support, N.I.H., Extramural	epmc_transfer
 10.1097/gox.0000000000003643	10.1097/gox.0000000000003643	34881155	PMC8647868	2021	Published Erratum|correction	epmc_upload
-10.1097/jom.0000000000002821	10.1097/jom.0000000000002821		PMC10171285	2023		pmc_sheet
-10.1097/md.0000000000024610	10.1097/md.0000000000024610		PMC7886407	2021		pmc_sheet
-10.1097/md.0000000000029029	10.1097/md.0000000000029029		PMC10513210	2022		pmc_sheet
-10.1097/md.0000000000030632	10.1097/md.0000000000030632		PMC9509201	2022		pmc_sheet
-10.1097/md.0000000000030674	10.1097/md.0000000000030674		PMC9542577	2022		pmc_sheet
-10.1097/md.0000000000046854	10.1097/md.0000000000046854		PMC13645466	2026		pmc_sheet
-10.1097/ncc.0000000000000317	10.1097/ncc.0000000000000317		PMC4893004	2016		pmc_sheet
+10.1097/jom.0000000000002821	10.1097/jom.0000000000002821	36827607	PMC10171285	2023		pmc_sheet
+10.1097/md.0000000000024610	10.1097/md.0000000000024610	33578568	PMC7886407	2021		pmc_sheet
+10.1097/md.0000000000029029	10.1097/md.0000000000029029	35356912	PMC10513210	2022		pmc_sheet
+10.1097/md.0000000000030632	10.1097/md.0000000000030632	36197211	PMC9509201	2022		pmc_sheet
+10.1097/md.0000000000030674	10.1097/md.0000000000030674	36221404	PMC9542577	2022		pmc_sheet
+10.1097/md.0000000000046854	10.1097/md.0000000000046854	41517668	PMC13645466	2026		pmc_sheet
+10.1097/ncc.0000000000000317	10.1097/ncc.0000000000000317	26632878	PMC4893004	2016		pmc_sheet
 10.1097/opx.0b013e318255da73	10.1097/opx.0b013e318255da73	22544001	PMC3365655	2012	Comparative Study|Research Support, Non-U.S. Gov't|research-article|Multicenter Study|Journal Article|Research Support, N.I.H., Extramural	epmc_incomplete
 10.1097/prs.0000000000009365	10.1097/prs.0000000000009365			2022	Crossref corrective update	crossref_3
 10.1097/rlu.0000000000006278	10.1097/rlu.0000000000006278	41474757	PMC12947918	2026	research-article|Journal Article	epmc_incomplete
@@ -823,7 +825,7 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1101/gr.214460.116	10.1101/gr.214460.116	27698254	PMC5052049	2016	Published Erratum|correction|Journal Article	epmc_upload
 10.1104/pp.104.900172	10.1104/pp.104.900172		PMC1203405	2005		pmc_sheet
 10.1105/tpc.105.170960	10.1105/tpc.105.170960		PMC1197439	2005		pmc_sheet
-10.1105/tpc.18.00273	10.1105/tpc.18.00273		PMC5969284	2018		pmc_sheet
+10.1105/tpc.18.00273	10.1105/tpc.18.00273	29622566	PMC5969284	2018		pmc_sheet
 10.1107/s0907444910001502	10.1107/s0907444910001502	20445225	PMC2865365	2010	research-article|Research Support, U.S. Gov't, Non-P.H.S.|Journal Article|Research Support, N.I.H., Extramural	epmc_incomplete | epmc_transfer
 10.1107/s1600577515005536	10.1107/s1600577515005536	25931072	PMC4416674	2015	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_transfer
 10.1107/s1600577519002601	10.1107/s1600577519002601	30855273	PMC6412174	2019	Published Erratum|correction|Journal Article	epmc_upload
@@ -837,11 +839,11 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1109/tmi.2021.3082578	10.1109/tmi.2021.3082578	34018932	PMC8670362	2021	Research Support, Non-U.S. Gov't|research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_incomplete
 10.1109/tmi.2026.3677132	10.1109/tmi.2026.3677132	41875001	PMC13580684	2026	research-article|Journal Article	epmc_transfer
 10.1109/tuffc.2020.3037946	10.1109/tuffc.2020.3037946	33186102	PMC8325172	2021	Research Support, U.S. Gov't, P.H.S.|research-article|Journal Article	epmc_upload
-10.1110/ps.9.8.1428	10.1110/ps.9.8.1428		PMC2144719	2000		pmc_boundary
+10.1110/ps.9.8.1428	10.1110/ps.9.8.1428	10975565	PMC2144719	2000		pmc_boundary
 10.1111/1365-2656.13805	10.1111/1365-2656.13805	36104944	PMC10117054	2022	Published Erratum|correction	epmc_transfer
 10.1111/1365-2664.12023	10.1111/1365-2664.12023	23539634	PMC3607414	2013	research-article|Journal Article	epmc_named_missing
-10.1111/1749-4877.12834	10.1111/1749-4877.12834		PMC11897932	2025		pmc_sheet
-10.1111/1759-7714.12564	10.1111/1759-7714.12564		PMC5754290	2018		pmc_sheet
+10.1111/1749-4877.12834	10.1111/1749-4877.12834	38724456	PMC11897932	2025		pmc_sheet
+10.1111/1759-7714.12564	10.1111/1759-7714.12564	29159900	PMC5754290	2018		pmc_sheet
 10.1111/acel.13116	10.1111/acel.13116	32320127	PMC7253065	2020	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_transfer
 10.1111/acel.13732	10.1111/acel.13732	36259561	PMC9741499	2022	Published Erratum|correction	epmc_transfer
 10.1111/ahg.12527	10.1111/ahg.12527	37771252	PMC11624906	2023	research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_boundary
@@ -855,10 +857,10 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1111/ele.70445	10.1111/ele.70445	42556795	PMC13441514	2026	Retraction of Publication|Journal Article|Retraction Notice	epmc_incomplete
 10.1111/evo.14629	10.1111/evo.14629	36117268	PMC9828723	2022	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_transfer
 10.1111/febs.70755	10.1111/febs.70755			2026	Crossref corrective update	crossref_2
-10.1111/hex.70767	10.1111/hex.70767		PMC13356891	2026		pmc_sheet
+10.1111/hex.70767	10.1111/hex.70767	42437489	PMC13356891	2026		pmc_sheet
 10.1111/j.1542-474x.2002.tb00177.x	10.1111/j.1542-474x.2002.tb00177.x	12431306	PMC7027718	2002	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_named_missing
 10.1111/j.1752-8062.2011.00290.x	10.1111/j.1752-8062.2011.00290.x	21707947	PMC5439858	2011	brief-report|Journal Article|Research Support, N.I.H., Extramural	epmc_transfer
-10.1111/joa.14074	10.1111/joa.14074		PMC11259740	2024		pmc_sheet
+10.1111/joa.14074	10.1111/joa.14074	38953460	PMC11259740	2024		pmc_sheet
 10.1111/jocd.15153	10.1111/jocd.15153	35689521	PMC9796717	2022	research-article|Randomized Controlled Trial|Journal Article	epmc_transfer
 10.1111/jocd.15449	10.1111/jocd.15449	36208029	PMC10092177	2023	research-article|Journal Article	epmc_transfer
 10.1111/jvim.16863	10.1111/jvim.16863	37702389	PMC10658530	2023	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
@@ -885,8 +887,8 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1120/jacmp.v11i1.2961	10.1120/jacmp.v11i1.2961	20160688	PMC5719775	2010	research-article|Journal Article	epmc_incomplete
 10.1120/jacmp.v13i2.3915	10.1120/jacmp.v13i2.3915	30252921	PMC5716419	2012	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1120/jacmp.v15i4.4986	10.1120/jacmp.v15i4.4986	28297242	PMC6458842	2014	Published Erratum|correction|Journal Article	epmc_transfer
-10.1120/jacmp.v17i2.6055	10.1120/jacmp.v17i2.6055		PMC5875027	2016		pmc_sheet
-10.1120/jacmp.v1i2.2645	10.1120/jacmp.v1i2.2645		PMC5726148	2000		pmc_sheet
+10.1120/jacmp.v17i2.6055	10.1120/jacmp.v17i2.6055	27074489	PMC5875027	2016		pmc_sheet
+10.1120/jacmp.v1i2.2645	10.1120/jacmp.v1i2.2645	11674818	PMC5726148	2000		pmc_sheet
 10.1126/sciadv.1600500	10.1126/sciadv.1600500	27453946	PMC4956400	2016	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_named_missing
 10.1126/sciadv.aay2591	10.1126/sciadv.aay2591	31897429	PMC6920026	2019	Research Support, Non-U.S. Gov't|research-article|Research Support, U.S. Gov't, Non-P.H.S.|Journal Article|Research Support, N.I.H., Extramural	epmc_named | epmc_named_missing | pmc_sheet
 10.1126/sciadv.abg4910	10.1126/sciadv.abg4910	33931459	PMC8087404	2021	Research Support, Non-U.S. Gov't|research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_formats | epmc_named | epmc_named_missing | pmc_sheet
@@ -911,7 +913,7 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1128/spectrum.02176-25	10.1128/spectrum.02176-25	41335129	PMC12772225	2026	Published Erratum|correction|Journal Article	epmc_named | epmc_named_types | pmc_sheet
 10.1128/spectrum.02880-22	10.1128/spectrum.02880-22	35980226	PMC9602857	2022	correction|Journal Article	epmc_upload
 10.1136/adc.76.4.385c	10.1136/adc.76.4.385c	9166043	PMC1717136	1997	Letter|Comment	epmc_named | epmc_named_missing | epmc_transfer | pmc_sheet
-10.1136/annrheumdis-2021-221957	10.1136/annrheumdis-2021-221957		PMC9209692	2022		pmc_sheet
+10.1136/annrheumdis-2021-221957	10.1136/annrheumdis-2021-221957	35641125	PMC9209692	2022		pmc_sheet
 10.1136/bjo-2024-325887	10.1136/bjo-2024-325887	39880670	PMC12320605	2025	research-article|Journal Article	epmc_incomplete
 10.1136/bjo.76.12.738	10.1136/bjo.76.12.738	1486076	PMC504394	1992	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1136/bjo.85.9.1127	10.1136/bjo.85.9.1127	11520769	PMC1724117	2001	Research Support, Non-U.S. Gov't|research-article|Review|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
@@ -923,24 +925,24 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1136/bmjopen-2021-054691	10.1136/bmjopen-2021-054691	35264350	PMC8915312	2022	systematic-review|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1136/bmjopen-2022-066282corr1	10.1136/bmjopen-2022-066282corr1			2023	Crossref corrective update	crossref_1
 10.1136/bmjopen-2022-070297	10.1136/bmjopen-2022-070297	36828649	PMC9972430	2023	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
-10.1136/bmjph-2024-002049	10.1136/bmjph-2024-002049		PMC12182164	2025		pmc_sheet
+10.1136/bmjph-2024-002049	10.1136/bmjph-2024-002049	40548066	PMC12182164	2025		pmc_sheet
 10.1136/hrt.29.4.533	10.1136/hrt.29.4.533	6029124	PMC487830	1967	research-article|Journal Article	epmc_formats
 10.1136/jcp.2005.034280	10.1136/jcp.2005.034280	16603647	PMC1860422	2006	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
-10.1136/jech.58.2.103	10.1136/jech.58.2.103		PMC1732674	2004		pmc_sheet
+10.1136/jech.58.2.103	10.1136/jech.58.2.103	14729886	PMC1732674	2004		pmc_sheet
 10.1136/jmg.2004.024299	10.1136/jmg.2004.024299	15937084	PMC1736072	2005	brief-report|Research Support, Non-U.S. Gov't|Journal Article	epmc_incomplete
 10.1136/oemed-2012-100951corr1	10.1136/oemed-2012-100951corr1			2014	Crossref corrective update	crossref_3
 10.1136/oemed-2013-101597corr1	10.1136/oemed-2013-101597corr1			2014	Crossref corrective update	crossref_3
 10.1136/oemed-2014-102279corr1	10.1136/oemed-2014-102279corr1			2015	Crossref corrective update	crossref_3
 10.1136/thoraxjnl-2013-204457.287.corr1	10.1136/thoraxjnl-2013-204457.287.corr1			2014	Crossref corrective update	crossref_3
 10.1145/3706598.3713376	10.1145/3706598.3713376	41446598	PMC12723524	2025	research-article|Journal Article	epmc_incomplete
-10.1152/ajplung.00186.2016	10.1152/ajplung.00186.2016		PMC5142211	2016		pmc_sheet
-10.1152/ajplung.00465.2010	10.1152/ajplung.00465.2010		PMC3191754	2011		pmc_sheet
+10.1152/ajplung.00186.2016	10.1152/ajplung.00186.2016	27402691	PMC5142211	2016		pmc_sheet
+10.1152/ajplung.00465.2010	10.1152/ajplung.00465.2010	21724857	PMC3191754	2011		pmc_sheet
 10.1155/2012/263910	10.1155/2012/263910	22550397	PMC3328170	2012	other|Research Support, Non-U.S. Gov't|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1155/2013/325693	10.1155/2013/325693	23401845	PMC3562670	2013	research-article|Journal Article	epmc_named | pmc_sheet
 10.1155/2014/473765	10.1155/2014/473765	24741602	PMC3984831	2014	research-article|Journal Article	epmc_transfer
 10.1155/2015/185026	10.1155/2015/185026	26413505	PMC4568076	2015	research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_incomplete
 10.1155/2015/419786	10.1155/2015/419786	26065019	PMC4433720	2015	Published Erratum|correction	epmc_boundary
-10.1155/2015/549308	10.1155/2015/549308		PMC4329838	2015		pmc_sheet
+10.1155/2015/549308	10.1155/2015/549308	25802514	PMC4329838	2015		pmc_sheet
 10.1155/2017/4935107	10.1155/2017/4935107	28567307	PMC5439178	2017	Published Erratum|correction	epmc_upload
 10.1155/2018/4185840	10.1155/2018/4185840	29623222	PMC5829336	2018	research-article|Journal Article	epmc_named | pmc_sheet
 10.1155/2018/5234910	10.1155/2018/5234910	30211225	PMC6126061	2018	Published Erratum|correction|Journal Article	epmc_transfer
@@ -952,7 +954,7 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1155/2020/8310685	10.1155/2020/8310685	32308689	PMC7152934	2020	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1155/2020/8934138	10.1155/2020/8934138	32724679	PMC7381956	2020	Retraction of Publication|Journal Article|Retraction Notice	epmc_named | epmc_named_types
 10.1155/2020/9021848	10.1155/2020/9021848	32733700	PMC7378591	2020	research-article|Journal Article	epmc_named | epmc_named_missing | epmc_transfer | pmc_sheet
-10.1155/2021/4666380	10.1155/2021/4666380		PMC8642002	2021		pmc_sheet
+10.1155/2021/4666380	10.1155/2021/4666380	34868543	PMC8642002	2021		pmc_sheet
 10.1155/2021/7113676	10.1155/2021/7113676	34956671	PMC8694978	2021	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1155/2021/9756140	10.1155/2021/9756140	34285921	PMC8275428	2021	Published Erratum|correction	epmc_transfer
 10.1155/2021/9808590	10.1155/2021/9808590	34250092	PMC8238560	2021	Published Erratum|correction	epmc_named | epmc_named_types | pmc_sheet
@@ -961,7 +963,7 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1155/joph/8833830	10.1155/joph/8833830	39816207	PMC11730016	2025	review-article|Review|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1155/tbed/9796375	10.1155/tbed/9796375			2025	Crossref corrective update	crossref_2
 10.1159/000448889	10.1159/000448889	28101489	PMC5216684	2016	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
-10.1159/000453162	10.1159/000453162		PMC7067292	2016		pmc_sheet
+10.1159/000453162	10.1159/000453162	27960153	PMC7067292	2016		pmc_sheet
 10.11604/pamj.2024.48.182.44793	10.11604/pamj.2024.48.182.44793	39677545	PMC11645710	2024	research-article|Journal Article	epmc_named_missing
 10.1161/jaha.116.003264	10.1161/jaha.116.003264	27317349	PMC4937268	2016	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_transfer
 10.1161/jaha.120.016581	10.1161/jaha.120.016581	32691679	PMC7792257	2020	research-article|Multicenter Study|Journal Article|Research Support, N.I.H., Extramural	epmc_transfer
@@ -977,17 +979,17 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1172/jci162359	10.1172/jci162359	35775487	PMC9246374	2022	Published Erratum|correction	epmc_formats
 10.1177/0003702817694381	10.1177/0003702817694381	28357910	PMC5542133	2017	research-article|Journal Article	epmc_named_missing
 10.1177/00243639251328388	10.1177/00243639251328388	40242168	PMC11996823	2025	Published Erratum|correction	epmc_named | epmc_named_types | pmc_sheet
-10.1177/00333549091244s112	10.1177/00333549091244s112		PMC2708661	2009		pmc_sheet
-10.1177/003335491012500208	10.1177/003335491012500208		PMC2821847	2010		pmc_sheet
-10.1177/003335491112600107	10.1177/003335491112600107		PMC3001820	2011		pmc_sheet
-10.1177/003335491212700211	10.1177/003335491212700211		PMC3268808	2012		pmc_sheet
-10.1177/003335491613100213	10.1177/003335491613100213		PMC4765978	2016		pmc_sheet
-10.1177/003335491613100312	10.1177/003335491613100312		PMC4869079	2016		pmc_sheet
-10.1177/0033354916679989	10.1177/0033354916679989		PMC5298504	2017		pmc_sheet
-10.1177/0033354917719701	10.1177/0033354917719701		PMC5692171	2017		pmc_sheet
-10.1177/0033354917732756	10.1177/0033354917732756		PMC5692160	2017		pmc_sheet
-10.1177/0033354917736300	10.1177/0033354917736300		PMC5692166	2017		pmc_sheet
-10.1177/0033354919836958	10.1177/0033354919836958		PMC6505332	2019		pmc_sheet
+10.1177/00333549091244s112	10.1177/00333549091244s112	19618812	PMC2708661	2009		pmc_sheet
+10.1177/003335491012500208	10.1177/003335491012500208	20297746	PMC2821847	2010		pmc_sheet
+10.1177/003335491112600107	10.1177/003335491112600107	21337929	PMC3001820	2011		pmc_sheet
+10.1177/003335491212700211	10.1177/003335491212700211	22379223	PMC3268808	2012		pmc_sheet
+10.1177/003335491613100213	10.1177/003335491613100213	26957664	PMC4765978	2016		pmc_sheet
+10.1177/003335491613100312	10.1177/003335491613100312	27252566	PMC4869079	2016		pmc_sheet
+10.1177/0033354916679989	10.1177/0033354916679989	28005481	PMC5298504	2017		pmc_sheet
+10.1177/0033354917719701	10.1177/0033354917719701	29136482	PMC5692171	2017		pmc_sheet
+10.1177/0033354917732756	10.1177/0033354917732756	28977765	PMC5692160	2017		pmc_sheet
+10.1177/0033354917736300	10.1177/0033354917736300	29072961	PMC5692166	2017		pmc_sheet
+10.1177/0033354919836958	10.1177/0033354919836958	30943844	PMC6505332	2019		pmc_sheet
 10.1177/0271678x18806107	10.1177/0271678x18806107	30353763	PMC6927073	2020	research-article|Journal Article	epmc_transfer
 10.1177/0271678x211029178	10.1177/0271678x211029178	34250821	PMC8669198	2021	Clinical Trial|Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_incomplete | epmc_transfer
 10.1177/0271678x221126830	10.1177/0271678x221126830	36163685	PMC9903223	2023	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_transfer
@@ -998,7 +1000,7 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1177/10711007221112088	10.1177/10711007221112088	35880322	PMC9527364	2022	research-article|Journal Article	epmc_transfer
 10.1177/10760296211050923	10.1177/10760296211050923	34806430	PMC8646191	2021	research-article|Journal Article|Observational Study	epmc_named | epmc_named_missing | pmc_sheet
 10.1177/10760296221142862	10.1177/10760296221142862	36560917	PMC9793037	2022	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
-10.1177/1087057111419028	10.1177/1087057111419028		PMC4079548	2011		pmc_sheet
+10.1177/1087057111419028	10.1177/1087057111419028	21900202	PMC4079548	2011		pmc_sheet
 10.1177/13872877251389378	10.1177/13872877251389378	41104505	PMC13535364	2026	Published Erratum|correction|Journal Article	epmc_upload
 10.1177/15330338261428647	10.1177/15330338261428647	41757864	PMC12954044	2026	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1177/1536012118811741	10.1177/1536012118811741	31749411	PMC6287320	2018	research-article|Journal Article	epmc_named | epmc_named_missing | epmc_transfer | pmc_sheet
@@ -1006,7 +1008,7 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1177/15563316221093614	10.1177/15563316221093614	36776512	PMC9837412	2023	research-article|Journal Article	epmc_transfer
 10.1177/1558944719827999	10.1177/1558944719827999	30762436	PMC7370396	2020	research-article|Journal Article	epmc_transfer
 10.1177/15589447241279456	10.1177/15589447241279456	39302026	PMC11559772	2025	Meta-Analysis|Comparative Study|Systematic Review|review-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
-10.1177/15589447251397007	10.1177/15589447251397007		PMC12815643	2026		pmc_sheet
+10.1177/15589447251397007	10.1177/15589447251397007	41549351	PMC12815643	2026		pmc_sheet
 10.1177/1559827619850489	10.1177/1559827619850489	32231482	PMC7092405	2020	review-article|Review|Journal Article | Journal Article|Review	epmc_named | epmc_named_missing | epmc_transfer | pmc_sheet | pubmed_sheet
 10.1177/1753193418773329	10.1177/1753193418773329	29754522	PMC6104201	2018	research-article|Journal Article	epmc_transfer
 10.1177/19322968221106194	10.1177/19322968221106194	35771030	PMC10973851	2024	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
@@ -1020,7 +1022,7 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1177/21925682241229677	10.1177/21925682241229677	38266098	PMC11571920	2025	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1177/21925682241237475	10.1177/21925682241237475	38428951	PMC11418721	2024	review-article|Review|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1177/21925682241289902	10.1177/21925682241289902	39344024	PMC11559808	2025	research-article|Journal Article	epmc_named | pmc_sheet
-10.1177/23814683241255333	10.1177/23814683241255333		PMC11848880	2025		pmc_sheet
+10.1177/23814683241255333	10.1177/23814683241255333	39995779	PMC11848880	2025		pmc_sheet
 10.1177/2473011420927321	10.1177/2473011420927321	35097383	PMC8564927	2020	research-article|Journal Article	epmc_transfer
 10.1177/24730114231198527	10.1177/24730114231198527	37736327	PMC10510346	2023	research-article|Journal Article	epmc_transfer
 10.1177/24730114231224725	10.1177/24730114231224725	38288288	PMC10823862	2024	research-article|Journal Article	epmc_transfer
@@ -1036,7 +1038,7 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1186/1471-2105-14-366	10.1186/1471-2105-14-366	24350574	PMC3878336	2013	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_boundary
 10.1186/1471-2105-14-61	10.1186/1471-2105-14-61	23432980	PMC3618021	2013	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_incomplete | epmc_named | epmc_named_missing | epmc_transfer | pmc_sheet
 10.1186/1471-2105-15-328	10.1186/1471-2105-15-328	25281197	PMC4287543	2014	Research Support, Non-U.S. Gov't|research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_transfer
-10.1186/1471-2105-9-324	10.1186/1471-2105-9-324		PMC2516527	2008		pmc_boundary
+10.1186/1471-2105-9-324	10.1186/1471-2105-9-324	18664284	PMC2516527	2008		pmc_boundary
 10.1186/1471-213x-7-133	10.1186/1471-213x-7-133	18053124	PMC2217550	2007	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1186/1471-2156-10-82	10.1186/1471-2156-10-82	20003400	PMC2806376	2009	research-article|Validation Study|Journal Article	epmc_named | epmc_named_missing | epmc_transfer | pmc_sheet
 10.1186/1471-2156-13-9	10.1186/1471-2156-13-9	22360875	PMC3310824	2012	product-review|Research Support, N.I.H., Intramural|Journal Article	epmc_named_missing
@@ -1050,11 +1052,11 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1186/1477-7827-5-32	10.1186/1477-7827-5-32	17659081	PMC1947995	2007	Comparative Study|research-article|Journal Article	epmc_named | pmc_sheet
 10.1186/1478-7954-9-53	10.1186/1478-7954-9-53	21943041	PMC3189874	2011	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1186/1532-429x-12-11	10.1186/1532-429x-12-11	20205725	PMC2845128	2010	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
-10.1186/1532-429x-15-56	10.1186/1532-429x-15-56		PMC3702513	2013		pmc_boundary
+10.1186/1532-429x-15-56	10.1186/1532-429x-15-56	23800276	PMC3702513	2013		pmc_boundary
 10.1186/1617-9625-1-17	10.1186/1617-9625-1-17		PMC2669557	2003		pmc_sheet
-10.1186/1617-9625-1-3-185	10.1186/1617-9625-1-3-185		PMC2671547	2003		pmc_sheet
-10.1186/1742-4690-3-26	10.1186/1742-4690-3-26		PMC1475625	2006		pmc_sheet
-10.1186/1742-4755-11-71	10.1186/1742-4755-11-71		PMC4247708	2014		pmc_sheet
+10.1186/1617-9625-1-3-185	10.1186/1617-9625-1-3-185	19570259	PMC2671547	2003		pmc_sheet
+10.1186/1742-4690-3-26	10.1186/1742-4690-3-26	16696860	PMC1475625	2006		pmc_sheet
+10.1186/1742-4755-11-71	10.1186/1742-4755-11-71	25238684	PMC4247708	2014		pmc_sheet
 10.1186/1756-0500-4-404	10.1186/1756-0500-4-404	21992227	PMC3228814	2011	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1186/ar1822	10.1186/ar1822		PMC1257455	2005	correction|Corrected and Republished Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1186/bcr2355	10.1186/bcr2355		PMC2790839	2009	correction|Corrected and Republished Article	epmc_transfer
@@ -1086,12 +1088,12 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1186/s12874-024-02176-8	10.1186/s12874-024-02176-8	38419019	PMC10900649	2024	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_incomplete
 10.1186/s12874-026-02855-8	10.1186/s12874-026-02855-8	42056884	PMC13277241	2026	research-article|Journal Article	epmc_incomplete
 10.1186/s12875-016-0420-4	10.1186/s12875-016-0420-4	26936072	PMC4776432	2016	Published Erratum|correction	epmc_named | epmc_named_types | pmc_sheet
-10.1186/s12877-018-0717-3	10.1186/s12877-018-0717-3		PMC5778624	2018		pmc_sheet
+10.1186/s12877-018-0717-3	10.1186/s12877-018-0717-3	29357815	PMC5778624	2018		pmc_sheet
 10.1186/s12879-025-10744-6	10.1186/s12879-025-10744-6	40181305	PMC11966928	2025	Published Erratum|correction	epmc_named_types
 10.1186/s12880-022-00754-0	10.1186/s12880-022-00754-0	35184746	PMC8859892	2022	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1186/s12882-015-0215-1	10.1186/s12882-015-0215-1	26732402	PMC4702339	2016	research-article|Journal Article|Observational Study	epmc_incomplete
 10.1186/s12884-020-03119-z	10.1186/s12884-020-03119-z	32727415	PMC7391608	2020	Published Erratum|correction|Journal Article	epmc_named | epmc_named_types | pmc_sheet
-10.1186/s12885-020-07448-2	10.1186/s12885-020-07448-2		PMC7526255	2020		pmc_sheet
+10.1186/s12885-020-07448-2	10.1186/s12885-020-07448-2	32993587	PMC7526255	2020		pmc_sheet
 10.1186/s12886-021-02195-9	10.1186/s12886-021-02195-9	34879853	PMC8656009	2021	Clinical Trial|research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1186/s12886-022-02384-0	10.1186/s12886-022-02384-0	35382779	PMC8985270	2022	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1186/s12886-026-05145-5	10.1186/s12886-026-05145-5	42527909	PMC13418415	2026	research-article|Journal Article|Observational Study	epmc_named | pmc_sheet
@@ -1100,15 +1102,15 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1186/s12889-017-4664-2	10.1186/s12889-017-4664-2	28818051	PMC5561641	2017	Published Erratum|correction|Journal Article	epmc_named | epmc_named_missing | epmc_named_types | pmc_sheet
 10.1186/s12889-022-14203-8	10.1186/s12889-022-14203-8	36192718	PMC9528870	2022	Published Erratum|correction	epmc_named_types
 10.1186/s12889-023-16484-z	10.1186/s12889-023-16484-z	37596579	PMC10436410	2023	Research Support, Non-U.S. Gov't|research-article|Systematic Review|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
-10.1186/s12889-025-23853-3	10.1186/s12889-025-23853-3		PMC12326600	2025		pmc_sheet
+10.1186/s12889-025-23853-3	10.1186/s12889-025-23853-3	40764547	PMC12326600	2025		pmc_sheet
 10.1186/s12891-020-03703-6	10.1186/s12891-020-03703-6	33046054	PMC7549202	2020	research-article|Journal Article	epmc_named_missing
 10.1186/s12891-022-05005-5	10.1186/s12891-022-05005-5	35031030	PMC8760799	2022	research-article|Journal Article	epmc_boundary
 10.1186/s12891-022-05315-8	10.1186/s12891-022-05315-8	35641945	PMC9158351	2022	Published Erratum|correction	epmc_named | epmc_named_types | pmc_sheet
 10.1186/s12903-025-05891-w	10.1186/s12903-025-05891-w	40369515	PMC12079856	2025	Comparative Study|research-article|Randomized Controlled Trial|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1186/s12903-026-09969-x	10.1186/s12903-026-09969-x	42806346	PMC13617748	2026	Comparative Study|research-article|Journal Article	epmc_named | pmc_sheet
 10.1186/s12905-026-04798-0	10.1186/s12905-026-04798-0	43015745	PMC13753476	2026	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
-10.1186/s12912-022-00947-6	10.1186/s12912-022-00947-6		PMC9297617	2022		pmc_sheet
-10.1186/s12916-024-03588-5	10.1186/s12916-024-03588-5		PMC11437661	2024		pmc_sheet
+10.1186/s12912-022-00947-6	10.1186/s12912-022-00947-6	35854261	PMC9297617	2022		pmc_sheet
+10.1186/s12916-024-03588-5	10.1186/s12916-024-03588-5	39334345	PMC11437661	2024		pmc_sheet
 10.1186/s12916-026-04817-9	10.1186/s12916-026-04817-9	41882645	PMC13020130	2026	Published Erratum|correction	epmc_incomplete
 10.1186/s12917-024-04388-y	10.1186/s12917-024-04388-y	40223049	PMC11995463	2025	Published Erratum|correction	epmc_transfer
 10.1186/s12918-019-0681-3	10.1186/s12918-019-0681-3			2019	Crossref corrective update	crossref_1
@@ -1119,8 +1121,8 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1186/s12943-026-02579-9	10.1186/s12943-026-02579-9	41656223	PMC12884625	2026	Published Erratum|correction	epmc_upload
 10.1186/s12963-016-0080-6	10.1186/s12963-016-0080-6	27051352	PMC4820865	2016	Published Erratum|correction	epmc_named | epmc_named_types | pmc_sheet
 10.1186/s12968-017-0353-7	10.1186/s12968-017-0353-7	28376820	PMC5381013	2017	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
-10.1186/s12978-019-0724-7	10.1186/s12978-019-0724-7		PMC6540424	2019		pmc_sheet
-10.1186/s12984-023-01277-7	10.1186/s12984-023-01277-7		PMC10634143	2023		pmc_sheet
+10.1186/s12978-019-0724-7	10.1186/s12978-019-0724-7	31138241	PMC6540424	2019		pmc_sheet
+10.1186/s12984-023-01277-7	10.1186/s12984-023-01277-7	37940959	PMC10634143	2023		pmc_sheet
 10.1186/s12991-017-0141-7	10.1186/s12991-017-0141-7	28286538	PMC5341395	2017	Published Erratum|correction	epmc_upload
 10.1186/s12992-020-00580-5	10.1186/s12992-020-00580-5	32616065	PMC7333285	2020	Published Erratum|correction|Journal Article	epmc_upload
 10.1186/s13013-018-0169-8	10.1186/s13013-018-0169-8	30324149	PMC6174067	2018	research-article|Journal Article	epmc_named | pmc_sheet
@@ -1145,10 +1147,10 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1186/s13550-025-01277-9	10.1186/s13550-025-01277-9	40613830	PMC12227408	2025	research-article|Journal Article	epmc_incomplete
 10.1186/s13578-026-01604-0	10.1186/s13578-026-01604-0			2026	Crossref corrective update	crossref_2
 10.1186/s13613-016-0165-1	10.1186/s13613-016-0165-1	27541603	PMC4991981	2016	Published Erratum|correction	epmc_upload
-10.1186/s13643-017-0664-7	10.1186/s13643-017-0664-7		PMC5746956	2017		pmc_sheet
+10.1186/s13643-017-0664-7	10.1186/s13643-017-0664-7	29284543	PMC5746956	2017		pmc_sheet
 10.1186/s13643-023-02362-7	10.1186/s13643-023-02362-7	37974291	PMC10652478	2023	research-article|Journal Article	epmc_named_missing
 10.1186/s13643-023-02439-3	10.1186/s13643-023-02439-3	38217029	PMC10785437	2024	research-article|Systematic Review|Journal Article	epmc_named_missing
-10.1186/s13643-024-02498-0	10.1186/s13643-024-02498-0		PMC10996099	2024		pmc_sheet
+10.1186/s13643-024-02498-0	10.1186/s13643-024-02498-0	38575995	PMC10996099	2024		pmc_sheet
 10.1186/s13690-018-0255-7	10.1186/s13690-018-0255-7	29441203	PMC5798176	2018	research-article|Journal Article	epmc_transfer
 10.1186/s13756-025-01566-x	10.1186/s13756-025-01566-x	40329388	PMC12057052	2025	Published Erratum|correction	epmc_named_types
 10.1186/s40064-016-3666-3	10.1186/s40064-016-3666-3	27933259	PMC5121109	2016	research-article|Journal Article	epmc_named_missing
@@ -1161,19 +1163,19 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1186/s40635-019-0269-7	10.1186/s40635-019-0269-7	31535309	PMC6751235	2019	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1186/s40658-020-0275-6	10.1186/s40658-020-0275-6	32060777	PMC7021856	2020	research-article|Journal Article	epmc_boundary
 10.1186/s40658-022-00484-w	10.1186/s40658-022-00484-w	35976503	PMC9385894	2022	brief-report|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
-10.1186/s40658-023-00585-0	10.1186/s40658-023-00585-0		PMC10589162	2023		pmc_sheet
+10.1186/s40658-023-00585-0	10.1186/s40658-023-00585-0	37861887	PMC10589162	2023		pmc_sheet
 10.1186/s40658-025-00832-6	10.1186/s40658-025-00832-6	41557121	PMC12901769	2026	research-article|Journal Article	epmc_upload
 10.1186/s40658-026-00864-6	10.1186/s40658-026-00864-6	41966673	PMC13199565	2026	research-article|Journal Article	epmc_incomplete
 10.1186/s40658-026-00880-6	10.1186/s40658-026-00880-6	42002706	PMC13222924	2026	research-article|Journal Article	epmc_incomplete
 10.1186/s40793-023-00492-y	10.1186/s40793-023-00492-y	37098628	PMC10131317	2023	Published Erratum|correction	epmc_rowmissing
-10.1186/s40814-023-01352-9	10.1186/s40814-023-01352-9		PMC10351139	2023		pmc_sheet
+10.1186/s40814-023-01352-9	10.1186/s40814-023-01352-9	37461072	PMC10351139	2023		pmc_sheet
 10.1186/s40902-020-00284-1	10.1186/s40902-020-00284-1	33411020	PMC7790928	2021	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1186/s41016-026-00444-8	10.1186/s41016-026-00444-8	42576247	PMC13455306	2026	research-article|Journal Article	epmc_incomplete
 10.1186/s41073-026-00205-2	10.1186/s41073-026-00205-2	42324492	PMC13285528	2026	review-article|Review|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1186/s41073-026-00236-9	10.1186/s41073-026-00236-9	42415189	PMC13632273	2026	research-article|Journal Article	epmc_named | epmc_named_missing | epmc_transfer | pmc_sheet
 10.1194/jlr.err119000228	10.1194/jlr.err119000228	31371643	PMC6672036	2019	Published Erratum|correction|Journal Article	epmc_upload
 10.1200/jco.20.03658	10.1200/jco.20.03658	33503396	PMC11556820	2021	Published Erratum|correction	epmc_named_missing | epmc_named_types
-10.1208/ps020322	10.1208/ps020322		PMC2761133	2000		pmc_sheet
+10.1208/ps020322	10.1208/ps020322	11741238	PMC2761133	2000		pmc_sheet
 10.1210/en.2018-00396	10.1210/en.2018-00396	29718192	PMC6790525	2018	Published Erratum|correction|Journal Article	epmc_transfer
 10.1210/jendso/bvae163.1396	10.1210/jendso/bvae163.1396		PMC11455208	2024	Abstract	epmc_named | pmc_sheet
 10.1212/nxg.0000000000000243	10.1212/nxg.0000000000000243	29845115	PMC5961192	2018	brief-report|Journal Article	epmc_named | pmc_sheet
@@ -1182,15 +1184,15 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1242/dev.205332	10.1242/dev.205332	42063348	PMC13245905	2026	research-article|Journal Article	epmc_incomplete
 10.1242/jcs.201954	10.1242/jcs.201954	28202605	PMC6371685	2017	Retraction of Publication|Journal Article|Retraction Notice	epmc_named_types
 10.1242/jeb.239509	10.1242/jeb.239509	33674496	PMC8077536	2021	Research Support, Non-U.S. Gov't|research-article|Research Support, U.S. Gov't, Non-P.H.S.|Journal Article|Research Support, N.I.H., Extramural	epmc_transfer
-10.1259/bjr.20180424	10.1259/bjr.20180424		PMC6541178	2019		pmc_sheet
+10.1259/bjr.20180424	10.1259/bjr.20180424	30604622	PMC6541178	2019		pmc_sheet
 10.1259/bjro.20190033	10.1259/bjro.20190033	33178954	PMC7592486	2019	review-article|Review|Journal Article	epmc_named_missing
-10.12659/msm.941229	10.12659/msm.941229		PMC10647936	2023		pmc_sheet
+10.12659/msm.941229	10.12659/msm.941229	37950434	PMC10647936	2023		pmc_sheet
 10.12688/f1000research.135167.2	10.12688/f1000research.135167.2	40469991	PMC12134733	2024	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.12688/f1000research.17082.2	10.12688/f1000research.17082.2	31001414	PMC6464065	2018	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_transfer
 10.12688/f1000research.2-131.v2	10.12688/f1000research.2-131.v2	26097682	PMC4457115	2013	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.12688/f1000research.27171.1	10.12688/f1000research.27171.1	33633845	PMC7871415	2020	research-article|Journal Article	epmc_boundary | epmc_incomplete
 10.12688/f1000research.28033.2	10.12688/f1000research.28033.2	33564398	PMC7856679	2020	research-article|Journal Article | Preprint | Journal Article	epmc_named | epmc_named_missing | pmc_sheet | pubmed_sheet
-10.12688/gatesopenres.14591.2	10.12688/gatesopenres.14591.2		PMC10821895	2023		pmc_sheet
+10.12688/gatesopenres.14591.2	10.12688/gatesopenres.14591.2	38282787	PMC10821895	2023		pmc_sheet
 10.1289/ehp14191	10.1289/ehp14191	38198380	PMC10780484	2024	Published Erratum|correction|Journal Article	epmc_named | epmc_named_missing | epmc_named_types | epmc_transfer
 10.1289/ehp5685	10.1289/ehp5685	31526192	PMC6792371	2019	Published Erratum|correction|Journal Article	epmc_upload
 10.1289/ehp6427	10.1289/ehp6427	32167796	PMC7137907	2020	Published Erratum|correction|Journal Article	epmc_transfer
@@ -1203,23 +1205,40 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1364/boe.10.006029	10.1364/boe.10.006029	31853383	PMC6913403	2019	research-article|Journal Article	epmc_formats
 10.1364/boe.382162	10.1364/boe.382162	32133227	PMC7041444	2020	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1364/boe.411117	10.1364/boe.411117	33520381	PMC7818965	2021	research-article|Journal Article	epmc_incomplete
+10.1364/boe.610382	10.1364/boe.610382	42890427	PMC13671696	2026	research-article|Journal Article	epmc_upload
 10.1364/josaa.414098	10.1364/josaa.414098			2020	Crossref corrective update	crossref_2
 10.1364/josaa.581576	10.1364/josaa.581576			2025	Crossref corrective update	crossref_2
+10.1371/annotation/042f2803-a625-4b2a-bd08-ce50799e4cf6	10.1371/annotation/042f2803-a625-4b2a-bd08-ce50799e4cf6		PMC2927221	2010	correction|Corrected and Republished Article	epmc_transfer
+10.1371/annotation/196dc3ba-c963-46ee-a41d-2cb862ef2736	10.1371/annotation/196dc3ba-c963-46ee-a41d-2cb862ef2736		PMC3894305	2014	correction|Corrected and Republished Article	epmc_transfer
 10.1371/annotation/23b15701-3c35-49db-8dae-d4ef99e50d55	10.1371/annotation/23b15701-3c35-49db-8dae-d4ef99e50d55			2013	Crossref corrective update	crossref_3
 10.1371/annotation/25fa551c-b31c-438b-827f-8b6caa83a65c	10.1371/annotation/25fa551c-b31c-438b-827f-8b6caa83a65c		PMC2918398	2010	correction|Corrected and Republished Article	epmc_named | pmc_sheet
+10.1371/annotation/2ce2152b-b063-432c-be3f-e2836f8198d8	10.1371/annotation/2ce2152b-b063-432c-be3f-e2836f8198d8		PMC3813777	2013	correction|Corrected and Republished Article	epmc_transfer
+10.1371/annotation/349e7f3a-c9ce-4de2-b369-254ae8ab76cd	10.1371/annotation/349e7f3a-c9ce-4de2-b369-254ae8ab76cd		PMC2641020	2009	correction|Corrected and Republished Article	epmc_incomplete
 10.1371/annotation/39194a57-4480-4f8e-b6fa-e7e0993d029b	10.1371/annotation/39194a57-4480-4f8e-b6fa-e7e0993d029b	23894271	PMC3721962	2013	Published Erratum|correction	epmc_named | epmc_named_types | pmc_sheet
+10.1371/annotation/3e7e6415-fb12-4a87-89e6-f87d2e800ba8	10.1371/annotation/3e7e6415-fb12-4a87-89e6-f87d2e800ba8		PMC3567835	2013	correction|Corrected and Republished Article	epmc_transfer
 10.1371/annotation/3f02ad8b-6dac-4460-a969-90b3f5eb1306	10.1371/annotation/3f02ad8b-6dac-4460-a969-90b3f5eb1306	23823076	PMC3686615	2013	Published Erratum|correction|Journal Article	epmc_transfer
+10.1371/annotation/5326b2ea-4388-4d50-8b86-407a3c5250e4	10.1371/annotation/5326b2ea-4388-4d50-8b86-407a3c5250e4		PMC3826720	2013	correction|Corrected and Republished Article	epmc_transfer
 10.1371/annotation/6a678269-9623-4a13-8b19-4e9431ff3cb6	10.1371/annotation/6a678269-9623-4a13-8b19-4e9431ff3cb6		PMC2738648	2009	correction|Corrected and Republished Article	epmc_named | epmc_named_missing | pmc_sheet
-10.1371/annotation/74fad966-c4c8-487c-a0fc-affb959ca508	10.1371/annotation/74fad966-c4c8-487c-a0fc-affb959ca508			2008	Crossref corrective update	crossref_2
+10.1371/annotation/74fad966-c4c8-487c-a0fc-affb959ca508	10.1371/annotation/74fad966-c4c8-487c-a0fc-affb959ca508		PMC2556497	2008	correction|Corrected and Republished Article | Crossref corrective update	crossref_2 | epmc_transfer
+10.1371/annotation/7e9bf57e-a45f-4a22-95ee-eece21d282c8	10.1371/annotation/7e9bf57e-a45f-4a22-95ee-eece21d282c8		PMC3865333	2013	correction|Corrected and Republished Article	epmc_transfer
+10.1371/annotation/8d1d51b9-81be-4351-ba45-27e3afdea13a	10.1371/annotation/8d1d51b9-81be-4351-ba45-27e3afdea13a		PMC2763894	2009	correction|Corrected and Republished Article	epmc_transfer
+10.1371/annotation/9a79fb7e-dce5-4525-9df5-dc130679c155	10.1371/annotation/9a79fb7e-dce5-4525-9df5-dc130679c155		PMC3907584	2014	correction|Corrected and Republished Article	epmc_transfer
+10.1371/annotation/a9a7f37a-3fa7-4f7f-8310-1339bf5a666e	10.1371/annotation/a9a7f37a-3fa7-4f7f-8310-1339bf5a666e		PMC3868671	2013	correction|Corrected and Republished Article	epmc_transfer
+10.1371/annotation/c55d5089-ba2f-449d-8696-2bc8395978db	10.1371/annotation/c55d5089-ba2f-449d-8696-2bc8395978db		PMC2890702	2010	correction|Corrected and Republished Article	epmc_transfer
+10.1371/annotation/cbc71d72-f1a2-45de-9d4a-cb0c8dc076b5	10.1371/annotation/cbc71d72-f1a2-45de-9d4a-cb0c8dc076b5		PMC3815353	2013	correction|Corrected and Republished Article	epmc_transfer
+10.1371/annotation/d8de7f3c-6be2-44b6-b835-3cfd1518d7f5	10.1371/annotation/d8de7f3c-6be2-44b6-b835-3cfd1518d7f5		PMC3875714	2013	correction|Corrected and Republished Article	epmc_transfer
+10.1371/annotation/ecd1e074-2618-4ad0-95c0-efdb467c714b	10.1371/annotation/ecd1e074-2618-4ad0-95c0-efdb467c714b		PMC3906386	2014	correction|Corrected and Republished Article	epmc_transfer
+10.1371/annotation/f1f8c791-61e9-45c6-a455-92c6dadf9f06	10.1371/annotation/f1f8c791-61e9-45c6-a455-92c6dadf9f06		PMC3875691	2013	correction|Corrected and Republished Article	epmc_transfer
+10.1371/journal.pbio.1001997	10.1371/journal.pbio.1001997		PMC4203484	2014	correction|Corrected and Republished Article	epmc_transfer
 10.1371/journal.pbio.1002092	10.1371/journal.pbio.1002092	25738601	PMC4349889	2015	Published Erratum|correction	epmc_transfer
 10.1371/journal.pbio.1002102	10.1371/journal.pbio.1002102	25794363	PMC4368600	2015	Published Erratum|correction	epmc_transfer
 10.1371/journal.pbio.1002150	10.1371/journal.pbio.1002150	25923688	PMC4414553	2015	Published Erratum|correction	epmc_transfer
 10.1371/journal.pbio.1002545	10.1371/journal.pbio.1002545	27533515	PMC4993071	2016	Published Erratum|correction	epmc_transfer
 10.1371/journal.pbio.1002606	10.1371/journal.pbio.1002606	28591227	PMC5462528	2017	Published Erratum|correction	epmc_named | epmc_named_missing | epmc_named_types | pmc_sheet
 10.1371/journal.pbio.3000089	10.1371/journal.pbio.3000089	30540741	PMC6291112	2018	Published Erratum|correction|Journal Article	epmc_transfer
-10.1371/journal.pbio.3000323	10.1371/journal.pbio.3000323		PMC6602280	2019		pmc_sheet
+10.1371/journal.pbio.3000323	10.1371/journal.pbio.3000323	31216278	PMC6602280	2019		pmc_sheet
 10.1371/journal.pbio.3000717	10.1371/journal.pbio.3000717	32353004	PMC7217483	2020	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_transfer
-10.1371/journal.pbio.3001520	10.1371/journal.pbio.3001520		PMC8769369	2022		pmc_sheet
+10.1371/journal.pbio.3001520	10.1371/journal.pbio.3001520	34990452	PMC8769369	2022		pmc_sheet
 10.1371/journal.pbio.3001663	10.1371/journal.pbio.3001663	35623029	PMC9142164	2022	Published Erratum|correction	epmc_incomplete
 10.1371/journal.pbio.3002027	10.1371/journal.pbio.3002027	36821824	PMC9949890	2023	Published Erratum|correction|Journal Article	epmc_transfer
 10.1371/journal.pbio.3002999	10.1371/journal.pbio.3002999	39883670	PMC11781634	2025	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_named | epmc_named_missing | epmc_transfer | pmc_sheet
@@ -1227,11 +1246,12 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1371/journal.pbio.3003849	10.1371/journal.pbio.3003849	42263030	PMC13249188	2026	Published Erratum|correction	epmc_upload
 10.1371/journal.pcbi.1003494	10.1371/journal.pcbi.1003494	24603409	PMC3945112	2014	Research Support, Non-U.S. Gov't|research-article|Research Support, U.S. Gov't, Non-P.H.S.|Journal Article|Research Support, N.I.H., Extramural	epmc_transfer
 10.1371/journal.pcbi.1003538	10.1371/journal.pcbi.1003538	24676149	PMC3967932	2014	Research Support, Non-U.S. Gov't|research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_transfer
+10.1371/journal.pcbi.1003617	10.1371/journal.pcbi.1003617		PMC3984072	2014	correction|Corrected and Republished Article	epmc_transfer
 10.1371/journal.pcbi.1005118	10.1371/journal.pcbi.1005118	27643895	PMC5028073	2016	research-article|Research Support, U.S. Gov't, Non-P.H.S.|Journal Article	epmc_transfer
 10.1371/journal.pcbi.1005478	10.1371/journal.pcbi.1005478			2017	Crossref corrective update	crossref_1
 10.1371/journal.pcbi.1005537	10.1371/journal.pcbi.1005537	28505156	PMC5448815	2017	Research Support, Non-U.S. Gov't|research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_incomplete | epmc_transfer
 10.1371/journal.pcbi.1006189	10.1371/journal.pcbi.1006189	29985911	PMC6037342	2018	Published Erratum|correction|Journal Article	epmc_transfer
-10.1371/journal.pcbi.1007981	10.1371/journal.pcbi.1007981		PMC7347232	2020		pmc_sheet
+10.1371/journal.pcbi.1007981	10.1371/journal.pcbi.1007981	32589667	PMC7347232	2020		pmc_sheet
 10.1371/journal.pcbi.1008213	10.1371/journal.pcbi.1008213	33690598	PMC7984637	2021	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_named | epmc_named_missing | epmc_transfer | pmc_sheet
 10.1371/journal.pcbi.1008472	10.1371/journal.pcbi.1008472	33315899	PMC7769624	2020	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_transfer
 10.1371/journal.pcbi.1009687	10.1371/journal.pcbi.1009687	34890406	PMC8664182	2021	Published Erratum|correction	epmc_transfer
@@ -1241,6 +1261,7 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1371/journal.pdig.0000957	10.1371/journal.pdig.0000957	40694524	PMC12282889	2025	Published Erratum|correction	epmc_upload
 10.1371/journal.pdig.0001307	10.1371/journal.pdig.0001307	41855121	PMC13001935	2026	Published Erratum|correction	epmc_upload
 10.1371/journal.pdig.0001592	10.1371/journal.pdig.0001592	42455813	PMC13372119	2026	Retraction of Publication|Journal Article|Retraction Notice	epmc_named_types
+10.1371/journal.pgen.0030169	10.1371/journal.pgen.0030169		PMC1994714	2007	correction|Corrected and Republished Article	epmc_incomplete | epmc_transfer
 10.1371/journal.pgen.1000456	10.1371/journal.pgen.1000456	19381255	PMC2663787	2009	Research Support, Non-U.S. Gov't|research-article|Research Support, U.S. Gov't, Non-P.H.S.|Journal Article|Research Support, N.I.H., Extramural	epmc_transfer
 10.1371/journal.pgen.1005807	10.1371/journal.pgen.1005807	26752286	PMC4709098	2016	Published Erratum|correction	epmc_transfer
 10.1371/journal.pgen.1005958	10.1371/journal.pgen.1005958	27011024	PMC4805378	2016	Published Erratum|correction	epmc_transfer
@@ -1253,14 +1274,14 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1371/journal.pgen.1007411	10.1371/journal.pgen.1007411	29813063	PMC5973558	2018	Published Erratum|correction|Journal Article	epmc_transfer
 10.1371/journal.pgen.1008228	10.1371/journal.pgen.1008228	31220078	PMC6605669	2019	research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_named_missing | epmc_transfer
 10.1371/journal.pgen.1009825	10.1371/journal.pgen.1009825	34582434	PMC8478179	2021	Published Erratum|correction	epmc_transfer
-10.1371/journal.pgen.1009857	10.1371/journal.pgen.1009857		PMC8565740	2021		pmc_sheet
+10.1371/journal.pgen.1009857	10.1371/journal.pgen.1009857	34731164	PMC8565740	2021		pmc_sheet
 10.1371/journal.pgen.1009960	10.1371/journal.pgen.1009960	34879067	PMC8654154	2021	Published Erratum|correction	epmc_transfer
 10.1371/journal.pgen.1010527	10.1371/journal.pgen.1010527	38315739	PMC10868807	2024	research-article|Journal Article	epmc_named | epmc_named_missing | epmc_transfer | pmc_sheet
 10.1371/journal.pgen.1010714	10.1371/journal.pgen.1010714	37018181	PMC10075388	2023	Published Erratum|correction	epmc_named | epmc_named_types | pmc_sheet
 10.1371/journal.pgen.1011040	10.1371/journal.pgen.1011040	37956120	PMC10642776	2023	Published Erratum|correction	epmc_transfer
 10.1371/journal.pgen.1011094	10.1371/journal.pgen.1011094	38117757	PMC10732383	2023	Published Erratum|correction	epmc_named_types
 10.1371/journal.pgen.1011246	10.1371/journal.pgen.1011246	38648211	PMC11065275	2024	Research Support, Non-U.S. Gov't|research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_incomplete | epmc_named | epmc_named_missing | pmc_sheet
-10.1371/journal.pgen.1011684	10.1371/journal.pgen.1011684		PMC12714266	2025		pmc_sheet
+10.1371/journal.pgen.1011684	10.1371/journal.pgen.1011684	41379861	PMC12714266	2025		pmc_sheet
 10.1371/journal.pgen.1011846	10.1371/journal.pgen.1011846	40906680	PMC12410717	2025	Published Erratum|correction	epmc_upload
 10.1371/journal.pgen.1012049	10.1371/journal.pgen.1012049	41701679	PMC12912616	2026	Published Erratum|correction	epmc_named | epmc_named_types | epmc_upload | pmc_sheet
 10.1371/journal.pgen.1012195	10.1371/journal.pgen.1012195	42301994	PMC13271459	2026	Retraction of Publication|Journal Article|Retraction Notice	epmc_named | epmc_named_missing | epmc_named_types | pmc_sheet
@@ -1271,6 +1292,7 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1371/journal.pgph.0005812	10.1371/journal.pgph.0005812	41505388	PMC12782361	2026	Published Erratum|correction	epmc_upload
 10.1371/journal.pgph.0007403	10.1371/journal.pgph.0007403	42809529	PMC13623107	2026	Published Erratum|correction	epmc_upload
 10.1371/journal.pgph.0007404	10.1371/journal.pgph.0007404	42809569	PMC13623138	2026	Published Erratum|correction	epmc_upload
+10.1371/journal.pmed.1001716	10.1371/journal.pmed.1001716		PMC4131850	2014	correction|Corrected and Republished Article	epmc_transfer
 10.1371/journal.pmed.1003310	10.1371/journal.pmed.1003310	32726305	PMC7390261	2020	Published Erratum|correction|Journal Article	epmc_transfer
 10.1371/journal.pmed.1004470	10.1371/journal.pmed.1004470	39284164	PMC11405057	2024	Published Erratum|correction	epmc_named | epmc_named_missing | epmc_named_types | pmc_sheet
 10.1371/journal.pmed.1004627	10.1371/journal.pmed.1004627	40402933	PMC12097641	2025	Published Erratum|correction	epmc_upload
@@ -1285,34 +1307,54 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1371/journal.pntd.0014893	10.1371/journal.pntd.0014893	43077373	PMC13795683	2026	Published Erratum|correction	epmc_upload
 10.1371/journal.pone.0001382	10.1371/journal.pone.0001382	18196181	PMC2198793	2008	Research Support, Non-U.S. Gov't|research-article|Multicenter Study|Journal Article	epmc_incomplete | epmc_transfer
 10.1371/journal.pone.0001402	10.1371/journal.pone.0001402	18167561	PMC2151762	2008	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_transfer
-10.1371/journal.pone.0005602	10.1371/journal.pone.0005602		PMC2680044	2009		pmc_sheet
+10.1371/journal.pone.0005602	10.1371/journal.pone.0005602	19440346	PMC2680044	2009		pmc_sheet
 10.1371/journal.pone.0022193	10.1371/journal.pone.0022193	21829449	PMC3146486	2011	Comparative Study|Research Support, U.S. Gov't, P.H.S.|Research Support, Non-U.S. Gov't|research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_incomplete
 10.1371/journal.pone.0023981	10.1371/journal.pone.0023981	21912657	PMC3164693	2011	research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_transfer
-10.1371/journal.pone.0025741	10.1371/journal.pone.0025741		PMC3183078	2011		pmc_sheet
+10.1371/journal.pone.0025741	10.1371/journal.pone.0025741	21980534	PMC3183078	2011		pmc_sheet
 10.1371/journal.pone.0038036	10.1371/journal.pone.0038036	22666441	PMC3362551	2012	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_transfer
 10.1371/journal.pone.0044357	10.1371/journal.pone.0044357	22952965	PMC3431371	2012	Research Support, Non-U.S. Gov't|research-article|Research Support, U.S. Gov't, Non-P.H.S.|Journal Article	epmc_transfer
 10.1371/journal.pone.0046128	10.1371/journal.pone.0046128	23056249	PMC3462807	2012	research-article|Research Support, U.S. Gov't, Non-P.H.S.|Journal Article|Research Support, N.I.H., Extramural	epmc_transfer
-10.1371/journal.pone.0052673	10.1371/journal.pone.0052673		PMC3542357	2013		pmc_sheet
+10.1371/journal.pone.0052673	10.1371/journal.pone.0052673	23326347	PMC3542357	2013		pmc_sheet
 10.1371/journal.pone.0054105	10.1371/journal.pone.0054105	23382872	PMC3561303	2013	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_transfer
 10.1371/journal.pone.0066333	10.1371/journal.pone.0066333	23840444	PMC3688787	2013	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_transfer
 10.1371/journal.pone.0066757	10.1371/journal.pone.0066757	23843963	PMC3700979	2013	Research Support, Non-U.S. Gov't|research-article|Research Support, U.S. Gov't, Non-P.H.S.|Journal Article	epmc_transfer
-10.1371/journal.pone.0068516	10.1371/journal.pone.0068516		PMC3713040	2013		pmc_sheet
+10.1371/journal.pone.0068516	10.1371/journal.pone.0068516	23874650	PMC3713040	2013		pmc_sheet
 10.1371/journal.pone.0071401	10.1371/journal.pone.0071401	23977037	PMC3744557	2013	Research Support, Non-U.S. Gov't|research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_transfer
 10.1371/journal.pone.0073015	10.1371/journal.pone.0073015	24039850	PMC3764156	2013	research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_transfer
 10.1371/journal.pone.0074319	10.1371/journal.pone.0074319	24058545	PMC3769245	2013	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_transfer
-10.1371/journal.pone.0074561	10.1371/journal.pone.0074561		PMC3764099	2013		pmc_sheet
+10.1371/journal.pone.0074561	10.1371/journal.pone.0074561	24040284	PMC3764099	2013		pmc_sheet
 10.1371/journal.pone.0079759	10.1371/journal.pone.0079759	24224002	PMC3818213	2013	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_transfer
 10.1371/journal.pone.0088276	10.1371/journal.pone.0088276	24505460	PMC3914952	2014	research-article|Journal Article	epmc_transfer
+10.1371/journal.pone.0089708	10.1371/journal.pone.0089708		PMC3936013	2014	correction|Corrected and Republished Article	epmc_transfer
+10.1371/journal.pone.0092484	10.1371/journal.pone.0092484		PMC3948945	2014	correction|Corrected and Republished Article	epmc_transfer
+10.1371/journal.pone.0094514	10.1371/journal.pone.0094514		PMC3972092	2014	correction|Corrected and Republished Article	epmc_transfer
+10.1371/journal.pone.0095818	10.1371/journal.pone.0095818		PMC3991720	2014	correction|Corrected and Republished Article	epmc_transfer
+10.1371/journal.pone.0096961	10.1371/journal.pone.0096961		PMC4010522	2014	correction|Corrected and Republished Article	epmc_transfer
+10.1371/journal.pone.0097795	10.1371/journal.pone.0097795		PMC4016360	2014	correction|Corrected and Republished Article	epmc_transfer
+10.1371/journal.pone.0099456	10.1371/journal.pone.0099456		PMC4041866	2014	correction|Corrected and Republished Article	epmc_transfer
 10.1371/journal.pone.0099721	10.1371/journal.pone.0099721	24886863	PMC4041855	2014	Published Erratum|correction|Journal Article	epmc_transfer
+10.1371/journal.pone.0101091	10.1371/journal.pone.0101091		PMC4069167	2014	correction|Corrected and Republished Article	epmc_transfer
+10.1371/journal.pone.0101404	10.1371/journal.pone.0101404		PMC4072792	2014	correction|Corrected and Republished Article	epmc_transfer
+10.1371/journal.pone.0101613	10.1371/journal.pone.0101613		PMC4069187	2014	correction|Corrected and Republished Article	epmc_transfer
+10.1371/journal.pone.0101641	10.1371/journal.pone.0101641		PMC4069171	2014	correction|Corrected and Republished Article	epmc_transfer
 10.1371/journal.pone.0101724	10.1371/journal.pone.0101724	24992364	PMC4081778	2014	Research Support, Non-U.S. Gov't|Published Erratum|correction|Corrected and Republished Article|Journal Article	epmc_transfer
+10.1371/journal.pone.0102639	10.1371/journal.pone.0102639		PMC4085019	2014	correction|Corrected and Republished Article	epmc_transfer
+10.1371/journal.pone.0102728	10.1371/journal.pone.0102728		PMC4087035	2014	correction|Corrected and Republished Article	epmc_transfer
+10.1371/journal.pone.0102932	10.1371/journal.pone.0102932		PMC4092143	2014	correction|Corrected and Republished Article	epmc_transfer
 10.1371/journal.pone.0104981	10.1371/journal.pone.0104981	25133714	PMC4136850	2014	Clinical Trial|Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_transfer
 10.1371/journal.pone.0105523	10.1371/journal.pone.0105523	25171369	PMC4149508	2014	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_incomplete
+10.1371/journal.pone.0105923	10.1371/journal.pone.0105923		PMC4128807	2014	correction|Corrected and Republished Article	epmc_transfer
+10.1371/journal.pone.0106137	10.1371/journal.pone.0106137		PMC4136916	2014	correction|Corrected and Republished Article	epmc_transfer
 10.1371/journal.pone.0110069	10.1371/journal.pone.0110069	25268802	PMC4182631	2014	Research Support, Non-U.S. Gov't|Published Erratum|Multicenter Study|Randomized Controlled Trial|correction|Journal Article	epmc_transfer
 10.1371/journal.pone.0110889	10.1371/journal.pone.0110889	25333481	PMC4205003	2014	Research Support, Non-U.S. Gov't|research-article|Research Support, U.S. Gov't, Non-P.H.S.|Journal Article	epmc_transfer
+10.1371/journal.pone.0111828	10.1371/journal.pone.0111828		PMC4206509	2014	correction|Corrected and Republished Article	epmc_transfer
+10.1371/journal.pone.0111832	10.1371/journal.pone.0111832		PMC4239039	2014	correction|Corrected and Republished Article	epmc_transfer
 10.1371/journal.pone.0112417	10.1371/journal.pone.0112417	25386679	PMC4227692	2014	Meta-Analysis|research-article|Systematic Review|Journal Article	epmc_transfer
 10.1371/journal.pone.0114273	10.1371/journal.pone.0114273	25479403	PMC4257612	2014	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1371/journal.pone.0114341	10.1371/journal.pone.0114341		PMC4244164	2014	correction|Corrected and Republished Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1371/journal.pone.0115284	10.1371/journal.pone.0115284	25658937	PMC4319747	2015	Research Support, Non-U.S. Gov't|research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_transfer
+10.1371/journal.pone.0116036	10.1371/journal.pone.0116036		PMC4266658	2014	correction|Corrected and Republished Article	epmc_transfer
+10.1371/journal.pone.0116243	10.1371/journal.pone.0116243		PMC4269446	2014	correction|Corrected and Republished Article	epmc_transfer
 10.1371/journal.pone.0117638	10.1371/journal.pone.0117638	25748481	PMC4352057	2015	Published Erratum|correction	epmc_transfer
 10.1371/journal.pone.0117870	10.1371/journal.pone.0117870	25635841	PMC4312023	2015	Published Erratum|correction	epmc_transfer
 10.1371/journal.pone.0118036	10.1371/journal.pone.0118036	25635906	PMC4312017	2015	Published Erratum|correction	epmc_transfer
@@ -1409,7 +1451,7 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1371/journal.pone.0214749	10.1371/journal.pone.0214749	30921444	PMC6438461	2019	Published Erratum|correction	epmc_incomplete
 10.1371/journal.pone.0216059	10.1371/journal.pone.0216059	31067243	PMC6505955	2019	research-article|Journal Article	epmc_transfer
 10.1371/journal.pone.0216375	10.1371/journal.pone.0216375	31039197	PMC6490913	2019	Published Erratum|correction	epmc_transfer
-10.1371/journal.pone.0216660	10.1371/journal.pone.0216660		PMC6510412	2019		pmc_sheet
+10.1371/journal.pone.0216660	10.1371/journal.pone.0216660	31075145	PMC6510412	2019		pmc_sheet
 10.1371/journal.pone.0216752	10.1371/journal.pone.0216752	31310606	PMC6634787	2019	Published Erratum|correction	epmc_transfer
 10.1371/journal.pone.0217918	10.1371/journal.pone.0217918	31194762	PMC6563977	2019	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.1371/journal.pone.0218009	10.1371/journal.pone.0218009	31163078	PMC6548397	2019	Published Erratum|correction	epmc_transfer
@@ -1480,7 +1522,7 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1371/journal.pone.0272170	10.1371/journal.pone.0272170	35862465	PMC9302838	2022	Published Erratum|correction	epmc_transfer
 10.1371/journal.pone.0272206	10.1371/journal.pone.0272206	35862399	PMC9302827	2022	Published Erratum|correction	epmc_named_types
 10.1371/journal.pone.0272427	10.1371/journal.pone.0272427	35917361	PMC9345471	2022	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_transfer
-10.1371/journal.pone.0272732	10.1371/journal.pone.0272732		PMC9401173	2022		pmc_sheet
+10.1371/journal.pone.0272732	10.1371/journal.pone.0272732	36001612	PMC9401173	2022		pmc_sheet
 10.1371/journal.pone.0273938	10.1371/journal.pone.0273938	36018879	PMC9417008	2022	Published Erratum|correction	epmc_transfer
 10.1371/journal.pone.0275144	10.1371/journal.pone.0275144	36129899	PMC9491528	2022	Published Erratum|correction	epmc_transfer
 10.1371/journal.pone.0277814	10.1371/journal.pone.0277814	36477092	PMC9728909	2022	research-article|Journal Article	epmc_transfer
@@ -1595,7 +1637,9 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1371/journal.pone.0362565	10.1371/journal.pone.0362565	43008000	PMC13750563	2026	Published Erratum|correction	epmc_upload
 10.1371/journal.pone.0362885	10.1371/journal.pone.0362885	43019249	PMC13759109	2026	Published Erratum|correction	epmc_upload
 10.1371/journal.pone.0363343	10.1371/journal.pone.0363343	43056319	PMC13784593	2026	Published Erratum|correction	epmc_upload
+10.1371/journal.ppat.1004126	10.1371/journal.ppat.1004126		PMC3989325	2014	correction|Corrected and Republished Article	epmc_transfer
 10.1371/journal.ppat.1004260	10.1371/journal.ppat.1004260	24950221	PMC4065136	2014	Published Erratum|correction|Corrected and Republished Article	epmc_transfer
+10.1371/journal.ppat.1004612	10.1371/journal.ppat.1004612		PMC4270803	2014	correction|Corrected and Republished Article	epmc_transfer
 10.1371/journal.ppat.1005627	10.1371/journal.ppat.1005627	27148883	PMC4858414	2016	Published Erratum|correction	epmc_transfer
 10.1371/journal.ppat.1006109	10.1371/journal.ppat.1006109	27992883	PMC5207764	2016	research-article|Journal Article	epmc_transfer
 10.1371/journal.ppat.1006294	10.1371/journal.ppat.1006294	28467504	PMC5415000	2017	Published Erratum|correction	epmc_transfer
@@ -1613,7 +1657,7 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.1371/journal.ppat.1014177	10.1371/journal.ppat.1014177	42048364	PMC13123982	2026	Published Erratum|correction	epmc_upload
 10.1371/journal.ppat.1014193	10.1371/journal.ppat.1014193	42085433	PMC13143112	2026	Published Erratum|correction	epmc_upload
 10.1371/journal.ppat.1014267	10.1371/journal.ppat.1014267	42201909	PMC13215542	2026	Published Erratum|correction	epmc_upload
-10.1379/1466-1268(2002)007<0258:sgrpvp>2.0.co;2	10.1379/1466-1268(2002)007<0258:sgrpvp>2.0.co;2		PMC514826	2002		pmc_sheet
+10.1379/1466-1268(2002)007<0258:sgrpvp>2.0.co;2	10.1379/1466-1268(2002)007<0258:sgrpvp>2.0.co;2	12482202	PMC514826	2002		pmc_sheet
 10.14218/jcth.2020.00054	10.14218/jcth.2020.00054	33083252	PMC7562808	2020	research-article|Journal Article	epmc_transfer
 10.14245/kjs.2012.9.3.176	10.14245/kjs.2012.9.3.176	25983811	PMC4430998	2012	research-article|Journal Article	epmc_named | pmc_sheet
 10.14366/usg.15029	10.14366/usg.15029			2015	Crossref corrective update	crossref_3
@@ -1621,10 +1665,10 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.14639/0392-100x-1182	10.14639/0392-100x-1182	28530250	PMC5952983	2018	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.14639/0392-100x-n0382	10.14639/0392-100x-n0382	32773783	PMC7416365	2020	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.14814/phy2.15839	10.14814/phy2.15839	37885434	PMC10603379	2023	Published Erratum|correction	epmc_named | epmc_named_types | pmc_sheet
-10.1503/cjs.012724	10.1503/cjs.012724		PMC12263332	2025		pmc_sheet
-10.1503/cmaj.161207	10.1503/cmaj.161207		PMC5595552	2017		pmc_sheet
-10.1503/cmaj.191707	10.1503/cmaj.191707		PMC7828878	2020		pmc_sheet
-10.1503/cmaj.230542	10.1503/cmaj.230542		PMC10805138	2024		pmc_sheet
+10.1503/cjs.012724	10.1503/cjs.012724	40639847	PMC12263332	2025		pmc_sheet
+10.1503/cmaj.161207	10.1503/cmaj.161207	28893875	PMC5595552	2017		pmc_sheet
+10.1503/cmaj.191707	10.1503/cmaj.191707	32753461	PMC7828878	2020		pmc_sheet
+10.1503/cmaj.230542	10.1503/cmaj.230542	38253366	PMC10805138	2024		pmc_sheet
 10.1515/1544-6115.1750	10.1515/1544-6115.1750	22499706	PMC3342857	2012	Research Support, Non-U.S. Gov't|research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_incomplete
 10.1515/sagmb-2022-0034	10.1515/sagmb-2022-0034	38235525	PMC10794901	2024	research-article|Journal Article	epmc_transfer
 10.15171/jlms.2019.36	10.15171/jlms.2019.36	31749950	PMC6817800	2019	research-article|Journal Article	epmc_named | pmc_sheet
@@ -1677,8 +1721,9 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.21203/rs.3.rs-10731415/v1	10.21203/rs.3.rs-10731415/v1			2026	Preprint	epmc_incomplete
 10.21203/rs.3.rs-1108625/v1	10.21203/rs.3.rs-1108625/v1			2021	Preprint	epmc_named
 10.21203/rs.3.rs-11271710/v1	10.21203/rs.3.rs-11271710/v1			2026	Preprint	epmc_incomplete
-10.2147/clep.s206267	10.2147/clep.s206267		PMC6712502	2019		pmc_sheet
+10.2147/clep.s206267	10.2147/clep.s206267	31933524	PMC6712502	2019		pmc_sheet
 10.2147/clep.s619634	10.2147/clep.s619634	42130659	PMC13165493	2026	Published Erratum|correction	epmc_named_types
+10.2147/jpr.s662117	10.2147/jpr.s662117	43094541	PMC13796036	2026	correction|Corrected and Republished Article	epmc_named_missing
 10.2147/opth.s115798	10.2147/opth.s115798	27843289	PMC5098597	2016	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.2147/opth.s296744	10.2147/opth.s296744	33642854	PMC7903962	2021	research-article|Journal Article	epmc_formats
 10.2147/opth.s298007	10.2147/opth.s298007	33664562	PMC7924114	2021	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
@@ -1692,17 +1737,17 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.2147/opth.s470504	10.2147/opth.s470504	39185361	PMC11345015	2024	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.2147/opth.s634188	10.2147/opth.s634188	42835721	PMC13637501	2026	research-article|Journal Article	epmc_named_missing
 10.2147/opth.s73424	10.2147/opth.s73424	25565766	PMC4283990	2015	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
-10.2147/opth.s75812	10.2147/opth.s75812		PMC4348052	2015		pmc_sheet
+10.2147/opth.s75812	10.2147/opth.s75812	25750516	PMC4348052	2015		pmc_sheet
 10.2147/opth.s9464	10.2147/opth.s9464	20856589	PMC2938274	2010	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
-10.2165/11596940-000000000-00000	10.2165/11596940-000000000-00000		PMC4160038	2012		pmc_sheet
+10.2165/11596940-000000000-00000	10.2165/11596940-000000000-00000	22260514	PMC4160038	2012		pmc_sheet
 10.2174/1874364101812010053	10.2174/1874364101812010053	29872484	PMC5958297	2018	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.2196/26658	10.2196/26658	34255677	PMC8317029	2021	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_named | pmc_sheet
-10.2196/37324	10.2196/37324		PMC9274430	2022		pmc_sheet
+10.2196/37324	10.2196/37324	35759334	PMC9274430	2022		pmc_sheet
 10.2196/83437	10.2196/83437	41813255	PMC12978910	2026	research-article|Journal Article	epmc_incomplete
 10.2196/89650	10.2196/89650	41773663	PMC12954710	2026	correction|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.22038/aojnmb.2020.50692.1346	10.22038/aojnmb.2020.50692.1346	33392347	PMC7701231	2021	review-article|Review|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.2215/cjn.10831210	10.2215/cjn.10831210	21940838	PMC3359570	2011	Clinical Trial, Phase II|Comparative Study|Research Support, Non-U.S. Gov't|research-article|Multicenter Study|Journal Article	epmc_incomplete
-10.2217/fon.09.121	10.2217/fon.09.121		PMC2933457	2009		pmc_sheet
+10.2217/fon.09.121	10.2217/fon.09.121	20001796	PMC2933457	2009		pmc_sheet
 10.22603/ssrr.2019-0045	10.22603/ssrr.2019-0045	32039294	PMC7002057	2020	research-article|Journal Article	epmc_named | pmc_sheet
 10.2319/013022-88.1	10.2319/013022-88.1	35969196	PMC9598843	2022	research-article|Randomized Controlled Trial|Journal Article | Randomized Controlled Trial|Journal Article	epmc_named | epmc_named_missing | pmc_sheet | pubmed_sheet
 10.2319/020524-91.1	10.2319/020524-91.1	39195195	PMC12418975	2024	Journal Article|Case Reports|case-report	epmc_named | epmc_named_missing | pmc_sheet
@@ -1725,18 +1770,19 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.2967/jnumed.115.156000	10.2967/jnumed.115.156000	26025957	PMC4894503	2015	Research Support, Non-U.S. Gov't|research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_transfer
 10.2967/jnumed.115.166967	10.2967/jnumed.115.166967	26837338	PMC4896499	2016	research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_incomplete
 10.2967/jnumed.119.235515	10.2967/jnumed.119.235515	32005770	PMC7456171	2020	research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_incomplete
-10.2967/jnumed.121.262773	10.2967/jnumed.121.262773		PMC9258563	2022		pmc_sheet
+10.2967/jnumed.121.262773	10.2967/jnumed.121.262773	34675110	PMC9258563	2022		pmc_sheet
 10.2967/jnumed.124.268520	10.2967/jnumed.124.268520	39884774	PMC11876732	2025	research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_named | pmc_sheet
 10.2967/jnumed.125.270168	10.2967/jnumed.125.270168	40935609	PMC12582188	2025	research-article|Journal Article|Research Support, N.I.H., Extramural | Journal Article|Research Support, N.I.H., Extramural	epmc_named | epmc_named_missing | pmc_sheet | pubmed_sheet
-10.31083/rcm25882	10.31083/rcm25882		PMC11868883	2025		pmc_sheet
-10.3138/physio.61.2.88	10.3138/physio.61.2.88		PMC2792240	2009		pmc_sheet
+10.31083/rcm25882	10.31083/rcm25882	40026502	PMC11868883	2025		pmc_sheet
+10.3138/physio.61.2.88	10.3138/physio.61.2.88	20190991	PMC2792240	2009		pmc_sheet
 10.31661/gmj.v15i.3885	10.31661/gmj.v15i.3885	42499371	PMC13109774	2026	research-article|Journal Article	epmc_named_missing
 10.31662/jmaj.2026-0113	10.31662/jmaj.2026-0113	42840435	PMC13639670	2026	research-article|Journal Article	epmc_incomplete
 10.3168/jdsc.2021-0079	10.3168/jdsc.2021-0079	36338443	PMC9623713	2021	brief-report|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
-10.31729/jnma.8494	10.31729/jnma.8494		PMC10924474	2024		pmc_sheet
+10.31729/jnma.8494	10.31729/jnma.8494	39356787	PMC10924474	2024		pmc_sheet
 10.3174/ajnr.a3920	10.3174/ajnr.a3920	24722301	PMC7966279	2014	research-article|Journal Article	epmc_incomplete
 10.3174/ajnr.a3952	10.3174/ajnr.a3952	24812017	PMC7966269	2014	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_named | pmc_sheet
 10.3174/ajnr.a4619	10.3174/ajnr.a4619	26542232	PMC7964259	2015	Published Erratum|correction	epmc_boundary
+10.3201/eid1011.c11011	10.3201/eid1011.c11011		PMC3329064	2004	correction|Corrected and Republished Article	epmc_boundary
 10.32872/cpe.11435	10.32872/cpe.11435	40177334	PMC11960568	2025	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.3341/kjo.2020.0114	10.3341/kjo.2020.0114	33307625	PMC7904414	2021	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.3341/kjo.2026.0057	10.3341/kjo.2026.0057	42119707	PMC13671867	2026	Comparative Study|research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
@@ -1755,8 +1801,8 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.3389/fcell.2025.1695775	10.3389/fcell.2025.1695775	41425087	PMC12713198	2025	research-article|Journal Article	epmc_named_missing
 10.3389/fchem.2020.605646	10.3389/fchem.2020.605646	33344421	PMC7744676	2020	research-article|Journal Article	epmc_transfer
 10.3389/fdgth.2020.608920	10.3389/fdgth.2020.608920	34713069	PMC8521924	2020	research-article|Journal Article	epmc_transfer
-10.3389/fdgth.2025.1582719	10.3389/fdgth.2025.1582719		PMC12162614	2025		pmc_sheet
-10.3389/fdgth.2026.1977072	10.3389/fdgth.2026.1977072		PMC13643689	2026	correction|Corrected and Republished Article	epmc_named | epmc_named_missing | pmc_sheet
+10.3389/fdgth.2025.1582719	10.3389/fdgth.2025.1582719	40520219	PMC12162614	2025		pmc_sheet
+10.3389/fdgth.2026.1977072	10.3389/fdgth.2026.1977072	42846340	PMC13643689	2026	correction|Corrected and Republished Article	epmc_named | epmc_named_missing | pmc_sheet
 10.3389/fdmed.2026.1920750	10.3389/fdmed.2026.1920750	42904190	PMC13682515	2026	Systematic Review|systematic-review|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.3389/fendo.2022.794327	10.3389/fendo.2022.794327	35432216	PMC9010864	2022	research-article|Journal Article	epmc_transfer
 10.3389/fendo.2026.1937220	10.3389/fendo.2026.1937220	42877597	PMC13662759	2026	Published Erratum|correction	epmc_upload
@@ -1780,9 +1826,9 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.3389/fimmu.2023.1268620	10.3389/fimmu.2023.1268620	38022635	PMC10679457	2023	Research Support, N.I.H., Intramural|Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_transfer
 10.3389/fimmu.2026.1944271	10.3389/fimmu.2026.1944271	42923334	PMC13687280	2026	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_named | epmc_named_missing
 10.3389/fmed.2021.718724	10.3389/fmed.2021.718724	34926485	PMC8677936	2021	Systematic Review|systematic-review|Journal Article	epmc_transfer
-10.3389/fmed.2026.1818161	10.3389/fmed.2026.1818161		PMC13322900	2026		pmc_sheet
+10.3389/fmed.2026.1818161	10.3389/fmed.2026.1818161	42396164	PMC13322900	2026		pmc_sheet
 10.3389/fmed.2026.1872301	10.3389/fmed.2026.1872301	42582511	PMC13457733	2026	Systematic Review|systematic-review|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
-10.3389/fmed.2026.1962673	10.3389/fmed.2026.1962673		PMC13781947	2026		pmc_sheet
+10.3389/fmed.2026.1962673	10.3389/fmed.2026.1962673	43060578	PMC13781947	2026		pmc_sheet
 10.3389/fmicb.2016.01578	10.3389/fmicb.2016.01578	27799920	PMC5065972	2016	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.3389/fmicb.2024.1407526	10.3389/fmicb.2024.1407526	38711966	PMC11071173	2024	Published Erratum|correction	epmc_named_types
 10.3389/fmicb.2026.1766260	10.3389/fmicb.2026.1766260	41668885	PMC12884556	2026	Published Erratum|correction	epmc_upload
@@ -1799,8 +1845,8 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.3389/fncom.2022.803384	10.3389/fncom.2022.803384	35669387	PMC9163298	2022	research-article|Journal Article	epmc_transfer
 10.3389/fneur.2014.00240	10.3389/fneur.2014.00240	25538672	PMC4260507	2014	research-article|Journal Article	epmc_transfer
 10.3389/fneur.2022.1026850	10.3389/fneur.2022.1026850	36388227	PMC9650131	2022	Scoping Review|systematic-review|Journal Article	epmc_named | epmc_named_missing | epmc_transfer | pmc_sheet
-10.3389/fnhum.2018.00521	10.3389/fnhum.2018.00521		PMC6333694	2018		pmc_sheet
-10.3389/fnhum.2023.1229055	10.3389/fnhum.2023.1229055		PMC10728727	2023		pmc_sheet
+10.3389/fnhum.2018.00521	10.3389/fnhum.2018.00521	30687041	PMC6333694	2018		pmc_sheet
+10.3389/fnhum.2023.1229055	10.3389/fnhum.2023.1229055	38116238	PMC10728727	2023		pmc_sheet
 10.3389/fninf.2017.00017	10.3389/fninf.2017.00017	28270762	PMC5318394	2017	research-article|Journal Article	epmc_incomplete
 10.3389/fninf.2020.607901	10.3389/fninf.2020.607901	33224032	PMC7660113	2020	Published Erratum|correction	epmc_upload
 10.3389/fnins.2014.00434	10.3389/fnins.2014.00434	25601825	PMC4283546	2014	research-article|Journal Article	epmc_transfer
@@ -1860,7 +1906,7 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.3390/ani15202948	10.3390/ani15202948	41153988	PMC12560923	2025	Published Erratum|correction	epmc_named | epmc_named_missing | epmc_named_types | pmc_sheet
 10.3390/antib10010008	10.3390/antib10010008	33671864	PMC7931086	2021	research-article|Journal Article	epmc_formats
 10.3390/bioengineering11101018	10.3390/bioengineering11101018	39451394	PMC11505294	2024	other|Journal Article	epmc_named_missing
-10.3390/bioengineering12030262	10.3390/bioengineering12030262		PMC11939297	2025		pmc_sheet
+10.3390/bioengineering12030262	10.3390/bioengineering12030262	40150726	PMC11939297	2025		pmc_sheet
 10.3390/bioengineering13040396	10.3390/bioengineering13040396	42072190	PMC13113694	2026	research-article|Journal Article	epmc_incomplete
 10.3390/bioengineering9080392	10.3390/bioengineering9080392	36004917	PMC9404740	2022	review-article|Review|Journal Article	epmc_transfer
 10.3390/biology11020286	10.3390/biology11020286	35205153	PMC8868634	2022	research-article|Journal Article	epmc_named_missing
@@ -1869,7 +1915,8 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.3390/brainsci12020204	10.3390/brainsci12020204	35203967	PMC8870519	2022	research-article|Journal Article	epmc_named_missing
 10.3390/brainsci12060715	10.3390/brainsci12060715	35741696	PMC9221117	2022	Published Erratum|correction	epmc_transfer
 10.3390/brainsci14100959	10.3390/brainsci14100959	39452055	PMC11506493	2024	Published Erratum|correction	epmc_transfer
-10.3390/brainsci15121330	10.3390/brainsci15121330		PMC12730421	2025		pmc_sheet
+10.3390/brainsci15121330	10.3390/brainsci15121330	41440126	PMC12730421	2025		pmc_sheet
+10.3390/brainsci16060649	10.3390/brainsci16060649	42352658	PMC13296702	2026	research-article|Journal Article	epmc_incomplete
 10.3390/cancers17111869	10.3390/cancers17111869	40507376	PMC12153649	2025	Published Erratum|correction	epmc_named_types
 10.3390/cancers18010060	10.3390/cancers18010060	41514573	PMC12785043	2025	research-article|Journal Article	epmc_named_missing
 10.3390/cells11152320	10.3390/cells11152320	35954164	PMC9367414	2022	Research Support, Non-U.S. Gov't|research-article|Journal Article|Research Support, N.I.H., Extramural	epmc_named | epmc_named_missing | epmc_transfer | pmc_sheet
@@ -1924,7 +1971,7 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.3390/jcm14010128	10.3390/jcm14010128	39797211	PMC11721973	2024	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.3390/jcm14155516	10.3390/jcm14155516	40807136	PMC12347260	2025	review-article|Review|Journal Article	epmc_named_missing
 10.3390/jcm14217511	10.3390/jcm14217511	41226908	PMC12610295	2025	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
-10.3390/jcm14228182	10.3390/jcm14228182		PMC12653379	2025		pmc_sheet
+10.3390/jcm14228182	10.3390/jcm14228182	41303216	PMC12653379	2025		pmc_sheet
 10.3390/jcm15030984	10.3390/jcm15030984	41682665	PMC12898021	2026	research-article|Journal Article	epmc_transfer
 10.3390/jcm15062459	10.3390/jcm15062459	41899379	PMC13027135	2026	research-article|Journal Article	epmc_named_missing
 10.3390/jcm15208032	10.3390/jcm15208032	42941715	PMC13706582	2026	Published Erratum|correction	epmc_named_types
@@ -1953,7 +2000,7 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.3390/nu12123910	10.3390/nu12123910	33371532	PMC7767510	2020	Published Erratum|correction	epmc_transfer
 10.3390/nu13124429	10.3390/nu13124429	34959982	PMC8706061	2021	Clinical Trial, Phase II|research-article|Multicenter Study|Journal Article	epmc_transfer
 10.3390/nu15030551	10.3390/nu15030551	36771260	PMC9921125	2023	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
-10.3390/nu15061420	10.3390/nu15061420		PMC10051234	2023		pmc_sheet
+10.3390/nu15061420	10.3390/nu15061420	36986148	PMC10051234	2023		pmc_sheet
 10.3390/nu8030119	10.3390/nu8030119	26927169	PMC4808849	2016	Comparative Study|Research Support, Non-U.S. Gov't|research-article|Validation Study|Journal Article	epmc_named | pmc_sheet
 10.3390/nursrep15100349	10.3390/nursrep15100349	41149664	PMC12566852	2025	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.3390/pharmaceutics14010213	10.3390/pharmaceutics14010213	35057110	PMC8778360	2022	research-article|Journal Article	epmc_transfer
@@ -1967,10 +2014,10 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.3390/s17071682	10.3390/s17071682	28754028	PMC5539659	2017	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.3390/s19143149	10.3390/s19143149	31319596	PMC6679240	2019	research-article|Journal Article	epmc_transfer
 10.3390/s19183922	10.3390/s19183922	31514430	PMC6767096	2019	research-article|Journal Article	epmc_incomplete
-10.3390/s19194158	10.3390/s19194158		PMC6806284	2019		pmc_boundary
+10.3390/s19194158	10.3390/s19194158	31557939	PMC6806284	2019		pmc_boundary
 10.3390/s21030821	10.3390/s21030821	33530473	PMC7865269	2021	research-article|Journal Article	epmc_named | epmc_named_missing | epmc_transfer | pmc_sheet
 10.3390/s21217158	10.3390/s21217158	34770464	PMC8587551	2021	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
-10.3390/s21248224	10.3390/s21248224		PMC8704258	2021		pmc_boundary
+10.3390/s21248224	10.3390/s21248224	34960318	PMC8704258	2021		pmc_boundary
 10.3390/s22093357	10.3390/s22093357	35591047	PMC9101564	2022	research-article|Journal Article	epmc_transfer
 10.3390/s22134779	10.3390/s22134779	35808274	PMC9268753	2022	research-article|Journal Article	epmc_named | pmc_sheet
 10.3390/s22249669	10.3390/s22249669	36560038	PMC9784900	2022	research-article|Journal Article	epmc_incomplete
@@ -1994,12 +2041,12 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.3390/s26154754	10.3390/s26154754	42590530	PMC13468872	2026	research-article|Journal Article	epmc_incomplete
 10.3390/s26175370	10.3390/s26175370	42739990	PMC13568225	2026	research-article|Journal Article	epmc_named_missing
 10.3390/s26185789	10.3390/s26185789	42817359	PMC13611521	2026	research-article|Journal Article	epmc_incomplete
-10.3390/v17121590	10.3390/v17121590		PMC12737378	2025		pmc_sheet
+10.3390/v17121590	10.3390/v17121590	41472260	PMC12737378	2025		pmc_sheet
 10.3390/vetsci5030075	10.3390/vetsci5030075	30142957	PMC6163435	2018	review-article|Review|Journal Article	epmc_transfer
 10.34067/kid.0000000830	10.34067/kid.0000000830	40272897	PMC12483039	2025	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.34865/bb744041e9_4ad	10.34865/bb744041e9_4ad	42164641	PMC13186128	2024	review-article|Review|Journal Article	epmc_upload
 10.36740/wlek201910116	10.36740/wlek201910116	31982018		2019	Journal Article	epmc_named | pubmed_sheet
-10.3747/co.v18i1.707	10.3747/co.v18i1.707		PMC3031354	2011		pmc_sheet
+10.3747/co.v18i1.707	10.3747/co.v18i1.707	21331279	PMC3031354	2011		pmc_sheet
 10.3748/wjg.v11.i45.7084	10.3748/wjg.v11.i45.7084	16437652	PMC4725088	2005	research-article|Journal Article	epmc_named | pmc_sheet
 10.3758/s13421-025-01760-7	10.3758/s13421-025-01760-7	40770156	PMC13751715	2026	research-article|Journal Article	epmc_transfer
 10.3758/s13423-026-02910-x	10.3758/s13423-026-02910-x	41927827	PMC13046564	2026	Published Erratum|correction	epmc_named_types
@@ -2007,27 +2054,28 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.3758/s13428-021-01554-0	10.3758/s13428-021-01554-0	34159510	PMC8863743	2022	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_incomplete
 10.3758/s13428-023-02086-5	10.3758/s13428-023-02086-5	38129736	PMC10991075	2024	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_named | epmc_named_missing | epmc_transfer | pmc_sheet
 10.3758/s13428-026-03094-x	10.3758/s13428-026-03094-x			2026	Crossref corrective update	crossref_1
-10.3791/53652	10.3791/53652		PMC4828199	2016		pmc_sheet
+10.3791/53652	10.3791/53652	26967045	PMC4828199	2016		pmc_sheet
 10.3791/6309	10.3791/6309	30882800		2019	Video-Audio Media|Published Erratum|Journal Article | Journal Article|Video-Audio Media|Published Erratum	epmc_named | epmc_named_types | pubmed_sheet
 10.3892/ijmm.2019.4177	10.3892/ijmm.2019.4177	31059013	PMC6559297	2019	Published Erratum|correction|Journal Article	epmc_upload
 10.3892/mmr.2015.3465	10.3892/mmr.2015.3465	25760986	PMC4438946	2015	research-article|Journal Article	epmc_named_missing
 10.3892/or.2018.6495	10.3892/or.2018.6495	29901165	PMC6072284	2018	Published Erratum|correction|Journal Article	epmc_upload
 10.4047/jap.2026.18.2.92	10.4047/jap.2026.18.2.92	42087847	PMC13136547	2026	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
-10.4049/immunohorizons.2100011	10.4049/immunohorizons.2100011		PMC9190970	2021		pmc_boundary
-10.4049/jimmunol.1600802	10.4049/jimmunol.1600802		PMC5337811	2017		pmc_sheet
-10.4049/jimmunol.1602059	10.4049/jimmunol.1602059		PMC5649369	2017		pmc_boundary
-10.4049/jimmunol.1701673	10.4049/jimmunol.1701673		PMC5911930	2018		pmc_sheet
+10.4049/immunohorizons.2100011	10.4049/immunohorizons.2100011	34001652	PMC9190970	2021		pmc_boundary
+10.4049/jimmunol.1600802	10.4049/jimmunol.1600802	28193829	PMC5337811	2017		pmc_sheet
+10.4049/jimmunol.1602059	10.4049/jimmunol.1602059	28298524	PMC5649369	2017		pmc_boundary
+10.4049/jimmunol.1701673	10.4049/jimmunol.1701673	29610143	PMC5911930	2018		pmc_sheet
 10.4078/jrd.2014.21.5.278	10.4078/jrd.2014.21.5.278			2014	Crossref corrective update	crossref_3
 10.4097/kjae.2013.64.3.251	10.4097/kjae.2013.64.3.251	23560192	PMC3611076	2013	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.4097/kjae.2014.66.5.377	10.4097/kjae.2014.66.5.377	24910730	PMC4041957	2014	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.4103/0259-1162.181425	10.4103/0259-1162.181425	27746547	PMC5062242	2016	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.4103/0301-4738.138617	10.4103/0301-4738.138617	25116768	PMC4152645	2014	research-article|Journal Article|Observational Study	epmc_named | pmc_sheet
 10.4103/0301-4738.91340	10.4103/0301-4738.91340	22218241	PMC3263239	2012	Comparative Study|research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
-10.4103/0971-6203.62133	10.4103/0971-6203.62133		PMC2936187	2010		pmc_sheet
-10.4103/0971-6203.62195	10.4103/0971-6203.62195		PMC2884307	2010		pmc_sheet
-10.4103/1673-5374.324826	10.4103/1673-5374.324826		PMC8552853	2022		pmc_sheet
+10.4103/0971-6203.62133	10.4103/0971-6203.62133	20927225	PMC2936187	2010		pmc_sheet
+10.4103/0971-6203.62195	10.4103/0971-6203.62195	20589115	PMC2884307	2010		pmc_sheet
+10.4103/1673-5374.324826	10.4103/1673-5374.324826	34558507	PMC8552853	2022		pmc_sheet
 10.4103/1947-2714.139291	10.4103/1947-2714.139291	25210673	PMC4158648	2014	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.4103/2229-3485.210454	10.4103/2229-3485.210454	28828313	PMC5543769	2017	Published Erratum|correction	epmc_named | epmc_named_types | pmc_sheet
+10.4103/2230-8210.122611	10.4103/2230-8210.122611		PMC3872676	2013	review-article|Review|Journal Article	epmc_named_missing
 10.4103/2277-9175.216777	10.4103/2277-9175.216777	29142886	PMC5672645	2017	research-article|Journal Article	epmc_named_missing
 10.4103/aca.aca_153_17	10.4103/aca.aca_153_17	30648678	PMC6350442	2019	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.4103/ajts.ajts_55_23	10.4103/ajts.ajts_55_23	42344624	PMC13290169	2026	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
@@ -2050,6 +2098,7 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.4103/ojo.ojo_91_2020	10.4103/ojo.ojo_91_2020	34084030	PMC8095304	2021	research-article|Journal Article	epmc_named_missing
 10.4111/kju.2013.54.7.472	10.4111/kju.2013.54.7.472	23878691	PMC3715712	2013	research-article|Journal Article	epmc_named_missing
 10.4161/epi.22846	10.4161/epi.22846	23154537	PMC3528690	2012	brief-report|Research Support, Non-U.S. Gov't|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
+10.4269/ajtmh.2012.861err	10.4269/ajtmh.2012.861err		PMC3247129	2012	correction|Corrected and Republished Article	epmc_upload
 10.4314/mmj.v32i2.2	10.4314/mmj.v32i2.2	35140841	PMC8788590	2020	research-article|Journal Article	epmc_transfer
 10.4314/rjmhs.v8i1.7	10.4314/rjmhs.v8i1.7	40575273	PMC12188261	2025	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.4317/jced.56579	10.4317/jced.56579	32071697	PMC7018484	2020	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
@@ -2060,9 +2109,9 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.5114/jcb.2012.29367	10.5114/jcb.2012.29367	23349652	PMC3552632	2012	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.5114/pg.2023.133223	10.5114/pg.2023.133223	38572465	PMC10985738	2023	research-article|Journal Article | Journal Article	epmc_named | pmc_sheet | pubmed_sheet
 10.5194/amt-14-4617-2021	10.5194/amt-14-4617-2021	34504625	PMC8422884	2021	research-article|Journal Article	epmc_incomplete
-10.5195/jmla.2021.1223	10.5195/jmla.2021.1223		PMC8608217	2021		pmc_sheet
+10.5195/jmla.2021.1223	10.5195/jmla.2021.1223	34858085	PMC8608217	2021		pmc_sheet
 10.52082/jssm.2022.639	10.52082/jssm.2022.639	36523901	PMC9741715	2022	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_named_missing
-10.52965/001c.124486	10.52965/001c.124486		PMC11731635	2024		pmc_sheet
+10.52965/001c.124486	10.52965/001c.124486	39811483	PMC11731635	2024		pmc_sheet
 10.52965/001c.157904	10.52965/001c.157904	41959606	PMC13061111	2026	Published Erratum|correction	epmc_named | epmc_named_missing | epmc_named_types | pmc_sheet
 10.5312/wjo.v14.i6.411	10.5312/wjo.v14.i6.411	37377990	PMC10292064	2023	research-article|Journal Article	epmc_named | pmc_sheet
 10.5395/rde.2012.37.1.66	10.5395/rde.2012.37.1.66			2012	Crossref corrective update	crossref_1 | crossref_3
@@ -2073,8 +2122,8 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.5858/2004-128-890-cocctr	10.5858/2004-128-890-cocctr	15270613		2004	Journal Article	pubmed_sheet
 10.5999/aps.2016.43.2.172	10.5999/aps.2016.43.2.172	27019810	PMC4807172	2016	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.6026/973206300200532	10.6026/973206300200532	39132245	PMC11309104	2024	research-article|Journal Article	epmc_named | pmc_sheet
-10.6026/973206300210220	10.6026/973206300210220		PMC12044167	2025	research-article|Journal Article	epmc_named | pmc_sheet
-10.6028/jres.111.034	10.6028/jres.111.034		PMC4655998	2006		pmc_sheet
+10.6026/973206300210220	10.6026/973206300210220	40322706	PMC12044167	2025	research-article|Journal Article	epmc_named | pmc_sheet
+10.6028/jres.111.034	10.6028/jres.111.034	27274946	PMC4655998	2006		pmc_sheet
 10.6061/clinics/2017(02)02	10.6061/clinics/2017(02)02	28273239	PMC5304363	2017	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.6061/clinics/2021/e2332	10.6061/clinics/2021/e2332	33567046	PMC7847257	2021	Research Support, Non-U.S. Gov't|research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.6061/clinics/2021/e2890	10.6061/clinics/2021/e2890	34287481	PMC8266170	2021	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
@@ -2091,7 +2140,7 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.7554/elife.109758	10.7554/elife.109758	41171307	PMC12578437	2025	Published Erratum|correction	epmc_incomplete
 10.7554/elife.112748	10.7554/elife.112748	42519885	PMC13412317	2026	Published Erratum|correction	epmc_transfer
 10.7554/elife.22495	10.7554/elife.22495	27759561	PMC5070946	2016	Published Erratum|correction|Journal Article	epmc_named_types
-10.7554/elife.28751	10.7554/elife.28751		PMC5644949	2017		pmc_sheet
+10.7554/elife.28751	10.7554/elife.28751	28980941	PMC5644949	2017		pmc_sheet
 10.7554/elife.35006	10.7554/elife.35006	29974858	PMC6033535	2018	Published Erratum|correction|Journal Article	epmc_transfer
 10.7554/elife.37048	10.7554/elife.37048	29642996	PMC5898414	2018	Retraction of Publication|Journal Article|Retraction Notice	epmc_named | epmc_named_types | pmc_sheet
 10.7554/elife.51742	10.7554/elife.51742	31509516	PMC6739878	2019	Published Erratum|correction	epmc_named | epmc_named_types | pmc_sheet
@@ -2119,7 +2168,7 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.7759/cureus.101912	10.7759/cureus.101912	41728422	PMC12919691	2026	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.7759/cureus.108139	10.7759/cureus.108139	42231989	PMC13225083	2026	research-article|Journal Article	epmc_named | pmc_sheet
 10.7759/cureus.11542	10.7759/cureus.11542	33365211	PMC7748576	2020	research-article|Journal Article	epmc_named | pmc_sheet
-10.7759/cureus.118791	10.7759/cureus.118791		PMC13816201	2026	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
+10.7759/cureus.118791	10.7759/cureus.118791	43107452	PMC13816201	2026	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.7759/cureus.23923	10.7759/cureus.23923	35530916	PMC9078289	2022	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 10.7759/cureus.28387	10.7759/cureus.28387	36176855	PMC9510889	2022	Journal Article|Case Reports|case-report	epmc_named_missing
 10.7759/cureus.30058	10.7759/cureus.30058	36381902	PMC9638964	2022	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
@@ -2131,29 +2180,31 @@ record	doi	pmid	pmcid	year	pubtype	queries
 10.7759/cureus.c314	10.7759/cureus.c314	41000139	PMC12459746	2025	Published Erratum|correction	epmc_named_missing | epmc_named_types
 10.7759/cureus.r154	10.7759/cureus.r154	39703827	PMC11658167	2024	Retraction of Publication|Retraction Notice	epmc_named_types
 10.7860/jcdr/2015/14140.6841	10.7860/jcdr/2015/14140.6841	26676099	PMC4668528	2015	research-article|Journal Article	epmc_named | pmc_sheet
-10.9740/mhc.2024.02.033	10.9740/mhc.2024.02.033		PMC10836561	2024		pmc_sheet
-10.9778/cmajo.20180167	10.9778/cmajo.20180167		PMC6380901	2019		pmc_sheet
-10.9778/cmajo.20190022	10.9778/cmajo.20190022		PMC6814435	2019		pmc_sheet
-10.9778/cmajo.20190181	10.9778/cmajo.20190181		PMC7641165	2020		pmc_sheet
+10.9740/mhc.2024.02.033	10.9740/mhc.2024.02.033	38312443	PMC10836561	2024		pmc_sheet
+10.9778/cmajo.20180167	10.9778/cmajo.20180167	30782771	PMC6380901	2019		pmc_sheet
+10.9778/cmajo.20190022	10.9778/cmajo.20190022	31653647	PMC6814435	2019		pmc_sheet
+10.9778/cmajo.20190181	10.9778/cmajo.20190181	32873581	PMC7641165	2020		pmc_sheet
+10207160		10207160	PMC310734	1999		pmc_sheet
 10703146		10703146	PMC1298282	1999	Clinical Trial, Phase III|Clinical Trial, Phase II|Comparative Study|Clinical Trial|Research Support, Non-U.S. Gov't|research-article|Multicenter Study|Randomized Controlled Trial|Journal Article	epmc_named_missing
 10829204		10829204		2000	Journal Article|Case Reports | Case Reports|Journal Article	epmc_named | pubmed_sheet
 10945919		10945919		1998	Journal Article	epmc_named | pubmed_sheet
 12545688		12545688	PMC1358957	2002	Clinical Trial|research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 19259499		19259499	PMC2586501	2007	Published Erratum|correction|Journal Article	epmc_rowmissing
+21045968		21045968	PMC2958267	2010		pmc_sheet
 21509104		21509104	PMC2953350	2009	research-article|Journal Article	epmc_named | pmc_sheet
+22324021		22324021	PMC3274565	2001		pmc_sheet
 24167323		24167323	PMC3797831	2013	Research Support, Non-U.S. Gov't|research-article|Journal Article|Research Support, N.I.H., Extramural|Observational Study	epmc_named | epmc_named_missing | pmc_sheet
+25954460		25954460	PMC4419956	2014		pmc_sheet
 30378595		30378595	PMC5773023	2018	Published Erratum|correction|Journal Article	epmc_named | epmc_named_types | pmc_sheet
 31469637		31469637	PMC6983921	2019	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 32577109		32577109	PMC7047298	2019	research-article|Journal Article	epmc_named | epmc_named_missing | pmc_sheet
 38727132		38727132	PMC11128949	2024	Retraction of Publication|Journal Article|Retraction Notice	epmc_named | epmc_named_types | pmc_sheet
 42067216		42067216	PMC13170410	2026	Published Erratum|correction|Journal Article	epmc_transfer
+8705906		8705906	PMC1487994	1996		pmc_sheet
+8873639		8873639	PMC1335371	1996		pmc_sheet
+9336528		9336528	PMC3950115	1997		pmc_sheet
+9672010		9672010	PMC8338658	1998		pmc_boundary
 PMC1287946			PMC1287946	2000	correction|Corrected and Republished Article	epmc_rowmissing | pmc_boundary
-PMC13296702			PMC13296702	2026	research-article|Journal Article	epmc_incomplete
-PMC1335371			PMC1335371	1996		pmc_sheet
-PMC13662204			PMC13662204	2026	correction|Corrected and Republished Article	epmc_named_missing
-PMC13671696			PMC13671696	2026	research-article|Journal Article	epmc_upload
-PMC13796036			PMC13796036	2026	correction|Corrected and Republished Article	epmc_named_missing
-PMC1487994			PMC1487994	1996		pmc_sheet
 PMC1679515			PMC1679515	1993	correction|Corrected and Republished Article	epmc_incomplete
 PMC1713208			PMC1713208	2006	correction|Corrected and Republished Article	epmc_transfer
 PMC1717553			PMC1717553	1998	correction|Corrected and Republished Article	epmc_named | pmc_sheet
@@ -2164,61 +2215,9 @@ PMC1736024			PMC1736024	2005	correction|Corrected and Republished Article	epmc_n
 PMC1736967			PMC1736967	2000	correction|Corrected and Republished Article	epmc_named_missing
 PMC1737634			PMC1737634	2001	correction|Corrected and Republished Article	epmc_named_missing
 PMC1867972			PMC1867972	2007	correction|Corrected and Republished Article	epmc_boundary
-PMC1994714			PMC1994714	2007	correction|Corrected and Republished Article	epmc_incomplete | epmc_transfer
-PMC2556497			PMC2556497	2008	correction|Corrected and Republished Article	epmc_transfer
 PMC2620553			PMC2620553	2002	correction|Corrected and Republished Article	epmc_named | pmc_sheet
-PMC2641020			PMC2641020	2009	correction|Corrected and Republished Article	epmc_incomplete
 PMC2654826			PMC2654826	2009		pmc_sheet
-PMC2763894			PMC2763894	2009	correction|Corrected and Republished Article	epmc_transfer
-PMC2890702			PMC2890702	2010	correction|Corrected and Republished Article	epmc_transfer
-PMC2927221			PMC2927221	2010	correction|Corrected and Republished Article	epmc_transfer
-PMC2958267			PMC2958267	2010		pmc_sheet
-PMC310734			PMC310734	1999		pmc_sheet
-PMC3247129			PMC3247129	2012	correction|Corrected and Republished Article	epmc_upload
-PMC3274565			PMC3274565	2001		pmc_sheet
-PMC3329064			PMC3329064	2004	correction|Corrected and Republished Article	epmc_boundary
-PMC3567835			PMC3567835	2013	correction|Corrected and Republished Article	epmc_transfer
-PMC3575011			PMC3575011	2013	correction|Corrected and Republished Article	epmc_incomplete
-PMC3813777			PMC3813777	2013	correction|Corrected and Republished Article	epmc_transfer
-PMC3815353			PMC3815353	2013	correction|Corrected and Republished Article	epmc_transfer
-PMC3826720			PMC3826720	2013	correction|Corrected and Republished Article	epmc_transfer
-PMC3865333			PMC3865333	2013	correction|Corrected and Republished Article	epmc_transfer
-PMC3868671			PMC3868671	2013	correction|Corrected and Republished Article	epmc_transfer
-PMC3872676			PMC3872676	2013	review-article|Review|Journal Article	epmc_named_missing
-PMC3875691			PMC3875691	2013	correction|Corrected and Republished Article	epmc_transfer
-PMC3875714			PMC3875714	2013	correction|Corrected and Republished Article	epmc_transfer
-PMC3894305			PMC3894305	2014	correction|Corrected and Republished Article	epmc_transfer
-PMC3906386			PMC3906386	2014	correction|Corrected and Republished Article	epmc_transfer
-PMC3907584			PMC3907584	2014	correction|Corrected and Republished Article	epmc_transfer
-PMC3936013			PMC3936013	2014	correction|Corrected and Republished Article	epmc_transfer
-PMC3948945			PMC3948945	2014	correction|Corrected and Republished Article	epmc_transfer
-PMC3950115			PMC3950115	1997		pmc_sheet
 PMC395971			PMC395971	2004	correction|Corrected and Republished Article	epmc_incomplete
-PMC3972092			PMC3972092	2014	correction|Corrected and Republished Article	epmc_transfer
-PMC3984072			PMC3984072	2014	correction|Corrected and Republished Article	epmc_transfer
-PMC3989325			PMC3989325	2014	correction|Corrected and Republished Article	epmc_transfer
-PMC3991720			PMC3991720	2014	correction|Corrected and Republished Article	epmc_transfer
-PMC4010522			PMC4010522	2014	correction|Corrected and Republished Article	epmc_transfer
-PMC4016360			PMC4016360	2014	correction|Corrected and Republished Article	epmc_transfer
-PMC4041866			PMC4041866	2014	correction|Corrected and Republished Article	epmc_transfer
-PMC4069167			PMC4069167	2014	correction|Corrected and Republished Article	epmc_transfer
-PMC4069171			PMC4069171	2014	correction|Corrected and Republished Article	epmc_transfer
-PMC4069187			PMC4069187	2014	correction|Corrected and Republished Article	epmc_transfer
-PMC4072792			PMC4072792	2014	correction|Corrected and Republished Article	epmc_transfer
-PMC4085019			PMC4085019	2014	correction|Corrected and Republished Article	epmc_transfer
-PMC4087035			PMC4087035	2014	correction|Corrected and Republished Article	epmc_transfer
-PMC4092143			PMC4092143	2014	correction|Corrected and Republished Article	epmc_transfer
-PMC4128807			PMC4128807	2014	correction|Corrected and Republished Article	epmc_transfer
-PMC4131850			PMC4131850	2014	correction|Corrected and Republished Article	epmc_transfer
-PMC4136916			PMC4136916	2014	correction|Corrected and Republished Article	epmc_transfer
-PMC4203484			PMC4203484	2014	correction|Corrected and Republished Article	epmc_transfer
-PMC4206509			PMC4206509	2014	correction|Corrected and Republished Article	epmc_transfer
-PMC4239039			PMC4239039	2014	correction|Corrected and Republished Article	epmc_transfer
-PMC4266658			PMC4266658	2014	correction|Corrected and Republished Article	epmc_transfer
-PMC4269446			PMC4269446	2014	correction|Corrected and Republished Article	epmc_transfer
-PMC4270803			PMC4270803	2014	correction|Corrected and Republished Article	epmc_transfer
-PMC4419956			PMC4419956	2014		pmc_sheet
 PMC4429736			PMC4429736	2014	correction|Corrected and Republished Article	epmc_transfer
 PMC55936			PMC55936	2001	correction|Corrected and Republished Article	epmc_named | epmc_named_missing | pmc_sheet
-PMC8338658			PMC8338658	1998		pmc_boundary
 title:tadamadynamicwholestandapproximationforthetassgrowthmodelerratum2005novdecv81no6p815				2005	Journal Article	epmc_named

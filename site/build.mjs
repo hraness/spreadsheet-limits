@@ -49,7 +49,7 @@ const descriptions = {
   "index.html":
     "A million-article audit of Excel row and column limits, three documented corrections, 89 file-screen positives and the published results that use missing records.",
   "paper.html":
-    "A working paper on spreadsheet truncation in biomedical research: 89 file-screen positives, a changed ovarian-cancer heatmap, 14 broader analyses and reproducible comparisons with corrected files.",
+    "A working paper on spreadsheet truncation in biomedical research: 89 file-screen positives, a changed ovarian-cancer heatmap, 15 broader analyses and reproducible comparisons with corrected files.",
   "cases.html":
     "Search 244 PubMed Central articles by title, author, DOI or file. Inspect the verified boundaries, alternatives and role of each supplementary table.",
   "most-cited.html":
@@ -57,7 +57,7 @@ const descriptions = {
   "citation-trace.html":
     "Which later studies used the data? Follow the SPARK-X, plasmaCHORD and dental-plaque results to archived inputs and reproduced numerical outputs.",
 };
-descriptions["corrections.html"] = "Three published corrections to shortened research tables, with versioned comparisons and the search of 2,223 records.";
+descriptions["corrections.html"] = "Three published corrections to shortened research tables, with versioned comparisons and the search of 2,222 records.";
 descriptions["result-impact.html"] = "Trace all 89 studies to their data and inspect matched calculations for cattle, cotton, midges, pears and other studies.";
 const nav = [
   ["index.html", "Overview"],
@@ -301,7 +301,7 @@ emit(
   frame(
     "index.html",
     title,
-    `<section class="hero"><div><p class="meta">Working paper v0.3.0 · 2 December 2026</p><h1>When published data stop at a spreadsheet limit</h1><p class="lead">In one million PubMed Central articles, ${summary.first} met the file criteria for probable loss at a worksheet limit. Restoring missing genes changed 56 of 500 profiles in an ovarian-cancer heatmap. In 14 other studies, a published result contained evidence that the shared table could no longer supply.</p><div class="actions">${paperButton}<a href="cases.html">Explore the case inventory</a></div></div>
+    `<section class="hero"><div><p class="meta">Working paper v0.3.0 · 2 December 2026</p><h1>When published data stop at a spreadsheet limit</h1><p class="lead">In one million PubMed Central articles, ${summary.first} met the file criteria for probable loss at a worksheet limit. Restoring missing genes changed 56 of 500 profiles in an ovarian-cancer heatmap. In 15 other studies, a published result contained evidence that the shared table could no longer supply.</p><div class="actions">${paperButton}<a href="cases.html">Explore the case inventory</a></div></div>
 <figure class="finding"><figcaption>Where tables end</figcaption><p>Number of tables by last populated row</p><div class="bars" aria-hidden="true">${bars}</div><div class="axis" aria-hidden="true"><span>65,532</span><strong>65,536</strong><span>65,540</span></div><p>${summary.boundary_tables} tables end at the old Excel row limit. The 200 surrounding lengths average ${(summary.nearby_tables / 200).toFixed(2)} tables each. <a href="paper.html#results">See Figure 1</a></p></figure></section>
 <section class="stats" aria-label="Study population"><div class="stat"><strong>51,669</strong><span>articles with measurable tables</span></div><div class="stat"><strong>244</strong><span>articles reviewed at a boundary</span></div><div class="stat"><strong>${summary.both}</strong><span>verified-boundary cases both readers flagged</span></div></section>
 <section class="home-section"><h2>Did the shorter file reach the analysis?</h2><div><p>A study of childhood insulin resistance shared 1,048,575 results. Its authors adjusted for 7,284,429 tests. Their public code and the probabilities stored in the shorter file let us reproduce the paper’s count of 120 sites.</p><p><a href="exhibits.html">Read the calculation and the other case replays</a></p></div></section>

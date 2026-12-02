@@ -6,6 +6,7 @@ record	decision	evidence
 10.1038/s41467-019-13379-9	Partial document	Only the first page of a supplementary document was issued.
 10.1038/s41467-022-30160-7	Partial document	The initial supplementary document contained ten pages.
 10.1038/s41467-022-30446-w	Documented worksheet boundary	The notice identifies 65,536 rows in the original and 122,339 in the replacement. The journal replacement has 122,339 occupied rows.
+10.1038/s41467-026-78566-x	Numeric precision and copying	The notice describes lost significant digits and a duplicated column during figure preparation.
 10.1038/s41467-026-79623-1	Source data preparation	The notice identifies missing observations and erroneous entries during preparation of figure data.
 10.1038/s41598-023-38170-1	Statistical model	The phrase describes an association hypothesis.
 10.1038/s41598-023-44856-3	Table layout	Rows were clipped at the table’s right margin in a published supplement.
@@ -17,12 +18,11 @@ record	decision	evidence
 10.1182/blood.2024025371	Numeric conversion	Values changed during conversion to Excel format.
 10.1289/ehp14191	Search coverage	The table records the literature searches that were performed.
 10.1371/journal.pcbi.1009687	Truncated file, mechanism unresolved	The corrected accession list and the archived initial TSV are measured separately. The notice gives no worksheet row or column limit.
+10.1371/journal.pgen.0030169	Measured worksheet boundary in a corrected file	The notice names Dataset S1. All 16,384 prefix rows and 23 suffix rows are identical. The replacement inserts 4,761 unique records at the boundary.
 10.1371/journal.pone.0156824	Measurement threshold	The source describes a fluorescence threshold and a reanalysis.
 10.1371/journal.pone.0256051	Data added later	The notice describes omitted data and additional files.
 10.1371/journal.pone.0272170	Statistical truncation	The notice discusses a truncated dataset and regression in a statistical comparison.
 10.1371/journal.pone.0341378	Variable definitions	The notice concerns mapping between data columns and reported variables.
 10.3389/fpsyg.2021.655774	Statistical procedure	Excel was used to pool parameter estimates.
 10.7554/elife.91539	Wrong worksheet	Data were copied from a different tab with matching column labels.
-PMC13662204	Numeric precision and copying	The notice describes lost significant digits and a duplicated column during figure preparation.
 PMC1867972	Combinatorial count	65,536 counts possible genotype combinations.
-PMC1994714	Measured worksheet boundary in a corrected file	The notice names Dataset S1. All 16,384 prefix rows and 23 suffix rows are identical. The replacement inserts 4,761 unique records at the boundary.

@@ -53,6 +53,49 @@ def paragraphs(doc):
     return " ".join("".join(p.itertext()) for p in doc.findall(".//body//p"))
 
 
+def descriptors(cache):
+    ranked = xlrd.open_workbook(
+        cache / "41598_2017_6625_MOESM4_ESM.xls"
+    ).sheet_by_index(0)
+    companion = xlrd.open_workbook(cache / "41598_2017_6625_MOESM5_ESM.xls")
+    repeated = companion.sheet_by_index(1)
+    if ranked.nrows != repeated.nrows or any(
+        ranked.row_values(i) != repeated.row_values(i) for i in range(1, ranked.nrows)
+    ):
+        raise ValueError("The two descriptor rankings differ")
+    scores = ranked.col_values(1)[1:]
+    if any(a < b for a, b in zip(scores, scores[1:])):
+        raise ValueError("Descriptor scores are not in decreasing order")
+    bins = companion.sheet_by_index(0)
+    counts = [int(value) for value in bins.col_values(1)[1:]]
+    tested = {
+        str(limit): sum(value >= limit for value in scores)
+        for limit in (0.50, 0.45, 0.40)
+    }
+    doc = ET.parse(cache / "PMC5524700.xml")
+    text = " ".join(paragraphs(doc).replace(",", "").split())
+    section = text.split("Three sets of IEDs were chosen", 1)[1]
+    reported = {
+        limit: int(n)
+        for n, limit in re.findall(
+            r"(\d+) IEDs (?:that showed|with) r value ≥ (0\.\d+)",
+            section.split("(", 1)[0],
+        )
+    }
+    if f"The remaining {sum(counts)} IEDs" not in text or reported != tested:
+        raise ValueError("The published count or its association with a cutoff differs")
+    return dict(
+        retained=len(scores),
+        lowest_score=min(scores),
+        reported_score_bands=counts,
+        all_descriptors=sum(counts),
+        retained_by_inclusive_threshold=tested,
+        retained_strictly_above_0_45=sum(v > 0.45 for v in scores),
+        retained_below_0_3=sum(v < 0.3 for v in scores),
+        reported_below_0_3=sum(counts[-3:]),
+    )
+
+
 def printed_match(value, printed):
     number = Decimal(printed)
     half_unit = Decimal(1).scaleb(number.as_tuple().exponent) / 2
@@ -374,6 +417,7 @@ def main():
             ("PMC4583400", midges),
             ("PMC4619461", isomers),
             ("PMC4979022", cattle),
+            ("PMC5524700", descriptors),
             ("PMC7769233", cotton),
             ("PMC10630373", sparrows),
             ("PMC3562153", pears),

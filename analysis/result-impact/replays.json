@@ -211,5 +211,28 @@
       "T7_DMSO",
       "T7_STM2457"
     ]
+  },
+  "PMC5524700": {
+    "retained": 65535,
+    "lowest_score": 0.33,
+    "reported_score_bands": [
+      19,
+      346,
+      1510,
+      17889,
+      68467,
+      16040,
+      11131,
+      24103
+    ],
+    "all_descriptors": 139505,
+    "retained_by_inclusive_threshold": {
+      "0.5": 1875,
+      "0.45": 6198,
+      "0.4": 19764
+    },
+    "retained_strictly_above_0_45": 4890,
+    "retained_below_0_3": 0,
+    "reported_below_0_3": 51274
   }
 }
