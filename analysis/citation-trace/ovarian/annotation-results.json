@@ -1,0 +1,2167 @@
+{
+  "annotation_controls": {
+    "3.11.4": {
+      "bp_genes": 18670,
+      "GO_source_date": "2020-05-02",
+      "comparison": {
+        "TCGA_S3": {
+          "terms": 29,
+          "matching_term_sizes": 29,
+          "matching_full_ratios": 29
+        },
+        "TCGA_S4": {
+          "terms": 140,
+          "matching_term_sizes": 140,
+          "matching_full_ratios": 140
+        },
+        "cell_line_S7": {
+          "terms": 84,
+          "matching_term_sizes": 4,
+          "matching_full_ratios": 0
+        },
+        "cell_line_S8": {
+          "terms": 32,
+          "matching_term_sizes": 5,
+          "matching_full_ratios": 0
+        }
+      }
+    },
+    "3.13.0": {
+      "bp_genes": 18862,
+      "GO_source_date": "2021-02-01",
+      "comparison": {
+        "TCGA_S3": {
+          "terms": 29,
+          "matching_term_sizes": 7,
+          "matching_full_ratios": 0
+        },
+        "TCGA_S4": {
+          "terms": 140,
+          "matching_term_sizes": 18,
+          "matching_full_ratios": 0
+        },
+        "cell_line_S7": {
+          "terms": 84,
+          "matching_term_sizes": 6,
+          "matching_full_ratios": 0
+        },
+        "cell_line_S8": {
+          "terms": 32,
+          "matching_term_sizes": 1,
+          "matching_full_ratios": 0
+        }
+      }
+    },
+    "3.14.0": {
+      "bp_genes": 18723,
+      "GO_source_date": "2021-09-01",
+      "comparison": {
+        "TCGA_S3": {
+          "terms": 29,
+          "matching_term_sizes": 4,
+          "matching_full_ratios": 0
+        },
+        "TCGA_S4": {
+          "terms": 140,
+          "matching_term_sizes": 16,
+          "matching_full_ratios": 0
+        },
+        "cell_line_S7": {
+          "terms": 84,
+          "matching_term_sizes": 84,
+          "matching_full_ratios": 84
+        },
+        "cell_line_S8": {
+          "terms": 32,
+          "matching_term_sizes": 32,
+          "matching_full_ratios": 32
+        }
+      }
+    },
+    "3.15.0": {
+      "bp_genes": 18800,
+      "GO_source_date": "2022-03-10",
+      "comparison": {
+        "TCGA_S3": {
+          "terms": 29,
+          "matching_term_sizes": 3,
+          "matching_full_ratios": 0
+        },
+        "TCGA_S4": {
+          "terms": 140,
+          "matching_term_sizes": 6,
+          "matching_full_ratios": 0
+        },
+        "cell_line_S7": {
+          "terms": 84,
+          "matching_term_sizes": 5,
+          "matching_full_ratios": 0
+        },
+        "cell_line_S8": {
+          "terms": 32,
+          "matching_term_sizes": 6,
+          "matching_full_ratios": 0
+        }
+      }
+    }
+  },
+  "matching_cell_line_annotation": "3.14.0",
+  "low_cluster_S7": {
+    "distinct_reported_hit_genes": 120,
+    "mapping_controls": {
+      "ensembl": {
+        "bp_annotated": 200,
+        "published_hits_missing": 29,
+        "present_genes_inconsistent_with_output_hits": 28,
+        "exact_term_hit_lists": 6
+      },
+      "stable_entrez_by_expression": {
+        "bp_annotated": 200,
+        "published_hits_missing": 29,
+        "present_genes_inconsistent_with_output_hits": 28,
+        "exact_term_hit_lists": 6
+      },
+      "literal_symbol": {
+        "bp_annotated": 182,
+        "published_hits_missing": 35,
+        "present_genes_inconsistent_with_output_hits": 24,
+        "exact_term_hit_lists": 5
+      },
+      "first_token_symbol": {
+        "bp_annotated": 196,
+        "published_hits_missing": 29,
+        "present_genes_inconsistent_with_output_hits": 25,
+        "exact_term_hit_lists": 6
+      },
+      "symbol_or_alias": {
+        "bp_annotated": 215,
+        "published_hits_missing": 29,
+        "present_genes_inconsistent_with_output_hits": 33,
+        "exact_term_hit_lists": 5
+      }
+    },
+    "unexplained_hits_after_all_mappings": 29,
+    "unexplained_hits_found_in_deposit": 29,
+    "unexplained_hits_deposit_variance_rank_range": [
+      512,
+      642
+    ]
+  },
+  "high_cluster_S8": {
+    "distinct_reported_hit_genes": 116,
+    "mapping_controls": {
+      "ensembl": {
+        "bp_annotated": 266,
+        "published_hits_missing": 0,
+        "present_genes_inconsistent_with_output_hits": 5,
+        "exact_term_hit_lists": 19
+      },
+      "stable_entrez_by_expression": {
+        "bp_annotated": 266,
+        "published_hits_missing": 0,
+        "present_genes_inconsistent_with_output_hits": 5,
+        "exact_term_hit_lists": 19
+      },
+      "literal_symbol": {
+        "bp_annotated": 240,
+        "published_hits_missing": 6,
+        "present_genes_inconsistent_with_output_hits": 0,
+        "exact_term_hit_lists": 14
+      },
+      "first_token_symbol": {
+        "bp_annotated": 258,
+        "published_hits_missing": 0,
+        "present_genes_inconsistent_with_output_hits": 0,
+        "exact_term_hit_lists": 32
+      },
+      "symbol_or_alias": {
+        "bp_annotated": 281,
+        "published_hits_missing": 0,
+        "present_genes_inconsistent_with_output_hits": 10,
+        "exact_term_hit_lists": 16
+      }
+    },
+    "unexplained_hits_after_all_mappings": 0,
+    "unexplained_hits_found_in_deposit": 0,
+    "unexplained_hits_deposit_variance_rank_range": []
+  },
+  "conditional_S8_enrichment": {
+    "mapping": "Use the first whitespace-delimited S6 gene symbol, without alias expansion.",
+    "annotated_high_cluster_before_omission": 258,
+    "published_query_denominator": 257,
+    "one_gene_deletions_preserving_all_published_hits": 142,
+    "one_gene_deletions_reproducing_all_raw_and_BH_values": 65,
+    "relative_tolerance": 1e-07,
+    "short_input_tested_term_counts": [
+      3269
+    ],
+    "maximum_relative_raw_p_error_for_compatible_models": 4.884981308350689e-15,
+    "maximum_relative_BH_error_for_compatible_models": 3.774758283725532e-15,
+    "assumption": "Carry the same unidentified omission to the expanded selection when present. Hold cluster centroids' initialization and symbol policy fixed. Full selections are counterfactual.",
+    "scope": "BH is computed before semantic simplification, over default-size BP terms with a query hit. Storey q-values and the simplify/display stage are outside this replay.",
+    "minimum_nonzero_cell_lines": {
+      "0": {
+        "cluster_A_annotated_size_range": [
+          257,
+          258
+        ],
+        "tested_term_count_range": [
+          3231,
+          3233
+        ],
+        "terms_exceeding_0_01_in_every_compatible_model": 3,
+        "displayed_terms_exceeding_0_01_in_any_compatible_model": 0,
+        "terms": [
+          {
+            "go": "GO:0008544",
+            "term": "epidermis development",
+            "published_hits": 24,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 7.03116104791019e-08,
+            "full_hits_range": [
+              25,
+              25
+            ],
+            "full_raw_p_range": [
+              3.2835438843954714e-12,
+              3.579629477736039e-12
+            ],
+            "full_bh_range": [
+              1.0609130290481768e-08,
+              1.1572942101520615e-08
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0043588",
+            "term": "skin development",
+            "published_hits": 21,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 1.65792966470268e-07,
+            "full_hits_range": [
+              21,
+              21
+            ],
+            "full_raw_p_range": [
+              1.014334453779555e-10,
+              1.0905044998066126e-10
+            ],
+            "full_bh_range": [
+              1.6386573100808712e-07,
+              1.7628005239373892e-07
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0016338",
+            "term": "calcium-independent cell-cell adhesion via plasma membrane cell-adhesion molecules",
+            "published_hits": 7,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 1.87384046549118e-05,
+            "full_hits_range": [
+              8,
+              8
+            ],
+            "full_raw_p_range": [
+              4.6382724056143116e-10,
+              4.783253482581978e-10
+            ],
+            "full_bh_range": [
+              4.995419380846614e-07,
+              5.154752836395845e-07
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0031069",
+            "term": "hair follicle morphogenesis",
+            "published_hits": 7,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 6.40246444159659e-05,
+            "full_hits_range": [
+              7,
+              7
+            ],
+            "full_raw_p_range": [
+              1.0204301062347323e-07,
+              1.0478011920617999e-07
+            ],
+            "full_bh_range": [
+              4.6001004284564784e-05,
+              4.815100222883208e-05
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0052547",
+            "term": "regulation of peptidase activity",
+            "published_hits": 23,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 6.40246444159659e-05,
+            "full_hits_range": [
+              22,
+              22
+            ],
+            "full_raw_p_range": [
+              4.38254327315083e-07,
+              4.6836241411812067e-07
+            ],
+            "full_bh_range": [
+              0.00012262975895468802,
+              0.00012788355461923836
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0045216",
+            "term": "cell-cell junction organization",
+            "published_hits": 15,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 6.40246444159659e-05,
+            "full_hits_range": [
+              16,
+              16
+            ],
+            "full_raw_p_range": [
+              1.777492683229665e-08,
+              1.8774137433728545e-08
+            ],
+            "full_bh_range": [
+              1.1486157719030095e-05,
+              1.2139357264648878e-05
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0048730",
+            "term": "epidermis morphogenesis",
+            "published_hits": 7,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 0.000124463260780753,
+            "full_hits_range": [
+              7,
+              7
+            ],
+            "full_raw_p_range": [
+              2.665166183742038e-07,
+              2.736140607174808e-07
+            ],
+            "full_bh_range": [
+              8.611151939670524e-05,
+              8.845942582996153e-05
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0034329",
+            "term": "cell junction assembly",
+            "published_hits": 21,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 0.000154988441157509,
+            "full_hits_range": [
+              22,
+              22
+            ],
+            "full_raw_p_range": [
+              8.85394669431627e-08,
+              9.482185091986101e-08
+            ],
+            "full_bh_range": [
+              4.6001004284564784e-05,
+              4.815100222883208e-05
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0030216",
+            "term": "keratinocyte differentiation",
+            "published_hits": 12,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 0.000179215133474238,
+            "full_hits_range": [
+              12,
+              12
+            ],
+            "full_raw_p_range": [
+              4.934035488737061e-07,
+              5.142240055830804e-07
+            ],
+            "full_bh_range": [
+              0.00012262975895468802,
+              0.00012788355461923836
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0050673",
+            "term": "epithelial cell proliferation",
+            "published_hits": 21,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 0.000228104029990137,
+            "full_hits_range": [
+              20,
+              20
+            ],
+            "full_raw_p_range": [
+              2.8227868679896413e-06,
+              2.995217224549847e-06
+            ],
+            "full_bh_range": [
+              0.0004560212185237266,
+              0.00048417686434848277
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0060669",
+            "term": "embryonic placenta morphogenesis",
+            "published_hits": 6,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 0.000290114582822423,
+            "full_hits_range": [
+              6,
+              6
+            ],
+            "full_raw_p_range": [
+              1.1537135444146483e-06,
+              1.1800936932830645e-06
+            ],
+            "full_bh_range": [
+              0.0002426130712459291,
+              0.000250700613227413
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0060562",
+            "term": "epithelial tube morphogenesis",
+            "published_hits": 17,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 0.000600717820531003,
+            "full_hits_range": [
+              17,
+              17
+            ],
+            "full_raw_p_range": [
+              2.756429277444197e-06,
+              2.9050902681780753e-06
+            ],
+            "full_bh_range": [
+              0.0004560212185237266,
+              0.00048417686434848277
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0010466",
+            "term": "negative regulation of peptidase activity",
+            "published_hits": 15,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 0.000737491322804692,
+            "full_hits_range": [
+              14,
+              14
+            ],
+            "full_raw_p_range": [
+              1.66762396818011e-05,
+              1.741589466996187e-05
+            ],
+            "full_bh_range": [
+              0.001747645240732176,
+              0.001816309273160862
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0061138",
+            "term": "morphogenesis of a branching epithelium",
+            "published_hits": 12,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 0.00124492974594761,
+            "full_hits_range": [
+              12,
+              12
+            ],
+            "full_raw_p_range": [
+              8.378236283526292e-06,
+              8.71340499877162e-06
+            ],
+            "full_bh_range": [
+              0.001127920059669727,
+              0.0011737682650428602
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0001667",
+            "term": "ameboidal-type cell migration",
+            "published_hits": 20,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 0.00132751855645487,
+            "full_hits_range": [
+              20,
+              20
+            ],
+            "full_raw_p_range": [
+              9.746235960512939e-06,
+              1.0321652429605558e-05
+            ],
+            "full_bh_range": [
+              0.0012596035355366922,
+              0.0012919034801829473
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0060571",
+            "term": "morphogenesis of an epithelial fold",
+            "published_hits": 5,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00169685521898261,
+            "full_hits_range": [
+              5,
+              5
+            ],
+            "full_raw_p_range": [
+              1.6091315934065722e-05,
+              1.639537271757014e-05
+            ],
+            "full_bh_range": [
+              0.001747645240732176,
+              0.001816309273160862
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0001763",
+            "term": "morphogenesis of a branching structure",
+            "published_hits": 12,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00175198286810184,
+            "full_hits_range": [
+              12,
+              12
+            ],
+            "full_raw_p_range": [
+              1.7685969607635614e-05,
+              1.838094415053539e-05
+            ],
+            "full_bh_range": [
+              0.0017857302438209583,
+              0.0018570497637087784
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0022404",
+            "term": "molting cycle process",
+            "published_hits": 8,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00187094959237174,
+            "full_hits_range": [
+              8,
+              8
+            ],
+            "full_raw_p_range": [
+              2.0031580218112853e-05,
+              2.0598000271635922e-05
+            ],
+            "full_bh_range": [
+              0.0018492010195635036,
+              0.0019026667108056837
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0022405",
+            "term": "hair cycle process",
+            "published_hits": 8,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00187094959237174,
+            "full_hits_range": [
+              8,
+              8
+            ],
+            "full_raw_p_range": [
+              2.0031580218112853e-05,
+              2.0598000271635922e-05
+            ],
+            "full_bh_range": [
+              0.0018492010195635036,
+              0.0019026667108056837
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0048863",
+            "term": "stem cell differentiation",
+            "published_hits": 12,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00242800922862429,
+            "full_hits_range": [
+              13,
+              13
+            ],
+            "full_raw_p_range": [
+              5.688008451177618e-06,
+              5.932570298626615e-06
+            ],
+            "full_bh_range": [
+              0.00083536160480704,
+              0.0008718181716118111
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0016331",
+            "term": "morphogenesis of embryonic epithelium",
+            "published_hits": 10,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00297405999195967,
+            "full_hits_range": [
+              10,
+              10
+            ],
+            "full_raw_p_range": [
+              3.646617905120236e-05,
+              3.7685065375163124e-05
+            ],
+            "full_bh_range": [
+              0.002678113326086919,
+              0.0027407643018036586
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0071621",
+            "term": "granulocyte chemotaxis",
+            "published_hits": 9,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00437670714484772,
+            "full_hits_range": [
+              9,
+              9
+            ],
+            "full_raw_p_range": [
+              5.757063543238054e-05,
+              5.932004390504388e-05
+            ],
+            "full_bh_range": [
+              0.00372021446164043,
+              0.0038356340389001375
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0050878",
+            "term": "regulation of body fluid levels",
+            "published_hits": 16,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00538935532522332,
+            "full_hits_range": [
+              15,
+              15
+            ],
+            "full_raw_p_range": [
+              0.00025128229801027897,
+              0.000261981747408226
+            ],
+            "full_bh_range": [
+              0.011667675787019062,
+              0.012099814133868497
+            ],
+            "models_exceeding_0_01": 65
+          },
+          {
+            "go": "GO:0051346",
+            "term": "negative regulation of hydrolase activity",
+            "published_hits": 16,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00538935532522332,
+            "full_hits_range": [
+              15,
+              15
+            ],
+            "full_raw_p_range": [
+              0.00025128229801027897,
+              0.000261981747408226
+            ],
+            "full_bh_range": [
+              0.011667675787019062,
+              0.012099814133868497
+            ],
+            "models_exceeding_0_01": 65
+          },
+          {
+            "go": "GO:0043627",
+            "term": "response to estrogen",
+            "published_hits": 7,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00538935532522332,
+            "full_hits_range": [
+              6,
+              6
+            ],
+            "full_raw_p_range": [
+              0.0005756625502909075,
+              0.000587518696717183
+            ],
+            "full_bh_range": [
+              0.02043918351637277,
+              0.02114905710330118
+            ],
+            "models_exceeding_0_01": 65
+          },
+          {
+            "go": "GO:0042060",
+            "term": "wound healing",
+            "published_hits": 17,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00549797228043637,
+            "full_hits_range": [
+              17,
+              17
+            ],
+            "full_raw_p_range": [
+              7.904701657403149e-05,
+              8.290734032288401e-05
+            ],
+            "full_bh_range": [
+              0.0048188851047301084,
+              0.005057347759695925
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0048568",
+            "term": "embryonic organ development",
+            "published_hits": 17,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00596360836612273,
+            "full_hits_range": [
+              19,
+              19
+            ],
+            "full_raw_p_range": [
+              7.527399143988631e-06,
+              7.958150766631283e-06
+            ],
+            "full_bh_range": [
+              0.0010574359406185768,
+              0.0011186391925443017
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0055078",
+            "term": "sodium ion homeostasis",
+            "published_hits": 6,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00710197504112929,
+            "full_hits_range": [
+              6,
+              6
+            ],
+            "full_raw_p_range": [
+              0.00011530483321414103,
+              0.0001177802050839371
+            ],
+            "full_bh_range": [
+              0.0064060487403963225,
+              0.006565231086833942
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0045785",
+            "term": "positive regulation of cell adhesion",
+            "published_hits": 17,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00716721307862747,
+            "full_hits_range": [
+              17,
+              17
+            ],
+            "full_raw_p_range": [
+              0.00012058633200505099,
+              0.00012638112634145445
+            ],
+            "full_bh_range": [
+              0.006493573978471996,
+              0.006809836357698704
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0008543",
+            "term": "fibroblast growth factor receptor signaling pathway",
+            "published_hits": 7,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00781672238956441,
+            "full_hits_range": [
+              7,
+              7
+            ],
+            "full_raw_p_range": [
+              0.0001339053086006753,
+              0.0001371588215402919
+            ],
+            "full_bh_range": [
+              0.0070925910178488835,
+              0.007269417541635471
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0045604",
+            "term": "regulation of epidermal cell differentiation",
+            "published_hits": 6,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00805716737603568,
+            "full_hits_range": [
+              6,
+              6
+            ],
+            "full_raw_p_range": [
+              0.00014048899982686862,
+              0.0001434920587517106
+            ],
+            "full_bh_range": [
+              0.007321289652267944,
+              0.0074824165474883944
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0019731",
+            "term": "antibacterial humoral response",
+            "published_hits": 6,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00930871587415351,
+            "full_hits_range": [
+              6,
+              6
+            ],
+            "full_raw_p_range": [
+              0.00016984235850118665,
+              0.00017345720854309248
+            ],
+            "full_bh_range": [
+              0.00849277671065439,
+              0.00874842299309656
+            ],
+            "models_exceeding_0_01": 0
+          }
+        ]
+      },
+      "5": {
+        "cluster_A_annotated_size_range": [
+          258,
+          259
+        ],
+        "tested_term_count_range": [
+          3236,
+          3238
+        ],
+        "terms_exceeding_0_01_in_every_compatible_model": 3,
+        "displayed_terms_exceeding_0_01_in_any_compatible_model": 0,
+        "terms": [
+          {
+            "go": "GO:0008544",
+            "term": "epidermis development",
+            "published_hits": 24,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 7.03116104791019e-08,
+            "full_hits_range": [
+              25,
+              25
+            ],
+            "full_raw_p_range": [
+              3.579629477736039e-12,
+              3.9007966314098276e-12
+            ],
+            "full_bh_range": [
+              1.1583680989953823e-08,
+              1.2630779492505022e-08
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0043588",
+            "term": "skin development",
+            "published_hits": 21,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 1.65792966470268e-07,
+            "full_hits_range": [
+              21,
+              21
+            ],
+            "full_raw_p_range": [
+              1.0905044998066126e-10,
+              1.1719932261905678e-10
+            ],
+            "full_bh_range": [
+              1.7644362806870993e-07,
+              1.8974570332025293e-07
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0016338",
+            "term": "calcium-independent cell-cell adhesion via plasma membrane cell-adhesion molecules",
+            "published_hits": 7,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 1.87384046549118e-05,
+            "full_hits_range": [
+              8,
+              8
+            ],
+            "full_raw_p_range": [
+              4.783253482581978e-10,
+              4.932156796911723e-10
+            ],
+            "full_bh_range": [
+              5.159536089878427e-07,
+              5.323441236133386e-07
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0031069",
+            "term": "hair follicle morphogenesis",
+            "published_hits": 7,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 6.40246444159659e-05,
+            "full_hits_range": [
+              7,
+              7
+            ],
+            "full_raw_p_range": [
+              1.0478011920617999e-07,
+              1.0757905828578641e-07
+            ],
+            "full_bh_range": [
+              4.81956830227345e-05,
+              4.97629986756252e-05
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0052547",
+            "term": "regulation of peptidase activity",
+            "published_hits": 23,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 6.40246444159659e-05,
+            "full_hits_range": [
+              22,
+              22
+            ],
+            "full_raw_p_range": [
+              4.6836241411812067e-07,
+              5.003590687902805e-07
+            ],
+            "full_bh_range": [
+              0.00012800222169744984,
+              0.000133460922778196
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0045216",
+            "term": "cell-cell junction organization",
+            "published_hits": 15,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 6.40246444159659e-05,
+            "full_hits_range": [
+              16,
+              16
+            ],
+            "full_raw_p_range": [
+              1.8774137433728545e-08,
+              1.9824456144409564e-08
+            ],
+            "full_bh_range": [
+              1.2150621747109113e-05,
+              1.2838317799119633e-05
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0048730",
+            "term": "epidermis morphogenesis",
+            "published_hits": 7,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 0.000124463260780753,
+            "full_hits_range": [
+              7,
+              7
+            ],
+            "full_raw_p_range": [
+              2.736140607174808e-07,
+              2.808702581473811e-07
+            ],
+            "full_bh_range": [
+              8.854151004817678e-05,
+              9.094578958812201e-05
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0034329",
+            "term": "cell junction assembly",
+            "published_hits": 21,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 0.000154988441157509,
+            "full_hits_range": [
+              22,
+              22
+            ],
+            "full_raw_p_range": [
+              9.482185091986101e-08,
+              1.0151349093151682e-07
+            ],
+            "full_bh_range": [
+              4.81956830227345e-05,
+              4.97629986756252e-05
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0030216",
+            "term": "keratinocyte differentiation",
+            "published_hits": 12,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 0.000179215133474238,
+            "full_hits_range": [
+              12,
+              12
+            ],
+            "full_raw_p_range": [
+              5.142240055830804e-07,
+              5.358221112157343e-07
+            ],
+            "full_bh_range": [
+              0.00012800222169744984,
+              0.000133460922778196
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0050673",
+            "term": "epithelial cell proliferation",
+            "published_hits": 21,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 0.000228104029990137,
+            "full_hits_range": [
+              20,
+              20
+            ],
+            "full_raw_p_range": [
+              2.995217224549847e-06,
+              3.1771518251005253e-06
+            ],
+            "full_bh_range": [
+              0.00048462614693216526,
+              0.0005143808804837751
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0060669",
+            "term": "embryonic placenta morphogenesis",
+            "published_hits": 6,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 0.000290114582822423,
+            "full_hits_range": [
+              6,
+              6
+            ],
+            "full_raw_p_range": [
+              1.1800936932830645e-06,
+              1.2069660511434137e-06
+            ],
+            "full_bh_range": [
+              0.0002509332460265724,
+              0.00025926170541226966
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0060562",
+            "term": "epithelial tube morphogenesis",
+            "published_hits": 17,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 0.000600717820531003,
+            "full_hits_range": [
+              17,
+              17
+            ],
+            "full_raw_p_range": [
+              2.9050902681780753e-06,
+              3.060936441988889e-06
+            ],
+            "full_bh_range": [
+              0.00048462614693216526,
+              0.0005143808804837751
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0010466",
+            "term": "negative regulation of peptidase activity",
+            "published_hits": 15,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 0.000737491322804692,
+            "full_hits_range": [
+              14,
+              14
+            ],
+            "full_raw_p_range": [
+              1.741589466996187e-05,
+              1.818433536895352e-05
+            ],
+            "full_bh_range": [
+              0.0018179946823224712,
+              0.0018993831588603708
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0061138",
+            "term": "morphogenesis of a branching epithelium",
+            "published_hits": 12,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 0.00124492974594761,
+            "full_hits_range": [
+              12,
+              12
+            ],
+            "full_raw_p_range": [
+              8.71340499877162e-06,
+              9.060277066512584e-06
+            ],
+            "full_bh_range": [
+              0.0011748574406677068,
+              0.0012223823808903227
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0001667",
+            "term": "ameboidal-type cell migration",
+            "published_hits": 20,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 0.00132751855645487,
+            "full_hits_range": [
+              20,
+              20
+            ],
+            "full_raw_p_range": [
+              1.0321652429605558e-05,
+              1.0927507146707217e-05
+            ],
+            "full_bh_range": [
+              0.0012931022771023872,
+              0.0013608949285014603
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0060571",
+            "term": "morphogenesis of an epithelial fold",
+            "published_hits": 5,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00169685521898261,
+            "full_hits_range": [
+              5,
+              5
+            ],
+            "full_raw_p_range": [
+              1.639537271757014e-05,
+              1.6703900003403288e-05
+            ],
+            "full_bh_range": [
+              0.0018179946823224712,
+              0.0018650768348627534
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0001763",
+            "term": "morphogenesis of a branching structure",
+            "published_hits": 12,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00175198286810184,
+            "full_hits_range": [
+              12,
+              12
+            ],
+            "full_raw_p_range": [
+              1.838094415053539e-05,
+              1.9099635282272312e-05
+            ],
+            "full_bh_range": [
+              0.0018587729772228912,
+              0.0019326443451249296
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0022404",
+            "term": "molting cycle process",
+            "published_hits": 8,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00187094959237174,
+            "full_hits_range": [
+              8,
+              8
+            ],
+            "full_raw_p_range": [
+              2.0598000271635922e-05,
+              2.117782055788283e-05
+            ],
+            "full_bh_range": [
+              0.0019044322536861098,
+              0.0019592509418978454
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0022405",
+            "term": "hair cycle process",
+            "published_hits": 8,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00187094959237174,
+            "full_hits_range": [
+              8,
+              8
+            ],
+            "full_raw_p_range": [
+              2.0598000271635922e-05,
+              2.117782055788283e-05
+            ],
+            "full_bh_range": [
+              0.0019044322536861098,
+              0.0019592509418978454
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0048863",
+            "term": "stem cell differentiation",
+            "published_hits": 12,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00242800922862429,
+            "full_hits_range": [
+              13,
+              13
+            ],
+            "full_raw_p_range": [
+              5.932570298626615e-06,
+              6.186381088047984e-06
+            ],
+            "full_bh_range": [
+              0.0008726271584707148,
+              0.0009105228165045169
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0016331",
+            "term": "morphogenesis of embryonic epithelium",
+            "published_hits": 10,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00297405999195967,
+            "full_hits_range": [
+              10,
+              10
+            ],
+            "full_raw_p_range": [
+              3.7685065375163124e-05,
+              3.8938637502775096e-05
+            ],
+            "full_bh_range": [
+              0.002741172293204371,
+              0.0028243558367100486
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0071621",
+            "term": "granulocyte chemotaxis",
+            "published_hits": 9,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00437670714484772,
+            "full_hits_range": [
+              9,
+              9
+            ],
+            "full_raw_p_range": [
+              5.932004390504388e-05,
+              6.11140917111081e-05
+            ],
+            "full_bh_range": [
+              0.00383919324153444,
+              0.00395774857921136
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0050878",
+            "term": "regulation of body fluid levels",
+            "published_hits": 16,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00538935532522332,
+            "full_hits_range": [
+              15,
+              15
+            ],
+            "full_raw_p_range": [
+              0.000261981747408226,
+              0.0002730720798618442
+            ],
+            "full_bh_range": [
+              0.012111041923043134,
+              0.01258249682796047
+            ],
+            "models_exceeding_0_01": 65
+          },
+          {
+            "go": "GO:0051346",
+            "term": "negative regulation of hydrolase activity",
+            "published_hits": 16,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00538935532522332,
+            "full_hits_range": [
+              15,
+              15
+            ],
+            "full_raw_p_range": [
+              0.000261981747408226,
+              0.0002730720798618442
+            ],
+            "full_bh_range": [
+              0.012111041923043134,
+              0.01258249682796047
+            ],
+            "models_exceeding_0_01": 65
+          },
+          {
+            "go": "GO:0043627",
+            "term": "response to estrogen",
+            "published_hits": 7,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00538935532522332,
+            "full_hits_range": [
+              6,
+              6
+            ],
+            "full_raw_p_range": [
+              0.000587518696717183,
+              0.0005995639747234738
+            ],
+            "full_bh_range": [
+              0.02044312368362155,
+              0.021137617110780424
+            ],
+            "models_exceeding_0_01": 65
+          },
+          {
+            "go": "GO:0042060",
+            "term": "wound healing",
+            "published_hits": 17,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00549797228043637,
+            "full_hits_range": [
+              17,
+              17
+            ],
+            "full_raw_p_range": [
+              8.290734032288401e-05,
+              8.693262409658672e-05
+            ],
+            "full_bh_range": [
+              0.005062040628016088,
+              0.005311091260844299
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0048568",
+            "term": "embryonic organ development",
+            "published_hits": 17,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00596360836612273,
+            "full_hits_range": [
+              19,
+              19
+            ],
+            "full_raw_p_range": [
+              7.958150766631283e-06,
+              8.41097709773405e-06
+            ],
+            "full_bh_range": [
+              0.0011196772122095146,
+              0.0011841192974983848
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0055078",
+            "term": "sodium ion homeostasis",
+            "published_hits": 6,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00710197504112929,
+            "full_hits_range": [
+              6,
+              6
+            ],
+            "full_raw_p_range": [
+              0.0001177802050839371,
+              0.00012029766200316609
+            ],
+            "full_bh_range": [
+              0.006571323166407249,
+              0.006727921347377443
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0045785",
+            "term": "positive regulation of cell adhesion",
+            "published_hits": 17,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00716721307862747,
+            "full_hits_range": [
+              17,
+              17
+            ],
+            "full_raw_p_range": [
+              0.00012638112634145445,
+              0.00013241852621579862
+            ],
+            "full_bh_range": [
+              0.0068161554140157765,
+              0.007146186464779265
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0008543",
+            "term": "fibroblast growth factor receptor signaling pathway",
+            "published_hits": 7,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00781672238956441,
+            "full_hits_range": [
+              7,
+              7
+            ],
+            "full_raw_p_range": [
+              0.0001371588215402919,
+              0.00014047626951427193
+            ],
+            "full_bh_range": [
+              0.007276163057448928,
+              0.007456756732577254
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0045604",
+            "term": "regulation of epidermal cell differentiation",
+            "published_hits": 6,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00805716737603568,
+            "full_hits_range": [
+              6,
+              6
+            ],
+            "full_raw_p_range": [
+              0.0001434920587517106,
+              0.00014654584250189807
+            ],
+            "full_bh_range": [
+              0.0074893597116215405,
+              0.0076534748067926765
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0019731",
+            "term": "antibacterial humoral response",
+            "published_hits": 6,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00930871587415351,
+            "full_hits_range": [
+              6,
+              6
+            ],
+            "full_raw_p_range": [
+              0.00017345720854309248,
+              0.0001771327179329011
+            ],
+            "full_bh_range": [
+              0.008756540923495352,
+              0.008961808447917715
+            ],
+            "models_exceeding_0_01": 0
+          }
+        ]
+      },
+      "6": {
+        "cluster_A_annotated_size_range": [
+          257,
+          258
+        ],
+        "tested_term_count_range": [
+          3244,
+          3245
+        ],
+        "terms_exceeding_0_01_in_every_compatible_model": 2,
+        "displayed_terms_exceeding_0_01_in_any_compatible_model": 0,
+        "terms": [
+          {
+            "go": "GO:0008544",
+            "term": "epidermis development",
+            "published_hits": 24,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 7.03116104791019e-08,
+            "full_hits_range": [
+              25,
+              25
+            ],
+            "full_raw_p_range": [
+              3.2835438843954714e-12,
+              3.579629477736039e-12
+            ],
+            "full_bh_range": [
+              1.0651816360978909e-08,
+              1.1615897655253446e-08
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0043588",
+            "term": "skin development",
+            "published_hits": 21,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 1.65792966470268e-07,
+            "full_hits_range": [
+              21,
+              21
+            ],
+            "full_raw_p_range": [
+              1.014334453779555e-10,
+              1.0905044998066126e-10
+            ],
+            "full_bh_range": [
+              1.6452504840304383e-07,
+              1.769343550936229e-07
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0016338",
+            "term": "calcium-independent cell-cell adhesion via plasma membrane cell-adhesion molecules",
+            "published_hits": 7,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 1.87384046549118e-05,
+            "full_hits_range": [
+              8,
+              8
+            ],
+            "full_raw_p_range": [
+              4.6382724056143116e-10,
+              4.783253482581978e-10
+            ],
+            "full_bh_range": [
+              5.015518561270943e-07,
+              5.173885850326173e-07
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0031069",
+            "term": "hair follicle morphogenesis",
+            "published_hits": 7,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 6.40246444159659e-05,
+            "full_hits_range": [
+              7,
+              7
+            ],
+            "full_raw_p_range": [
+              1.0204301062347323e-07,
+              1.0478011920617999e-07
+            ],
+            "full_bh_range": [
+              4.618609034327705e-05,
+              4.832972540444173e-05
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0052547",
+            "term": "regulation of peptidase activity",
+            "published_hits": 23,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 6.40246444159659e-05,
+            "full_hits_range": [
+              22,
+              22
+            ],
+            "full_raw_p_range": [
+              4.38254327315083e-07,
+              4.6836241411812067e-07
+            ],
+            "full_bh_range": [
+              0.00012312316250356173,
+              0.0001283582229320843
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0045216",
+            "term": "cell-cell junction organization",
+            "published_hits": 15,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 6.40246444159659e-05,
+            "full_hits_range": [
+              16,
+              16
+            ],
+            "full_raw_p_range": [
+              1.777492683229665e-08,
+              1.8774137433728545e-08
+            ],
+            "full_bh_range": [
+              1.1532372528794066e-05,
+              1.2184415194489826e-05
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0048730",
+            "term": "epidermis morphogenesis",
+            "published_hits": 7,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 0.000124463260780753,
+            "full_hits_range": [
+              7,
+              7
+            ],
+            "full_raw_p_range": [
+              2.665166183742038e-07,
+              2.736140607174808e-07
+            ],
+            "full_bh_range": [
+              8.645799100059172e-05,
+              8.878776270282252e-05
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0034329",
+            "term": "cell junction assembly",
+            "published_hits": 21,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 0.000154988441157509,
+            "full_hits_range": [
+              22,
+              22
+            ],
+            "full_raw_p_range": [
+              8.85394669431627e-08,
+              9.482185091986101e-08
+            ],
+            "full_bh_range": [
+              4.618609034327705e-05,
+              4.832972540444173e-05
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0030216",
+            "term": "keratinocyte differentiation",
+            "published_hits": 12,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 0.000179215133474238,
+            "full_hits_range": [
+              12,
+              12
+            ],
+            "full_raw_p_range": [
+              4.934035488737061e-07,
+              5.142240055830804e-07
+            ],
+            "full_bh_range": [
+              0.00012312316250356173,
+              0.0001283582229320843
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0050673",
+            "term": "epithelial cell proliferation",
+            "published_hits": 21,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 0.000228104029990137,
+            "full_hits_range": [
+              21,
+              21
+            ],
+            "full_raw_p_range": [
+              7.234585021818093e-07,
+              7.708656249231651e-07
+            ],
+            "full_bh_range": [
+              0.0001651706541531586,
+              0.000170656367202664
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0060669",
+            "term": "embryonic placenta morphogenesis",
+            "published_hits": 6,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 0.000290114582822423,
+            "full_hits_range": [
+              6,
+              6
+            ],
+            "full_raw_p_range": [
+              1.1537135444146483e-06,
+              1.1800936932830645e-06
+            ],
+            "full_bh_range": [
+              0.00022926045205361124,
+              0.00023682931239910637
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0060562",
+            "term": "epithelial tube morphogenesis",
+            "published_hits": 17,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 0.000600717820531003,
+            "full_hits_range": [
+              17,
+              17
+            ],
+            "full_raw_p_range": [
+              2.756429277444197e-06,
+              2.9050902681780753e-06
+            ],
+            "full_bh_range": [
+              0.0004470928288014487,
+              0.0004713508960118927
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0010466",
+            "term": "negative regulation of peptidase activity",
+            "published_hits": 15,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 0.000737491322804692,
+            "full_hits_range": [
+              14,
+              14
+            ],
+            "full_raw_p_range": [
+              1.66762396818011e-05,
+              1.741589466996187e-05
+            ],
+            "full_bh_range": [
+              0.0016998432759690357,
+              0.0017660805688758207
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0061138",
+            "term": "morphogenesis of a branching epithelium",
+            "published_hits": 12,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 0.00124492974594761,
+            "full_hits_range": [
+              12,
+              12
+            ],
+            "full_raw_p_range": [
+              8.378236283526292e-06,
+              8.71340499877162e-06
+            ],
+            "full_bh_range": [
+              0.0010871599401503717,
+              0.0011309999688405563
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0001667",
+            "term": "ameboidal-type cell migration",
+            "published_hits": 20,
+            "displayed_in_published_figure_6F": true,
+            "published_bh": 0.00132751855645487,
+            "full_hits_range": [
+              20,
+              20
+            ],
+            "full_raw_p_range": [
+              9.746235960512939e-06,
+              1.0321652429605558e-05
+            ],
+            "full_bh_range": [
+              0.0012095773624996719,
+              0.001248672791273273
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0060571",
+            "term": "morphogenesis of an epithelial fold",
+            "published_hits": 5,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00169685521898261,
+            "full_hits_range": [
+              5,
+              5
+            ],
+            "full_raw_p_range": [
+              1.6091315934065722e-05,
+              1.639537271757014e-05
+            ],
+            "full_bh_range": [
+              0.0016998432759690357,
+              0.0017660805688758207
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0001763",
+            "term": "morphogenesis of a branching structure",
+            "published_hits": 12,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00175198286810184,
+            "full_hits_range": [
+              12,
+              12
+            ],
+            "full_raw_p_range": [
+              1.7685969607635614e-05,
+              1.838094415053539e-05
+            ],
+            "full_bh_range": [
+              0.0017385844062778768,
+              0.0018074595081359799
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0022404",
+            "term": "molting cycle process",
+            "published_hits": 8,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00187094959237174,
+            "full_hits_range": [
+              8,
+              8
+            ],
+            "full_raw_p_range": [
+              2.0031580218112853e-05,
+              2.0598000271635922e-05
+            ],
+            "full_bh_range": [
+              0.0018050679507655026,
+              0.0018566808578182935
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0022405",
+            "term": "hair cycle process",
+            "published_hits": 8,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00187094959237174,
+            "full_hits_range": [
+              8,
+              8
+            ],
+            "full_raw_p_range": [
+              2.0031580218112853e-05,
+              2.0598000271635922e-05
+            ],
+            "full_bh_range": [
+              0.0018050679507655026,
+              0.0018566808578182935
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0048863",
+            "term": "stem cell differentiation",
+            "published_hits": 12,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00242800922862429,
+            "full_hits_range": [
+              13,
+              13
+            ],
+            "full_raw_p_range": [
+              5.688008451177618e-06,
+              5.932570298626615e-06
+            ],
+            "full_bh_range": [
+              0.0008022564963313126,
+              0.0008370082877844942
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0016331",
+            "term": "morphogenesis of embryonic epithelium",
+            "published_hits": 10,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00297405999195967,
+            "full_hits_range": [
+              10,
+              10
+            ],
+            "full_raw_p_range": [
+              3.646617905120236e-05,
+              3.7685065375163124e-05
+            ],
+            "full_bh_range": [
+              0.0026291356904456302,
+              0.0026897176549526623
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0071621",
+            "term": "granulocyte chemotaxis",
+            "published_hits": 9,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00437670714484772,
+            "full_hits_range": [
+              9,
+              9
+            ],
+            "full_raw_p_range": [
+              5.757063543238054e-05,
+              5.932004390504388e-05
+            ],
+            "full_bh_range": [
+              0.003661943947894951,
+              0.0037743831857228903
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0050878",
+            "term": "regulation of body fluid levels",
+            "published_hits": 16,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00538935532522332,
+            "full_hits_range": [
+              16,
+              16
+            ],
+            "full_raw_p_range": [
+              7.446582867891292e-05,
+              7.795121776353431e-05
+            ],
+            "full_bh_range": [
+              0.0045578707214036515,
+              0.004772673615899412
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0051346",
+            "term": "negative regulation of hydrolase activity",
+            "published_hits": 16,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00538935532522332,
+            "full_hits_range": [
+              15,
+              15
+            ],
+            "full_raw_p_range": [
+              0.00025128229801027897,
+              0.000261981747408226
+            ],
+            "full_bh_range": [
+              0.01171823210426396,
+              0.012144725290567048
+            ],
+            "models_exceeding_0_01": 65
+          },
+          {
+            "go": "GO:0043627",
+            "term": "response to estrogen",
+            "published_hits": 7,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00538935532522332,
+            "full_hits_range": [
+              6,
+              6
+            ],
+            "full_raw_p_range": [
+              0.0005756625502909075,
+              0.000587518696717183
+            ],
+            "full_bh_range": [
+              0.01966342079677889,
+              0.020298362099388085
+            ],
+            "models_exceeding_0_01": 65
+          },
+          {
+            "go": "GO:0042060",
+            "term": "wound healing",
+            "published_hits": 17,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00549797228043637,
+            "full_hits_range": [
+              17,
+              17
+            ],
+            "full_raw_p_range": [
+              7.904701657403149e-05,
+              8.290734032288401e-05
+            ],
+            "full_bh_range": [
+              0.004662336759384694,
+              0.004891533079050157
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0048568",
+            "term": "embryonic organ development",
+            "published_hits": 17,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00596360836612273,
+            "full_hits_range": [
+              19,
+              19
+            ],
+            "full_raw_p_range": [
+              7.527399143988631e-06,
+              7.958150766631283e-06
+            ],
+            "full_bh_range": [
+              0.0010174534509624633,
+              0.0010760083015716048
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0055078",
+            "term": "sodium ion homeostasis",
+            "published_hits": 6,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00710197504112929,
+            "full_hits_range": [
+              6,
+              6
+            ],
+            "full_raw_p_range": [
+              0.00011530483321414103,
+              0.0001177802050839371
+            ],
+            "full_bh_range": [
+              0.006220944156338415,
+              0.006369946091622931
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0045785",
+            "term": "positive regulation of cell adhesion",
+            "published_hits": 17,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00716721307862747,
+            "full_hits_range": [
+              19,
+              19
+            ],
+            "full_raw_p_range": [
+              1.0440248504929349e-05,
+              1.1032112916340258e-05
+            ],
+            "full_bh_range": [
+              0.0012095773624996719,
+              0.0012785430861972907
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0008543",
+            "term": "fibroblast growth factor receptor signaling pathway",
+            "published_hits": 7,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00781672238956441,
+            "full_hits_range": [
+              7,
+              7
+            ],
+            "full_raw_p_range": [
+              0.0001339053086006753,
+              0.0001371588215402919
+            ],
+            "full_bh_range": [
+              0.0070062713080740425,
+              0.007178715740294309
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0045604",
+            "term": "regulation of epidermal cell differentiation",
+            "published_hits": 6,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00805716737603568,
+            "full_hits_range": [
+              6,
+              6
+            ],
+            "full_raw_p_range": [
+              0.00014048899982686862,
+              0.0001434920587517106
+            ],
+            "full_bh_range": [
+              0.007234068499021616,
+              0.007390979851576205
+            ],
+            "models_exceeding_0_01": 0
+          },
+          {
+            "go": "GO:0019731",
+            "term": "antibacterial humoral response",
+            "published_hits": 6,
+            "displayed_in_published_figure_6F": false,
+            "published_bh": 0.00930871587415351,
+            "full_hits_range": [
+              6,
+              6
+            ],
+            "full_raw_p_range": [
+              0.00016984235850118665,
+              0.00017345720854309248
+            ],
+            "full_bh_range": [
+              0.008397751410148771,
+              0.008647850855378211
+            ],
+            "models_exceeding_0_01": 0
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "common_input": {
+    "predecessor_samples": 1475,
+    "oral_samples": 1332,
+    "supragingival_samples": 148,
+    "predecessor_features": 481,
+    "released_features": 255,
+    "inventory_features": 385,
+    "exact_visible_input_rows": 1332,
+    "all_385_feature_totals_match": true,
+    "recovered_reads_in_130_features": 95961
+  },
+  "utter_citer_figure_1b": {
+    "reported_top_five_percent": {
+      "Streptococcus": 15.132436111677,
+      "Corynebacterium": 13.3176477349291,
+      "Capnocytophaga": 9.04629040731894,
+      "Fusobacterium": 8.32639011172471,
+      "Neisseria": 6.94132442123244
+    },
+    "reported_table_genus_count_v3v5": 74,
+    "excluded_percent_for_marked_rows": {
+      "Jiang reanalysis": 0.894821875,
+      "HMP V1–V3": 3.173488789467867,
+      "HMP V3–V5": 2.1946326652348938
+    },
+    "literal_three_column_genus_intersection": 37,
+    "predecessor_481": {
+      "total_matching_genus_estimates": 49,
+      "top_15_matching": 11,
+      "top_5_matching": 5,
+      "same_ordered_top_five_genera": true,
+      "largest_absolute_difference_among_top_five_pp": 2.3092638912203256e-14,
+      "top_five_percent": {
+        "Streptococcus": 15.132436111677023,
+        "Corynebacterium": 13.317647734929102,
+        "Capnocytophaga": 9.046290407318944,
+        "Fusobacterium": 8.326390111724717,
+        "Neisseria": 6.9413244212324425
+      }
+    },
+    "pooled_reads_control": {
+      "total_matching_genus_estimates": 4,
+      "top_15_matching": 0,
+      "top_5_matching": 0,
+      "same_ordered_top_five_genera": true,
+      "largest_absolute_difference_among_top_five_pp": 0.8132368438646802,
+      "top_five_percent": {
+        "Streptococcus": 15.489274899548532,
+        "Corynebacterium": 12.962114255525872,
+        "Capnocytophaga": 9.337195291655071,
+        "Fusobacterium": 7.513153267860029,
+        "Neisseria": 7.406327234305656
+      }
+    },
+    "inventory_385": {
+      "total_matching_genus_estimates": 5,
+      "top_15_matching": 0,
+      "top_5_matching": 0,
+      "same_ordered_top_five_genera": true,
+      "largest_absolute_difference_among_top_five_pp": 0.0012392382853114725,
+      "top_five_percent": {
+        "Streptococcus": 15.133675349962312,
+        "Corynebacterium": 13.318539414133149,
+        "Capnocytophaga": 9.046675159194404,
+        "Fusobacterium": 8.327520764126211,
+        "Neisseria": 6.941703362572347
+      }
+    },
+    "released_255": {
+      "total_matching_genus_estimates": 1,
+      "top_15_matching": 0,
+      "top_5_matching": 0,
+      "same_ordered_top_five_genera": true,
+      "largest_absolute_difference_among_top_five_pp": 0.35781584610968764,
+      "top_five_percent": {
+        "Streptococcus": 15.27264056085418,
+        "Corynebacterium": 13.675463581038787,
+        "Capnocytophaga": 8.866394038686712,
+        "Fusobacterium": 8.641948845103355,
+        "Neisseria": 6.9924117851955625
+      }
+    }
+  },
+  "hypothetical_observed_richness_by_site": {
+    "BM": {
+      "samples": 148,
+      "removed_reads_pooled_percent": 0.7952351828925526,
+      "mean_full_richness": 101.66891891891892,
+      "mean_limited_richness": 90.79054054054055,
+      "mean_full_richness_at_limited_depth": 101.40682568970874,
+      "mean_difference_at_matched_depth": 10.616285149168192,
+      "samples_with_a_missing_observed_feature": 147
+    },
+    "HP": {
+      "samples": 148,
+      "removed_reads_pooled_percent": 1.2891882208781051,
+      "mean_full_richness": 101.3445945945946,
+      "mean_limited_richness": 90.47972972972973,
+      "mean_full_richness_at_limited_depth": 101.00613471670002,
+      "mean_difference_at_matched_depth": 10.526404986970292,
+      "samples_with_a_missing_observed_feature": 148
+    },
+    "KG": {
+      "samples": 148,
+      "removed_reads_pooled_percent": 0.9003933595573038,
+      "mean_full_richness": 52.729729729729726,
+      "mean_limited_richness": 47.75,
+      "mean_full_richness_at_limited_depth": 52.55832529501301,
+      "mean_difference_at_matched_depth": 4.808325295013013,
+      "samples_with_a_missing_observed_feature": 148
+    },
+    "PT": {
+      "samples": 148,
+      "removed_reads_pooled_percent": 1.5238416978226739,
+      "mean_full_richness": 105.08108108108108,
+      "mean_limited_richness": 94.36486486486487,
+      "mean_full_richness_at_limited_depth": 104.68372920474003,
+      "mean_difference_at_matched_depth": 10.318864339875162,
+      "samples_with_a_missing_observed_feature": 148
+    },
+    "SUBP": {
+      "samples": 148,
+      "removed_reads_pooled_percent": 3.669463849651687,
+      "mean_full_richness": 108.26351351351352,
+      "mean_limited_richness": 93.41891891891892,
+      "mean_full_richness_at_limited_depth": 107.30340199403062,
+      "mean_difference_at_matched_depth": 13.884483075111703,
+      "samples_with_a_missing_observed_feature": 148
+    },
+    "SUPP": {
+      "samples": 148,
+      "removed_reads_pooled_percent": 2.7601712669521117,
+      "mean_full_richness": 104.9054054054054,
+      "mean_limited_richness": 92.02027027027027,
+      "mean_full_richness_at_limited_depth": 104.24430721044868,
+      "mean_difference_at_matched_depth": 12.224036940178408,
+      "samples_with_a_missing_observed_feature": 148
+    },
+    "SV": {
+      "samples": 148,
+      "removed_reads_pooled_percent": 2.079361831216994,
+      "mean_full_richness": 132.46621621621622,
+      "mean_limited_richness": 116.31756756756756,
+      "mean_full_richness_at_limited_depth": 131.81921951096038,
+      "mean_difference_at_matched_depth": 15.501651943392815,
+      "samples_with_a_missing_observed_feature": 148
+    },
+    "TD": {
+      "samples": 148,
+      "removed_reads_pooled_percent": 0.8552772184043232,
+      "mean_full_richness": 86.11486486486487,
+      "mean_limited_richness": 78.31756756756756,
+      "mean_full_richness_at_limited_depth": 85.92597855989692,
+      "mean_difference_at_matched_depth": 7.608410992329354,
+      "samples_with_a_missing_observed_feature": 147
+    },
+    "TH": {
+      "samples": 148,
+      "removed_reads_pooled_percent": 1.6095691445482645,
+      "mean_full_richness": 100.79729729729729,
+      "mean_limited_richness": 90.04054054054055,
+      "mean_full_richness_at_limited_depth": 100.38640951060296,
+      "mean_difference_at_matched_depth": 10.345868970062412,
+      "samples_with_a_missing_observed_feature": 148
+    },
+    "all": {
+      "samples": 1332,
+      "removed_reads_pooled_percent": 1.6896814994129492,
+      "mean_full_richness": 99.26351351351352,
+      "mean_limited_richness": 88.16666666666667,
+      "mean_full_richness_at_limited_depth": 98.81492574356683,
+      "mean_difference_at_matched_depth": 10.64825907690016,
+      "samples_with_a_missing_observed_feature": 1330
+    }
+  }
+}

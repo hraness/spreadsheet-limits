@@ -1,0 +1,47 @@
+{
+  "PMC6765407": {
+    "question": "Could the published spreadsheet account for the cell types used by SPARK-X?",
+    "answer": "Only 38 of the 63 reference cell types have any representation in Supplementary Table 4. In Zhu et al.’s archived SPARK-X input, 57,584 of 103,602 analyzed locations carry one of the other 25 labels. Replaying the two versions of the analysis recovers 36 and 66 significant genes, with 35 shared. These measurements identify a broader source of assignments for this later result.",
+    "source": "https://doi.org/10.1186/s13059-021-02404-0",
+    "sourceLabel": "Zhu et al., SPARK-X",
+    "report": "spatial",
+    "loss": "Supplementary Table 4 fills the modern worksheet row limit. It contains records for only 38 of the 63 mouse cell types used by the HDST classifier. Table 6 also stops at the row limit, within its posterior-probability output.",
+    "description": "Vickovic HDST supplement audit. Table 4 omits 25 mouse cell types. SPARK-X used those labels for 57,584 of 103,602 analyzed locations."
+  },
+  "PMC7061455": {
+    "question": "Did the shortened plasma source-data sheet supply the labels used in plasmaCHORD?",
+    "answer": "The source workbook stops within the genomic coordinates for Extended Data Figure 3c/d. Canzoniero et al.’s plasmaCHORD supplement contains 1,418 variant calls. All 1,418 match a separate source for Razavi et al.’s Figure 4e and agree on blood or tumor origin. Of those calls, 1,190 lie on chromosomes absent from the short Figure 3c/d sheet.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13133610/",
+    "sourceLabel": "Canzoniero et al., plasmaCHORD",
+    "report": "plasma",
+    "loss": "The source worksheet for Extended Data Figure 3c/d ends at row 1,048,576. The surviving coordinates represent chromosomes 1, 10, 11 and 12. A companion panel contains 20,000 chromosome 21 keys missing from that sheet.",
+    "description": "Razavi cfDNA data audit. The Figure 3c/d sheet ends within four chromosomes. All 1,418 later plasmaCHORD origin labels match a separate Figure 4 source."
+  },
+  "PMC4817710": {
+    "question": "Which data reproduce the later dental-plaque abundance estimates?",
+    "answer": "The comparative study by Utter et al. names the earlier HMP dataset as its source. Its integer counts reproduce all five leading plaque genus means. Substituting the 255-feature spreadsheet changes all five means by up to 0.358 percentage points. Their rank order survives. The later result can be reconstructed from the named predecessor.",
+    "source": "https://doi.org/10.3389/fmicb.2016.00564",
+    "sourceLabel": "Utter et al., supragingival plaque",
+    "report": "oral",
+    "loss": "Three count matrices in Supplementary Table S3 each end after 255 feature columns. Compared with their feature inventories they omit 74 of 329 OTUs, 130 of 385 oligotypes and 603 of 858 minimum entropy decomposition features.",
+    "description": "Eren oral microbiome data audit. The public XLS omits 130 oligotype columns. The earlier count matrix recovers 95,961 missing reads and five published plaque means."
+  },
+  "PMC9107348": {
+    "question": "How did a shorter gene list affect the ovarian-cancer heatmap?",
+    "answer": "Selecting from the 16,383-gene prefix recovers all 500 published profiles and both clusters. Restoring the full 19,177-gene matrix replaces 56 selections. In the compatible pathway replays, response to estrogen and negative regulation of hydrolase activity exceed the study’s 0.01 cutoff. All 15 pathways displayed in Figure 6F remain significant.",
+    "source": "https://doi.org/10.6084/m9.figshare.16924132.v1",
+    "sourceLabel": "DepMap Public 21Q4",
+    "report": "ovarian",
+    "loss": "Table S5 stops at row 16,384 after a heading and 16,383 expression profiles. The upstream DepMap release contains 19,177 genes, placing 2,794 genes beyond the end of the shared table.",
+    "description": "James ovarian-cancer heatmap audit. Restoring 2,794 omitted genes replaces 56 of 500 profiles and changes two supplementary pathway significance decisions."
+  },
+  "PMC13041278": {
+    "question": "What happens if the public p values are adjusted again?",
+    "answer": "The authors’ code pools 7,284,429 tests. The archived file contains 1,048,575 result rows. The stored adjustment yields 162 associations below 0.05 before the control exclusion. Applying Benjamini–Hochberg to the surviving valid p values yields 107,516. The stored results recover the paper’s reported count of 120 distinct sites after control exclusion.",
+    "source": "https://github.com/AlvaroTorresMartos/EWAS_IR/blob/b307df086f3c2bae7f9854a2661b9efa234ab60f/scripts/1_DNA_methylation_analysis_IR/7_global_FDR.R#L126-L135",
+    "sourceLabel": "Authors’ multiple-testing code",
+    "report": null,
+    "loss": "The public results stop at 1,048,575 records after the header. The authors’ code pools tests for 809,381 methylation sites in nine contrasts, for a total of 7,284,429 associations.",
+    "description": "Anguita-Ruiz methylation supplement audit. Stored adjusted probabilities recover 120 sites. Recalculating on the shortened file changes the count of significant associations."
+  }
+}

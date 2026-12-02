@@ -23,6 +23,11 @@
         {
           "action": "Open the paper and download the evidence table.",
           "expect": "The paper contains the estimates and the download has one row per adjudicated article."
+        },
+        {
+          "action": "From a citation-ordered list, open the most-cited source paper on a phone with JavaScript disabled.",
+          "expect": "Its independent evidence record identifies the source DOI and 57,584 downstream locations and links to the numerical replay.",
+          "image": "04-search-arrival.png"
         }
       ],
       "run": [

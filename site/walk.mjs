@@ -20,6 +20,7 @@ try {
   assert.ok(await page.getByText("51,669", { exact: true }).isVisible());
   await capture("01-overview.png");
   await page.getByRole("link", { name: "Explore the case inventory" }).click();
+  await page.getByText("89 articles", { exact: true }).waitFor();
   assert.equal(await page.locator("#result-count").innerText(), "89 articles");
   await page.getByRole("searchbox").fill("PMC13041278");
   assert.equal(await page.locator("#result-count").innerText(), "1 article");
@@ -71,6 +72,38 @@ try {
   assert.ok(
     pdf.ok() && (await pdf.body()).subarray(0, 5).toString() === "%PDF-",
   );
+  const plain = await browser.newContext({
+    javaScriptEnabled: false,
+    viewport: { width: 390, height: 844 },
+  });
+  const discovery = await plain.newPage();
+  await discovery.goto(origin + "/most-cited.html");
+  const studies = discovery.locator("tbody tr");
+  assert.equal(await studies.count(), 89);
+  await studies.first().getByRole("link").click();
+  assert.ok(
+    await discovery
+      .getByRole("heading", {
+        name: "High-definition spatial transcriptomics for in situ tissue profiling",
+        exact: true,
+      })
+      .isVisible(),
+  );
+  assert.ok(await discovery.getByText(/57,584 of 103,602/).isVisible());
+  assert.ok(
+    await discovery
+      .getByRole("link", { name: "10.1038/s41592-019-0548-y", exact: true })
+      .isVisible(),
+  );
+  if (process.env.RA_WALK_DIR)
+    await discovery.screenshot({
+      path: path.join(process.env.RA_WALK_DIR, "04-search-arrival.png"),
+    });
+  await discovery
+    .getByRole("link", { name: "Read the numerical replay" })
+    .click();
+  assert.ok(await discovery.getByRole("heading", { level: 1 }).isVisible());
+  await plain.close();
   assert.deepEqual(errors, []);
   console.log(
     "Desktop and mobile reader, record scope, deep links, empty-state recovery and downloads passed.",

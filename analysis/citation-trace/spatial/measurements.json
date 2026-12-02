@@ -1,0 +1,61 @@
+{
+  "Vickovic_table_4": {
+    "reference_classes": 38,
+    "data_records": 1048574
+  },
+  "SPARK-X": {
+    "general_input_shape_features_by_spots": [
+      19950,
+      181367
+    ],
+    "general_input_total_counts": 1885814,
+    "general_filtered_features": 19913,
+    "general_filtered_spots": 177455,
+    "conditional_input_shape_features_by_spots": [
+      19950,
+      104114
+    ],
+    "conditional_count_vectors_equal_to_general": 104114,
+    "conditional_source_labels": 63,
+    "conditional_labels_wholly_absent_in_table_4": 25,
+    "conditional_source_spots_with_absent_label": 57906,
+    "conditional_filtered_features": 17121,
+    "conditional_filtered_spots": 103602,
+    "conditional_filtered_spots_with_absent_label": 57584,
+    "conditional_filtered_number_of_absent_labels": 25,
+    "conditional_filtered_OBINH2_spots": 15650,
+    "adjusted": {
+      "tested_features": 17121,
+      "permutations": 10,
+      "maximum_absolute_fdr_difference": 0.0,
+      "calls_at_0.01": 36
+    },
+    "unadjusted": {
+      "tested_features": 17121,
+      "permutations": 10,
+      "maximum_absolute_fdr_difference": 0.0,
+      "calls_at_0.01": 66
+    },
+    "shared_calls": 35
+  },
+  "PreTSA": {
+    "minimum_spots_per_feature": 10,
+    "filtered_features": 10729,
+    "filtered_nonempty_spots": 181135
+  },
+  "DeepLinc": {
+    "field_nuclei": 1981,
+    "within_published_rectangle": 1981,
+    "neighbors": 3,
+    "distance_cutoff_from_supplementary_figure_S1B": 100,
+    "observed_edges": 3591,
+    "reconstructed_edges": 3591,
+    "different_undirected_edges": 0
+  },
+  "GEO_GSM4067524_alternative_file": {
+    "records": 618072,
+    "distinct_features": 17297,
+    "distinct_spots": 158065,
+    "total_counts": 650890
+  }
+}

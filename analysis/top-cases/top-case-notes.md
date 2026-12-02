@@ -1,6 +1,6 @@
 # Do the published results extend beyond the distributed spreadsheets?
 
-These three records had the highest OpenAlex citation counts among the 92 first-reader cases on 2 December 2026. Two comparisons identify outputs that the deposited rows alone cannot explain under the authors’ published methods. The third distinguishes a substantial loss of feature columns from a smaller loss of read abundance and identifies an analysis whose inputs remain uncertain. Citation counts set the order of examination and describe scholarly reach. This was a targeted, post hoc review by the audit team.
+These three records had the highest OpenAlex citation counts among the 89 studies with probable loss at a verified boundary on 2 December 2026. Two comparisons identify outputs that the deposited rows alone cannot explain under the authors’ published methods. The third distinguishes a substantial loss of feature columns from a smaller loss of read abundance and identifies an analysis whose inputs remain uncertain. Citation counts set the order of examination and describe scholarly reach. This was a targeted, post hoc review by the audit team.
 
 | Paper | Role of the affected table | What a reader can establish |
 | --- | --- | --- |
@@ -38,7 +38,7 @@ To test whether the available columns identify the input to Figure 5, we applied
 
 ## Reproduction
 
-The linked workbooks, earlier percentage matrix and figure contain the inputs. Place them in an input directory under the archive filenames above. Install Python packages `lxml`, `xlrd`, `numpy` and `Pillow`. The spreadsheet reader selects only the columns needed for these tests. Its saved results contain aggregate quantities. Two rows of headers are excluded from spatial Tables 4 and 5. For Table 6, consecutive records with the same two coordinates and sample designation form a location block. For the plasma image, the two published axis endpoints span 180 pixels. The digitizer measures the median y-coordinate of colored pixels within each marker window.
+The linked workbooks, earlier percentage matrix and figure contain the inputs. Place them in an input directory under the archive filenames above. Install Python packages `lxml`, `xlrd`, `numpy` and `Pillow`. The spreadsheet reader selects only the columns needed for these tests. Its saved results contain aggregate quantities. Two rows of headers are excluded from spatial Tables 4 and 5. For Table 6, consecutive records with the same two coordinates and bin form a location block. For the plasma image, the two published axis endpoints span 180 pixels. The digitizer measures the median y-coordinate of colored pixels within each marker window.
 
 ```sh
 python check_top_cases.py spatial inputs > spatial.json

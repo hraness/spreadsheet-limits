@@ -1,0 +1,157 @@
+{
+  "retrieved_utc": "2026-12-02",
+  "source_article": "https://doi.org/10.1038/s41592-019-0548-y",
+  "citing_articles": {
+    "SPARK-X": "https://doi.org/10.1186/s13059-021-02404-0",
+    "PreTSA": "https://doi.org/10.1186/s13059-026-03994-3",
+    "DeepLinc": "https://doi.org/10.1186/s13059-022-02692-0",
+    "DualCellChat": "https://doi.org/10.1093/bioinformatics/btag130"
+  },
+  "repositories": {
+    "spark": {
+      "repository": "xzhoulab/SPARK-X-Analysis",
+      "commit": "25898fab462a6aa05bfa52035841ce714a7ed38b",
+      "date": "2022-06-10T14:45:59Z"
+    },
+    "pretsa": {
+      "repository": "haotian-zhuang/PreTSA_Paper",
+      "commit": "922dae970164888f3dfd83791e4e63ed84e49742",
+      "date": "2026-02-02T08:10:14Z"
+    },
+    "deep": {
+      "repository": "xryanglab/DeepLinc",
+      "commit": "02b8ec65fe49b3767020092e58293f79890d67cf",
+      "date": "2022-10-11T03:03:52Z"
+    },
+    "dual": {
+      "repository": "JinxianHu/DualCellChat",
+      "commit": "0590d3037a922af1d50190fc707eb8ed020f60cc",
+      "date": "2026-02-07T02:19:16Z"
+    }
+  },
+  "artifacts": [
+    {
+      "name": "vickovic-table-4.xlsx",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC6765407.1/NIHMS1536533-supplement-4.xlsx",
+      "role": "Original deposited reference",
+      "sha256": "d51b3eff8a7136203f053d79b6f104ffde2380f991f072fd36cc733a2ed41c18",
+      "bytes": 28765008
+    },
+    {
+      "name": "spark-data.rds",
+      "url": "https://raw.githubusercontent.com/xzhoulab/SPARK-X-Analysis/25898fab462a6aa05bfa52035841ce714a7ed38b/processed_data/CN24_D1_unmodgtf_filtered_red_ut_HDST_final_clean.rds",
+      "role": "SPARK-X count and location data, subsequently used by PreTSA",
+      "sha256": "35a668edbe8b0264c6d74370e4f63b4f603b4786db458a1b99dafb37decb5f33",
+      "bytes": 4341630
+    },
+    {
+      "name": "spark.R.html",
+      "url": "https://raw.githubusercontent.com/xzhoulab/SPARK-X-Analysis/25898fab462a6aa05bfa52035841ce714a7ed38b/analysis/HDST_SPARKX.html",
+      "role": "SPARK-X expression-only preprocessing and analysis",
+      "sha256": "f99a0edc1b907a04bbb26019ab1f8dd404a12d4760bdc373e46ef43824df437d",
+      "bytes": 783125
+    },
+    {
+      "name": "spark-cell.rds",
+      "url": "https://zenodo.org/api/records/4903349/files/processed_data.zip/content",
+      "role": "SPARK-X expression matrix and original study assignments",
+      "sha256": "ae4e2ba4fe80488ea5ae803ed79a2bd2dbb38b87a3ca176d97a7f05ceda7ac2a",
+      "bytes": 3604910,
+      "member": "processed_data/HDST/CN24_D1_celltype_HDST_final_clean.rds",
+      "archive_bytes": 67038403,
+      "archive_md5": "md5:c3af97765a036ae6a128914eb02fb69f"
+    },
+    {
+      "name": "spark-z-out.rds",
+      "url": "https://zenodo.org/api/records/4903349/files/output.zip/content",
+      "role": "SPARK-X adjusted and unadjusted model outputs",
+      "sha256": "c34711a21fa8587f944dde7322d1daf280d7f9e17b6afe9768bcfef31c0c2cb9",
+      "bytes": 6793913,
+      "member": "output/SPARKX/CN24_D1_HDST_nomt_sparkx.rds",
+      "archive_bytes": 32317712,
+      "archive_md5": "md5:2e2adcc6c4b3ae832a221b1e9b39324f"
+    },
+    {
+      "name": "spark-z-perm.rds",
+      "url": "https://zenodo.org/api/records/4903349/files/output.zip/content",
+      "role": "SPARK-X ten permutations for each analysis",
+      "sha256": "6a58de07b48024ca9f4db67a2434874833f47cca0058736015d8c5d5639435dc",
+      "bytes": 2567637,
+      "member": "output/SPARKX/CN24_D1_HDST_nomt_sparkx_permpval.rds",
+      "archive_bytes": 32317712,
+      "archive_md5": "md5:2e2adcc6c4b3ae832a221b1e9b39324f"
+    },
+    {
+      "name": "spark-result.rds",
+      "url": "https://zenodo.org/api/records/4903349/files/result.zip/content",
+      "role": "SPARK-X deposited final false discovery rates",
+      "sha256": "4dcababed6ac05d576481a62d8a312c3bb891efff30642666b28ac0946ad6eb5",
+      "bytes": 406691,
+      "member": "result/CN24_D1_HDST_nomt_sparkx_fdr.rds",
+      "archive_bytes": 1455025,
+      "archive_md5": "md5:525f9dca6cccfbbe53057bc621a79656"
+    },
+    {
+      "name": "spark-zen.R",
+      "url": "https://zenodo.org/api/records/4903349/files/analysis_code.zip/content",
+      "role": "SPARK-X conditional analysis with cell-type indicators",
+      "sha256": "ceec92aa70537e804f4acc22b0eb836e8e5333759f6271f257bd482e8418e81b",
+      "bytes": 2489,
+      "member": "analysis_code/SPARKX/HDST_sparkx.R",
+      "archive_bytes": 13678,
+      "archive_md5": "md5:73cc4e251949a892c9577dbd4f2e75b8"
+    },
+    {
+      "name": "spark-fdr.R",
+      "url": "https://zenodo.org/api/records/4903349/files/analysis_code.zip/content",
+      "role": "SPARK-X published permutation-based false discovery calculation",
+      "sha256": "464085bea0c56d51019dfd5222c8bba9447b17f655864f5e329e924b4c1cbbcd",
+      "bytes": 543,
+      "member": "analysis_code/utilies.R",
+      "archive_bytes": 13678,
+      "archive_md5": "md5:73cc4e251949a892c9577dbd4f2e75b8"
+    },
+    {
+      "name": "deep-coord.csv",
+      "url": "https://raw.githubusercontent.com/xryanglab/DeepLinc/02b8ec65fe49b3767020092e58293f79890d67cf/dataset/HDST_ob/coord.csv",
+      "role": "DeepLinc released mouse coordinates",
+      "sha256": "2646106259ff20c270e22fd31f1cdb50630920129934e6871c1db05c91c9593f",
+      "bytes": 46953
+    },
+    {
+      "name": "deep-adj.csv",
+      "url": "https://raw.githubusercontent.com/xryanglab/DeepLinc/02b8ec65fe49b3767020092e58293f79890d67cf/dataset/HDST_ob/adj.csv",
+      "role": "DeepLinc released mouse adjacency graph",
+      "sha256": "d9ef4f72363be59f91ce16e918ce98bbdf3ad82857002c955084ad1be326cb67",
+      "bytes": 7857517
+    },
+    {
+      "name": "deep-process.py",
+      "url": "https://raw.githubusercontent.com/xryanglab/DeepLinc/02b8ec65fe49b3767020092e58293f79890d67cf/processing.py",
+      "role": "DeepLinc coordinate-only construction of the neighbor graph",
+      "sha256": "1c98e8cb316b578564201bf94fee071a2831bf7a9b8a1ae8c6ef256c59988898",
+      "bytes": 3377
+    },
+    {
+      "name": "deep-supp.docx",
+      "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC9164488.1/13059_2022_2692_MOESM1_ESM.docx",
+      "role": "DeepLinc supplementary Figure S1B, prespecified distance cutoff 100",
+      "sha256": "02b46b0767c3b79abc796eed36a1208d4fa486e5165fe36fc704cb3ec6ef4275",
+      "bytes": 1751171
+    },
+    {
+      "name": "pretsa-run.R",
+      "url": "https://raw.githubusercontent.com/haotian-zhuang/PreTSA_Paper/922dae970164888f3dfd83791e4e63ed84e49742/hdst_mouse_ob/pretsa/run_pretsa.R",
+      "role": "PreTSA expression-only model inputs",
+      "sha256": "30d7de1e88f9cfd5806c45ac340d9185faad6023b5f91408e2da94f1e4ca0a44",
+      "bytes": 667
+    },
+    {
+      "name": "geo-D1.tsv.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4067nnn/GSM4067524/suppl/GSM4067524_CN24_D1_filtered_red_ut.tsv.gz",
+      "role": "GEO source file for the same section, checked as an alternative release",
+      "sha256": "fed7069f074b19d674f9f280b0951f3f3508339c529a2ad460cc10e42be3e7bf",
+      "bytes": 3935085
+    }
+  ]
+}

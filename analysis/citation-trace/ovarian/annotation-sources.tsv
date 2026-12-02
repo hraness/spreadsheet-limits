@@ -1,0 +1,15 @@
+label	download_name	source_url	download_sha256	archive_member	extracted_sqlite_sha256
+3.11.4	org.Hs.eg.db_3.11.4.tar.gz	https://bioconductor.org/packages/3.11/data/annotation/src/contrib/org.Hs.eg.db_3.11.4.tar.gz	6086945b70a45e0711283e3757f5b984de5e98d6589cdef8132d68ad5102e255	org.Hs.eg.db/inst/extdata/org.Hs.eg.sqlite	91e8ae2f7ed7fd34a11ff9d068dcf451af4c126037a1b7874a9c57c8629d535d
+3.13.0	org.Hs.eg.db_3.13.0.tar.gz	https://bioconductor.org/packages/3.13/data/annotation/src/contrib/org.Hs.eg.db_3.13.0.tar.gz	d51b1db2ad1f02df9ab1e8ebb040f1fa8a33a8dbe8458fd384b81a2e6212962f	org.Hs.eg.db/inst/extdata/org.Hs.eg.sqlite	de0ce8a8a39171ffebf9a6d4f8cb195b085428830039eca1b132eae97d5a98ef
+3.14.0	org.Hs.eg.db_3.14.0.tar.gz	https://bioconductor.org/packages/3.14/data/annotation/src/contrib/org.Hs.eg.db_3.14.0.tar.gz	d22c7e6b13f89488d10bafbf7eacdb6b7aaa697c131ed73f601a502ac86ecd56	org.Hs.eg.db/inst/extdata/org.Hs.eg.sqlite	ee6f0e6930eddcf2068fa09bb01d3800c410ca8095d7b0ef0a0557f5c9ff812f
+3.15.0	org.Hs.eg.db_3.15.0.tar.gz	https://bioconductor.org/packages/3.15/data/annotation/src/contrib/org.Hs.eg.db_3.15.0.tar.gz	1dc9bb6019e0f0a222b9ec84a1c5870cdbca480f45d9ad08e35f77278baa3c5f	org.Hs.eg.db/inst/extdata/org.Hs.eg.sqlite	81fc9896a5d7cd4f5e0538a59988f88f01390c82b90a40eaf94940a8a6027bdc
+Supplementary legend	12032_2022_1665_MOESM1_ESM.docx	https://pmc-oa-opendata.s3.amazonaws.com/PMC9107348.1/12032_2022_1665_MOESM1_ESM.docx	fd174df7cd6b6afcf6c73e43769b4027c3e068c67cbb5128b1e2157a80c1b95f		
+TCGA S3	12032_2022_1665_MOESM4_ESM.xls	https://pmc-oa-opendata.s3.amazonaws.com/PMC9107348.1/12032_2022_1665_MOESM4_ESM.xls	e08da2ecf0b85720f6c689d59773a69590d56cb061e26df445cd73fb2ef2db4e		
+TCGA S4	12032_2022_1665_MOESM5_ESM.xls	https://pmc-oa-opendata.s3.amazonaws.com/PMC9107348.1/12032_2022_1665_MOESM5_ESM.xls	bc89b2a91747040782a9bf15f858911b21175d328aa0f3642c3c87f481b8356c		
+DepMap S5	12032_2022_1665_MOESM6_ESM.xlsx	https://pmc-oa-opendata.s3.amazonaws.com/PMC9107348.1/12032_2022_1665_MOESM6_ESM.xlsx	684ef28d4e9ac98fb6a929cf1885a4806a8471434042ccd061bffedcc78de5eb		
+DepMap S6	12032_2022_1665_MOESM7_ESM.csv	https://pmc-oa-opendata.s3.amazonaws.com/PMC9107348.1/12032_2022_1665_MOESM7_ESM.csv	a19d25bd7cbbd5caa286a06d02823b58afa398b2e61660ee706af372dd7932ba		
+DepMap S7	12032_2022_1665_MOESM8_ESM.csv	https://pmc-oa-opendata.s3.amazonaws.com/PMC9107348.1/12032_2022_1665_MOESM8_ESM.csv	feae0729375880bf03d7db09fd470bc4cc815dcd929a99d70893e92443614210		
+DepMap S8	12032_2022_1665_MOESM9_ESM.csv	https://pmc-oa-opendata.s3.amazonaws.com/PMC9107348.1/12032_2022_1665_MOESM9_ESM.csv	c288f4041917f1aec650f5685114ea14edec66e6cecca93bc31cb07423a6b94d		
+DepMap 21Q4	CCLE_expression.csv	https://ndownloader.figshare.com/files/31315882	94a1ce7231ce6f839f13a4140ffa5bd6820755bb9189b7783c1eef7026994413		
+Figure 6	12032_2022_1665_Fig6_HTML.jpg	https://pmc-oa-opendata.s3.amazonaws.com/PMC9107348.1/12032_2022_1665_Fig6_HTML.jpg	08aa193e236eb0edd85f948c25cd5a251a1093986fa23f02db5fb4cbece85f48		
+Study JATS	PMC9107348.1.xml	https://pmc-oa-opendata.s3.amazonaws.com/PMC9107348.1/PMC9107348.1.xml	b01d3be603292851ae7aaeaeb893ff3b733cd6ebfe5cb011316d56bd7d246c90		
