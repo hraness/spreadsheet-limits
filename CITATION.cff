@@ -18,10 +18,12 @@ preferred-citation:
   type: report
   title: "When published data stop at a spreadsheet limit: A cross-sectional audit of supplementary data in one million PubMed Central articles"
   authors:
-    - name: "Hraness"
+    - family-names: "Guo"
+      given-names: "Benjamin"
+      affiliation: "Hraness"
   year: 2026
   date-published: 2026-12-02
   version: "0.3.0"
   institution:
     name: "Hraness"
-  url: "https://github.com/hraness/spreadsheet-limits/releases/tag/v0.3.0"
+  url: "https://hraness.github.io/spreadsheet-limits/paper.html"
