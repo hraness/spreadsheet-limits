@@ -9,6 +9,7 @@ const out = path.join(root, "docs");
 const repo = "https://github.com/hraness/spreadsheet-limits";
 const site = "https://hraness.github.io/spreadsheet-limits/";
 const title = "When published data stop at a spreadsheet limit";
+const paperAuthor = "Benjamin Guo";
 const check = process.argv.includes("--check");
 const read = (p) => fs.readFileSync(path.join(root, p), "utf8");
 const html = (s) =>
@@ -47,9 +48,9 @@ const ranked = supported.toSorted(
 const org = { "@type": "Organization", name: "Hraness", url: repo };
 const descriptions = {
   "index.html":
-    "A million-article audit of Excel row and column limits, three documented corrections, 89 file-screen positives and the published results that use missing records.",
+    "An audit of supplementary tables in one million PubMed Central articles. See where 89 articles showed signs of missing rows or columns and what happened to published results.",
   "paper.html":
-    "A working paper on spreadsheet truncation in biomedical research: 89 file-screen positives, a changed ovarian-cancer heatmap, 15 broader analyses and reproducible comparisons with corrected files.",
+    "A working paper on missing records at worksheet limits. Read the sample, the ovarian cancer heatmap comparison and the evidence from corrected files.",
   "cases.html":
     "Search 244 PubMed Central articles by title, author, DOI or file. Inspect the verified boundaries, alternatives and role of each supplementary table.",
   "most-cited.html":
@@ -99,6 +100,7 @@ function frame(filename, name, content, script = "", options = {}) {
   if (filename === "paper.html")
     Object.assign(schema, {
       headline: title,
+      author: { "@type": "Person", name: paperAuthor, affiliation: org },
       datePublished: "2026-12-02",
       version: "0.3.0",
       encoding: {
@@ -115,7 +117,7 @@ function frame(filename, name, content, script = "", options = {}) {
 
   const scholarship =
     filename === "paper.html"
-      ? `<meta name="citation_title" content="${title}"><meta name="citation_author" content="Hraness"><meta name="citation_publication_date" content="2026/12/02"><meta name="citation_language" content="en"><meta name="citation_technical_report_number" content="Working paper v0.3.0"><meta name="citation_technical_report_institution" content="Hraness"><meta name="citation_pdf_url" content="${site}paper.pdf">`
+      ? `<meta name="citation_title" content="${title}"><meta name="citation_author" content="${paperAuthor}"><meta name="citation_publication_date" content="2026/12/02"><meta name="citation_language" content="en"><meta name="citation_technical_report_number" content="Working paper v0.3.0"><meta name="citation_technical_report_institution" content="Hraness"><meta name="citation_pdf_url" content="${site}paper.pdf">`
       : "";
   const links = nav
     .map(
@@ -301,7 +303,7 @@ emit(
   frame(
     "index.html",
     title,
-    `<section class="hero"><div><p class="meta">Working paper v0.3.0 · 2 December 2026</p><h1>When published data stop at a spreadsheet limit</h1><p class="lead">In one million PubMed Central articles, ${summary.first} met the file criteria for probable loss at a worksheet limit. Restoring missing genes changed 56 of 500 profiles in an ovarian-cancer heatmap. In 15 other studies, a published result contained evidence that the shared table could no longer supply.</p><div class="actions">${paperButton}<a href="cases.html">Explore the case inventory</a></div></div>
+    `<section class="hero"><div><p class="meta">Working paper · Audit release v0.3.0</p><h1>When published data stop at a spreadsheet limit</h1><p class="lead">Of 51,669 articles with readable supplementary tables in a random sample of one million, ${summary.first} showed signs of missing data at a worksheet limit. Restoring the missing genes changed 56 of 500 profiles in an ovarian cancer heatmap. In 15 other studies, a published result included data absent from a shared table.</p><div class="actions">${paperButton}<a href="cases.html">Explore the case inventory</a></div></div>
 <figure class="finding"><figcaption>Where tables end</figcaption><p>Number of tables by last populated row</p><div class="bars" aria-hidden="true">${bars}</div><div class="axis" aria-hidden="true"><span>65,532</span><strong>65,536</strong><span>65,540</span></div><p>${summary.boundary_tables} tables end at the old Excel row limit. The 200 surrounding lengths average ${(summary.nearby_tables / 200).toFixed(2)} tables each. <a href="paper.html#results">See Figure 1</a></p></figure></section>
 <section class="stats" aria-label="Study population"><div class="stat"><strong>51,669</strong><span>articles with measurable tables</span></div><div class="stat"><strong>244</strong><span>articles reviewed at a boundary</span></div><div class="stat"><strong>${summary.both}</strong><span>verified-boundary cases both readers flagged</span></div></section>
 <section class="home-section"><h2>Did the shorter file reach the analysis?</h2><div><p>A study of childhood insulin resistance shared 1,048,575 results. Its authors adjusted for 7,284,429 tests. Their public code and the probabilities stored in the shorter file let us reproduce the paper’s count of 120 sites.</p><p><a href="exhibits.html">Read the calculation and the other case replays</a></p></div></section>
