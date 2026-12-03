@@ -1,3 +1,7 @@
+## Scientific manuscripts
+
+Read [Scientific writing](.agents/skills/scientific-writing/SKILL.md) before drafting or revising the manuscript, abstract, figures, or submission metadata. Write for biologists and publishing editors who have never seen the analysis. Check each main claim against the frozen data and code, give the denominator and outcome in plain language, and distinguish a screening signal from a verified effect on a result. Keep author declarations and the AI-use disclosure aligned with the author-approved version.
+
 ## Release checks
 
 From the repository root run `npm ci`, `npm run check`, then `node_modules/.bin/ra map`.
