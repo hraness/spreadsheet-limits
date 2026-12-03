@@ -8,15 +8,17 @@ Working paper · Audit release v0.3.0
 
 ## Abstract
 
-**Background.** Researchers rely on supplementary spreadsheets to inspect and reuse published data. A worksheet size limit can leave entire rows or columns out of a shared table. We estimated how often research supplements showed evidence of missing records at a worksheet limit and examined whether the missing data affected published results.
+**Background.** A spreadsheet can lose whole rows or columns when a table exceeds the worksheet’s capacity. A gene name can also change within a cell. For example, Excel can display the gene symbol SEPT2 as the date 2-Sep. We asked how often supplementary tables showed signs of missing records and whether the loss affected published results. Separately, we looked for signs that gene symbols had been converted to dates.
 
-**Methods.** We drew 1,000,000 articles at random without replacement from the 30 November 2026 PubMed Central inventory of 9,389,374 articles. When a readable supplement ended at a worksheet limit, we looked for evidence of missing records. We compared affected files with published results and other available data. We separately screened for dates and date-like text in gene lists, a pattern that can arise when spreadsheet software reads a gene symbol as a date.
+**Methods.** We randomly sampled one million articles from the 9,389,374 in the PubMed Central inventory on 30 November 2026. When a readable table ended at a worksheet limit, we checked for missing records and compared the table with other available data and published results. For the gene-name analysis, we searched Excel columns containing recognized gene symbols for cells containing dates or text resembling dates.
 
-**Results.** Of 51,669 articles with a readable supplementary table, 89 (0.172%, about 1 in 581) showed probable loss of rows or columns at a worksheet limit. The estimated count in the inventory was 836 articles (95% sampling interval 680–1,017). Excluding one table whose headings accounted for every item in the authors’ catalogue gave 88 cases. A separate search found three published corrections documenting data loss at a worksheet limit.
+**Results.** Among 51,669 articles with readable supplementary tables, 89 (0.172%, about 1 in 581) showed probable loss of rows or columns. This corresponds to an estimated 836 articles in the inventory (95% sampling interval 680–1,017). One flagged table accounted for every compound the authors reported. Excluding it reduced the count to 88. A separate search found three published corrections documenting data loss at a worksheet limit.
 
-In an ovarian cancer study, ranking genes from the shortened spreadsheet reproduced the 500 published heatmap profiles. Applying the same ranking to the complete archived dataset brought 56 genes missing from the spreadsheet into the top 500. With the full dataset, two supplementary pathway tests fell short of the authors’ significance cutoff in every reconstruction that reproduced the published tests. In 15 other studies, a result included data absent from a shared table. For 71 studies, the available evidence left the timing of the loss unresolved. The gene-list screen flagged date-like entries in 779 of 2,910 articles (26.8%) with detected gene lists in 2015–2020.
+In an ovarian cancer study, ranking genes in the shortened table reproduced the 500 profiles in the published heatmap. When we ranked all genes in the archived data, 56 genes missing from the table entered the top 500. Two supplementary pathway tests then fell short of the authors’ significance cutoff in every reconstruction that reproduced the published tests. In 15 other studies, a published result included data absent from the shared table. In 71 studies, the available files and article text left the timing of the loss unresolved.
 
-**Conclusions.** Missing rows or columns can change a published analysis or limit readers’ ability to reproduce a result. Authors and publishers can compare table dimensions and record identifiers against the analysis output before and after deposit. Comparing gene symbols with the source can catch changes introduced by spreadsheet software.
+In the separate gene-name analysis, 779 of 2,910 articles with detected gene lists in 2015–2020 (26.8%) contained a date-like entry. These entries signal possible changes to gene names. The screen did not establish the original name in each cell.
+
+**Conclusions.** Missing records can change a published result. Before sharing a spreadsheet, authors can compare its row and column counts with the original data. Checking gene symbols against the original list can also reveal names that the software changed.
 
 ## Introduction
 
@@ -26,7 +28,7 @@ Worksheet limits depend on the Excel format. Worksheets in Excel 5 and 95 held u
 
 Earlier studies documented a second spreadsheet error. Excel can interpret a gene symbol such as SEPT2 as a date and display it as 2-Sep. We included a separate screen for date-like entries in gene columns. The main audit examined missing rows or columns. [Ziemann et al.](https://doi.org/10.1186/s13059-016-1044-7) · [Abeysooriya et al.](https://doi.org/10.1371/journal.pcbi.1008984)
 
-We asked how many articles with readable supplementary tables showed evidence of missing records and which limits their tables reached. Each qualifying article counted once. When we could identify a figure, calculation, or comparison tied to a shortened table, we examined whether the result depended on records absent from that table.
+For the missing-record analysis, we counted each article once and checked whether a shortened table could explain a particular figure or calculation. For the gene-name analysis, we counted articles with a date-like entry in a column of gene symbols. A flagged entry tells a reader where to check the original gene list.
 
 ## Methods
 
@@ -53,6 +55,8 @@ We used the recorded worksheet dimensions and text-file line counts to find cand
 Two sessions using the Claude model family assessed the file evidence. The first reviewed all 244 candidate articles. The second reviewed 190, including all 92 articles the first flagged as probable losses. For current Excel limits, it saw all 17 articles the first had flagged and 17 of the other 71 candidates. Material available to the second reader included seven cases at the older 256-column limit. A Codex session also assessed all 19 articles at the 16,384-row limit, with the previous judgment withheld in 17 cases. [Independent-reader packets and results](../review/independent-read.tsv) · [Masking conditions](../review/independent-method.txt)
 
 We read the stored cells in all 122 matching attachments from the 92 initially flagged articles and in 315 comparison tables near 65,536 rows. For XLSX, this included any cell records outside the declared worksheet dimensions. For XLS, we inspected the stored values and their types. For text files, we counted both physical lines and populated records. After these checks, we counted each article once at any tested limit. To estimate the total for the archive, we multiplied the number of eligible cases in the random draw by 9,389,374/1,000,000. We obtained 95% sampling intervals by inverting two-sided hypergeometric tails. The intervals cover uncertainty from the random draw. Classification and archive coverage introduce additional uncertainty. [Source receipts](../data/provenance/files.tsv) · [Measurements](../data/provenance/remeasurements.tsv) · [Estimation code](../scripts/analyze.py)
+
+### Checking gene lists for dates
 
 In a separate analysis of XLS and XLSX files up to 60 MB, we identified columns with at least 20 recognized gene symbols filling at least half the populated cells. We used current and previous human gene symbols and current mouse gene symbols. An article was flagged if one of those columns contained a date or date-like text. These entries indicate possible gene-name conversion. Identifying the original value of a flagged cell would require a comparison with the source. [Screening code](../scripts/original/gene_date_screen.py) · [Counts by publication year](../data/screen/gene-date-by-year.tsv)
 
@@ -150,7 +154,9 @@ Seventy-two articles matched an older worksheet limit and 17 matched a current o
 
 The proportion of articles with signs of missing data fell from 4.99 per thousand articles with a readable table in 2009–2014 to 1.10 per thousand in 2019–2022. It was 1.36 per thousand in 2023–2026, when 20 affected articles reached an older limit and 13 reached a current one.
 
-**Date-like entries in gene lists.** The separate automated screen flagged 62 of 315 articles with detected gene lists in 2015 (19.7%) and 779 of 2,910 from 2015 to 2020 (26.8%). Earlier studies found gene-name conversion in 19.6% of papers with Excel gene lists from selected journals (Ziemann et al.) and 30.9% in a broader 2014–2020 genomics sample with manual verification (Abeysooriya et al.). The studies used different samples, screening rules and periods. [Ziemann et al.](https://doi.org/10.1186/s13059-016-1044-7) · [Abeysooriya et al.](https://doi.org/10.1371/journal.pcbi.1008984) · [Year-specific counts](../data/screen/gene-date-by-year.tsv)
+### Possible changes to gene names
+
+Our automated search flagged 62 of 315 articles with detected gene lists in 2015 (19.7%) and 779 of 2,910 in 2015–2020 (26.8%). A flag means that a cell in a gene column contained a date or text resembling one. We could not determine the intended gene symbol from that cell alone. Earlier studies found gene-name conversion in 19.6% of papers with Excel gene lists from selected journals (Ziemann et al.) and 30.9% in a broader 2014–2020 genomics sample with manual verification (Abeysooriya et al.). The studies used different samples, screening rules and periods. [Ziemann et al.](https://doi.org/10.1186/s13059-016-1044-7) · [Abeysooriya et al.](https://doi.org/10.1371/journal.pcbi.1008984) · [Year-specific counts](../data/screen/gene-date-by-year.tsv)
 
 ## Discussion
 
