@@ -19,6 +19,12 @@ description: Draft, revise, or review life-science and meta-research manuscripts
 - Give each paragraph one job. Identify the subject before a number or pronoun, reduce strings of abstract nouns, and remove repeated claims. Put key counts and group labels in captions so a reader can interpret a figure on its own. Cite the primary source close to the claim it supports.
 - Address reviewer questions where they arise and carry corrections through the abstract, body, figures, and deposit metadata. Preserve the source draft, citations, disclosure, and data links. Give the author a concise account of substantive edits and any factual gaps that still need their decision.
 
+## Help a reviewer read for meaning
+
+When a paper asks two questions, name both in the abstract opening. Give each its own method, result and eligible population, in the same order. If the second analysis detects a possible error, explain what observation triggered the flag and what evidence would confirm it. Check the headings and transitions for places where a reader might mistake one analysis for the other.
+
+For a reviewer who asks what each section means, supply a companion reading copy with one highlighted sentence per section or subsection. Write what the section establishes in everyday language, including the most important limit when it affects interpretation. Point the reader to the corresponding heading. Trace each concrete question in their tracked edits to the revised passage or say what the evidence still cannot answer.
+
 ## Review before deposit
 
 Read the abstract and opening as a biologist or publishing editor encountering the work for the first time. Check whether you can identify the problem, the population and denominator, the result, and what the evidence can establish using those sections alone. Revise any passage that requires unstated context. Read the rendered draft and check links, captions, and numerical consistency.
