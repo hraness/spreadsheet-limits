@@ -68,10 +68,11 @@ try {
     ),
     true,
   );
-  const pdf = await page.request.get(origin + "/paper.pdf");
-  assert.ok(
-    pdf.ok() && (await pdf.body()).subarray(0, 5).toString() === "%PDF-",
-  );
+  for (const name of ["Typeset paper (PDF)", "Tagged PDF"]) {
+    const href = await page.getByRole("link", {name, exact: true}).getAttribute("href");
+    const pdf = await page.request.get(new URL(href, page.url()).href);
+    assert.ok(pdf.ok() && (await pdf.body()).subarray(0, 5).toString() === "%PDF-");
+  }
   const plain = await browser.newContext({
     javaScriptEnabled: false,
     viewport: { width: 390, height: 844 },
