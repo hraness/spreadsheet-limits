@@ -22,7 +22,7 @@
         },
         {
           "action": "Open the paper and download the evidence table.",
-          "expect": "The paper contains the estimates and the download has one row per adjudicated article."
+          "expect": "The paper offers typeset and tagged PDFs, and the evidence download has one row per adjudicated article."
         },
         {
           "action": "From a citation-ordered list, open the most-cited source paper on a phone with JavaScript disabled.",

@@ -343,7 +343,7 @@ article(
   "paper.html",
   "paper/manuscript.md",
   title,
-  '<div class="article-toolbar"><a href="paper.pdf">Download paper (PDF)</a><a href="data/inventory.tsv">Download evidence (TSV)</a></div>',
+  '<div class="article-toolbar"><a href="paper-typeset.pdf">Typeset paper (PDF)</a><a href="paper.pdf">Tagged PDF</a><a href="data/inventory.tsv">Download evidence (TSV)</a></div>',
 );
 article("methods.html", "review/protocol.md", "Methods and reproduction");
 article("corrections.html", "analysis/corrections/README.md", "Published corrections to shortened tables");

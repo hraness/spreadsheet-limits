@@ -116,7 +116,7 @@ node site/pdf.mjs
 npm run check
 ```
 
-Matplotlib generates four standalone SVG figures. The PDF is printed from the same paper as the HTML edition. Its checksum record ties the published PDF to the rendered page, fonts and figures. Browser-generated PDFs contain creation metadata and can have a different binary digest on a fresh build. The desktop and mobile reader journey is documented in [AGENTS.md](AGENTS.md).
+The PDF build requires Pandoc 3, Tectonic, the pinned headless Chromium, and the Python dependencies in `requirements.txt`. Tectonic downloads missing TeX packages on the first build and reuses its local cache. Matplotlib draws each figure twice from the same frozen tables: SVG for the web and vector PDF with embedded fonts for print. Pandoc and Tectonic typeset the manuscript from the published article in Latin Modern (`docs/paper-typeset.pdf`). The original PDF address (`docs/paper.pdf`) serves a tagged Chromium print edition with the same text and figures. To keep an editable LaTeX copy, pass an output directory to `node site/pdf.mjs`. Run `tectonic paper.tex` inside that directory to rebuild it. The checksum record identifies the inputs and the distributed PDF. A fresh build can have a different binary digest. The desktop and mobile reader journey is documented in [AGENTS.md](AGENTS.md).
 
 ## Citation, corrections and reuse
 

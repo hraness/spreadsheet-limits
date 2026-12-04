@@ -1,0 +1,37 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{graphicx,xcolor,booktabs,array,placeins}
+\usepackage[left=28mm,right=28mm,top=24mm,bottom=25mm,footskip=12mm]{geometry}
+\usepackage{microtype}
+\usepackage[unicode,breaklinks=true]{hyperref}
+\definecolor{linkink}{HTML}{205960}
+\hypersetup{colorlinks=true,urlcolor=linkink,linkcolor=linkink,pdfauthor={Benjamin Guo},pdftitle={$title$}}
+\urlstyle{same}
+\setlength{\parindent}{1.15em}
+\setlength{\parskip}{0pt plus .8pt}
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.16}
+\renewcommand{\topfraction}{.92}
+\renewcommand{\bottomfraction}{.85}
+\renewcommand{\textfraction}{.07}
+\renewcommand{\floatpagefraction}{.82}
+\newlength{\tablewidth}
+\setcounter{secnumdepth}{0}
+\setlength{\emergencystretch}{1.8em}
+\raggedbottom
+\makeatletter
+\def\@oddfoot{\small\normalfont\textsc{Guo}\hfill\thepage}
+\let\@evenfoot\@oddfoot
+\makeatother
+\begin{document}
+\begin{center}
+\parbox{.80\linewidth}{\centering\fontsize{21}{24}\selectfont\bfseries $title$}\par
+\vspace{.45em}
+{\large $subtitle$\par}
+\vspace{1em}
+$author$\par
+\vspace{.3em}
+{\small $date$\par}
+\end{center}
+\vspace{.4em}
+$body$
+\end{document}

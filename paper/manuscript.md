@@ -2,7 +2,7 @@
 
 *A cross-sectional audit of supplementary data in one million PubMed Central articles*
 
-**Benjamin Guo · Hraness**
+**Benjamin Guo** · Hraness · [hraness.com](https://hraness.com) · Correspondence to [hraness@pm.me](mailto:hraness@pm.me)
 
 Working paper · Audit release v0.3.0
 
@@ -24,7 +24,9 @@ In the separate gene-name analysis, 779 of 2,910 articles with detected gene lis
 
 In 2016, Leung and colleagues issued an erratum for a skin microbiome spreadsheet that stopped at row 65,536, the row limit of older versions of Excel. The journal’s replacement contained 85,332 more numerical entries in total than the shortened file we retrieved from PubMed Central (PMC). In a melanoma study, a correction identified a mutation table that stopped at the same row and replaced it with a table of 122,339 rows. These corrections establish that the shared files were incomplete. Evidence about the files used for a published result can establish whether the missing data also affected that result. [Leung et al., erratum](https://doi.org/10.1038/srep21355) · [Farshidfar et al., correction](https://doi.org/10.1038/s41467-022-30446-w) · [Versioned file comparisons](../analysis/exhibits/README.md)
 
-Worksheet limits depend on the Excel format. Worksheets in Excel 5 and 95 held up to 16,384 rows. Excel 97–2003 worksheets hold up to 65,536 rows and 256 columns. The current Excel format holds up to 1,048,576 rows and 16,384 columns. Headings occupy part of that space. If an earlier export lost records, moving the shortened table to a larger file carries over the records that survived. A limit of the older Excel format also delayed contact tracing for 15,841 people with positive COVID-19 tests in England in 2020. [Historical specification](https://ftp.zx.net.nz/pub/archive/ftp.microsoft.com/MISC/KB/en-us/179/824.HTM) · [Microsoft compatibility guidance](https://support.microsoft.com/en-us/excel/worksheet-compatibility-issues) · [Fetzer and Graeber](https://doi.org/10.1073/pnas.2100814118)
+Worksheet limits depend on the Excel format. Worksheets in Excel 5 and 95 held up to 16,384 rows. Excel 97–2003 worksheets hold up to 65,536 rows and 256 columns. The current Excel format holds up to 1,048,576 rows and 16,384 columns per worksheet. Column headings occupy part of that space.
+
+A newer file can carry the effects of an earlier limit. If a table lost rows when saved in an older format, copying the shortened table into a larger worksheet carries over only the rows that survived. This problem has also affected public health reporting. In England in 2020, a limit of the older Excel format delayed contact tracing for 15,841 people with positive COVID-19 tests. [Historical specification](https://ftp.zx.net.nz/pub/archive/ftp.microsoft.com/MISC/KB/en-us/179/824.HTM) · [Microsoft compatibility guidance](https://support.microsoft.com/en-us/excel/worksheet-compatibility-issues) · [Fetzer and Graeber](https://doi.org/10.1073/pnas.2100814118)
 
 Earlier studies documented a second spreadsheet error. Excel can interpret a gene symbol such as SEPT2 as a date and display it as 2-Sep. We included a separate screen for date-like entries in gene columns. The main audit examined missing rows or columns. [Ziemann et al.](https://doi.org/10.1186/s13059-016-1044-7) · [Abeysooriya et al.](https://doi.org/10.1371/journal.pcbi.1008984)
 
@@ -148,7 +150,7 @@ In SPARK-X, 57,584 of 103,602 locations carried one of 25 cell-type labels missi
 
 Seventy-two articles matched an older worksheet limit and 17 matched a current one. At the older limits, 34 reached 65,536 rows, 28 reached 256 columns and 11 reached 16,384 rows. One article reached two older limits. At current limits, 14 reached 1,048,576 rows and four reached 16,384 columns, with one article reaching both. Five of the 34 cases at the 65,536-row limit and eight of the 28 at the 256-column limit were deposited as XLSX. File extensions identify the format of the shared copy. The program and version used for the original export remained unknown. [Counts by worksheet limit and file format](../analysis/result-impact/formats.tsv)
 
-**Figure 4. File-screen positives per thousand articles with a measurable table, by publication period.** The four periods contain 16/3,205, 18/7,540, 17/15,525 and 33/24,186 cases. The comparison omits 380 measured articles dated 2000–2008 and 833 without a parsable publication year, including five positive cases. The last period ends on 30 November 2026. [Year and denominator data](../analysis/periods.tsv)
+**Figure 4. File-screen positives per thousand articles with a measurable table, by publication period.** Rates per 1,000 were 4.99 in 2009–2014 (16/3,205), 2.39 in 2015–2018 (18/7,540), 1.10 in 2019–2022 (17/15,525) and 1.36 in 2023–2026 (33/24,186). The comparison omits 380 measured articles dated 2000–2008 and 833 without a parsable publication year, including five positive cases. The last period ends on 30 November 2026. [Year and denominator data](../analysis/periods.tsv)
 
 ![Probable losses per thousand articles with a measurable table, by period.](figures/periods.svg)
 
